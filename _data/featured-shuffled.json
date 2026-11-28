@@ -1,146 +1,146 @@
 [
   {
-    "repo": "jmedina21/deck-as-controller",
+    "repo": "cortexproject/cortex",
+    "branch": "master",
+    "language": "Go",
+    "description": "A horizontally scalable, highly available, multi-tenant, long term Prometheus."
+  },
+  {
+    "repo": "PrimeKeeper58/blooket-hacks",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "blooket menu || blooket || blooket hacks"
+  },
+  {
+    "repo": "nguyenduchoai/bizclaw",
+    "branch": "master",
+    "language": "Rust",
+    "description": "BizClaw là nền tảng AI Agent kiến trúc trait-driven, có thể chạy mọi nơi — từ Raspberry Pi đến cloud server. Hỗ trợ nhiều LLM provider, kênh giao tiếp, và công cụ thông qua kiến trúc thống nhất, hoán đổi được."
+  },
+  {
+    "repo": "761696148/Game-Map-Tracker",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "ultralytics/yolov5",
-    "branch": "master",
-    "language": "Python",
-    "description": "YOLOv5 🚀 in PyTorch > ONNX > CoreML > TFLite"
-  },
-  {
-    "repo": "timuronlinq/messari-crack",
+    "repo": "d4ncboz/museai",
     "branch": "main",
     "language": "Python",
-    "description": "Messari crack"
+    "description": "High-performance OpenAI-compatible API gateway and bridge for muse.ai personal AI agents, ready for 9Router multi-model integration."
   },
   {
-    "repo": "dair-ai/ML-YouTube-Courses",
+    "repo": "GuDaStudio/commands",
     "branch": "main",
-    "language": "Other",
-    "description": "📺 Discover the latest machine learning / AI courses on YouTube."
+    "language": "PowerShell",
+    "description": ""
   },
   {
-    "repo": "ytdl-org/youtube-dl",
-    "branch": "master",
-    "language": "Python",
-    "description": "Command-line program to download videos from YouTube.com and other video sites"
-  },
-  {
-    "repo": "emberjs/ember.js",
+    "repo": "ncvgl/slawk",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Ember.js - A JavaScript framework for creating ambitious web applications"
+    "description": "A 14 day experiment to clone Slack with Claude Code"
   },
   {
-    "repo": "Mufeedvh/Code2Prompt",
+    "repo": "epoko77-ai/im-not-ai",
+    "branch": "main",
+    "language": "Python",
+    "description": "AI가 쓴 글이 아닌 것처럼 윤문해주는 스킬"
+  },
+  {
+    "repo": "boratanrikulu/gecit",
+    "branch": "main",
+    "language": "Go",
+    "description": "DPI bypass tool - eBPF on Linux, TUN on macOS/Windows."
+  },
+  {
+    "repo": "ecto/vcad",
     "branch": "main",
     "language": "Rust",
-    "description": "A CLI tool to convert your codebase into a single LLM prompt with source tree, prompt templating, and token counting."
+    "description": "Parametric CAD in Rust — CSG modeling with multi-format export"
   },
   {
-    "repo": "hxu296/tariff",
-    "branch": "main",
-    "language": "Python",
-    "description": "The official repository for tariff"
-  },
-  {
-    "repo": "sindresorhus/awesome-nodejs",
-    "branch": "main",
-    "language": "Other",
-    "description": ":zap: Delightful Node.js packages and resources"
-  },
-  {
-    "repo": "angular/angular-cli",
+    "repo": "Windy3f3f3f3f/claude-code-from-scratch",
     "branch": "main",
     "language": "TypeScript",
-    "description": "CLI tool for Angular"
+    "description": "Build your own coding agent from scratch in ~1300 lines of TypeScript. / 从零构建你自己的 Claude Code，~1300 行代码，分步教程"
   },
   {
-    "repo": "plausible/analytics",
-    "branch": "master",
-    "language": "Elixir",
-    "description": "Simple, open source, lightweight and privacy-friendly web analytics alternative to Google Analytics."
-  },
-  {
-    "repo": "pytorch/vision",
-    "branch": "main",
-    "language": "Python",
-    "description": "Datasets, Transforms and Models specific to Computer Vision"
-  },
-  {
-    "repo": "apache/flink",
-    "branch": "master",
-    "language": "Java",
-    "description": "Apache Flink"
-  },
-  {
-    "repo": "styled-components/styled-components",
+    "repo": "klsf/codex-register",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Visual primitives for the component age. Use the best bits of ES6 and CSS to style your apps without stress 💅"
+    "description": "用于批量注册 OpenAI 账号、登录生成 `auth` 授权文件，以及批量检查凭证剩余可用额度。"
   },
   {
-    "repo": "google-deepmind/graphcast",
+    "repo": "NamKhoa-07/Voidstrap",
     "branch": "main",
-    "language": "Python",
-    "description": "Deep learning weather model from Google DeepMind."
+    "language": "C#",
+    "description": "Voidstrap is a simple yet advanced fork of Bloxstrap, advanced customization and improvements."
   },
   {
-    "repo": "vibeforge1111/keep-codex-fast",
-    "branch": "main",
-    "language": "Python",
-    "description": "A backup-first Codex skill for keeping local Codex state fast, clean, and recoverable."
-  },
-  {
-    "repo": "Kindness-Kismet/One-Player",
-    "branch": "main",
-    "language": "Kotlin",
-    "description": "增强的 Android 视频播放器"
-  },
-  {
-    "repo": "vxcozy/flappyboards",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Turn any TV into a retro split-flap display. Free & open source."
-  },
-  {
-    "repo": "espressif/esp-idf",
+    "repo": "azl397985856/leetcode",
     "branch": "master",
-    "language": "C",
-    "description": "Espressif IoT Development Framework. Official development framework for Espressif SoCs."
+    "language": "JavaScript",
+    "description": "LeetCode Solutions: A Record of My Problem Solving Journey.( leetcode题解，记录自己的leetcode解题之路。)"
   },
   {
-    "repo": "DeepSeek-TUI/DeepSeek-TUI",
+    "repo": "parcadei/ouros",
     "branch": "main",
     "language": "Rust",
-    "description": "Install DeepSeek TUI - Coding agent for DeepSeek models that runs in your terminal."
+    "description": "A sandboxed Python runtime for AI agents, written in Rust."
   },
   {
-    "repo": "clockworklabs/SpacetimeDB",
+    "repo": "Dokhacgiakhoa/google-antigravity",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "yeuxuan/openclaw-docs",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "openclaw 剖析、拆解、教程在线文档"
+  },
+  {
+    "repo": "VoctorX/All-the-Mods-11-Minecraft",
+    "branch": "main",
+    "language": "C++",
+    "description": "All the Mods 11 Download Minecraft 1.21 Release ATM11 GregTech Modern Questing Server Pack Performance Optimization Productive Bees Ad Astra Allthemodium Guide Multiplayer Gameplay Tutorial CurseForge Modrinth Latest Update Stable Build"
+  },
+  {
+    "repo": "spaceraccoon/vulnerability-spoiler-alert-action",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "GitHub Action to alert on security patches before the CVE drops."
+  },
+  {
+    "repo": "ForecastForge/coinbase-trading-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "coinbase trading bot, coinbase bot, AI/automated crypto trading, Coinbase Advanced Trade/Pro, spot and futures, grid DCA scalping arbitrage, copy and signal bots, strategy setup tutorial guide automation"
+  },
+  {
+    "repo": "mayfer/electrobun-macos-native-blur",
     "branch": "master",
-    "language": "Rust",
-    "description": "Multiplayer at the speed of light"
+    "language": "TypeScript",
+    "description": "Enable background blur like a native app in Electrobun"
   },
   {
-    "repo": "pluk-inc/md-preview.app",
+    "repo": "openyak/desktop",
+    "branch": "main",
+    "language": "Python",
+    "description": "Yak is all you need"
+  },
+  {
+    "repo": "wh1te4ever/super-tart-vphone-writeup",
     "branch": "main",
     "language": "Swift",
-    "description": "A simple Markdown viewer for reading .md files"
+    "description": ""
   },
   {
-    "repo": "ProjectKumo/KumoApp",
+    "repo": "appergb/openless",
     "branch": "main",
-    "language": "Swift",
-    "description": "A calm, native macOS client for the Mihomo proxy core, built with SwiftUI and a shared agent-friendly CLI."
-  },
-  {
-    "repo": "ChristianJR19/byteview",
-    "branch": "main",
-    "language": "Python",
-    "description": "a modern hex/binary file inspector for the terminal with color-coded output and entropy analysis"
+    "language": "HTML",
+    "description": "Hold a key, speak, release — AI-polished text appears at your cursor in any app. Open-source voice input for macOS & Windows. (按住快捷键说话，松开即得润色后的文字)"
   }
 ]
