@@ -1,8 +1,8 @@
 {
-  "repo": "agarnier471/base-uniswap-sniper-bot",
+  "repo": "edsuuu/VI-BR-PORT",
   "branch": "main",
-  "language": "Go",
-  "description": "Base Uniswap Sniper Bot — Base Uniswap Sniper Bot Portable & Windows Setup",
-  "stars": 265,
-  "forks": 11
+  "language": "Rust",
+  "description": "Xbox Series X|S (Scarlett, GDK) compatibility layer for Windows: native D3D12 runtime and GFX10 to DXIL shader recompiler, tuned for 8 GB NVIDIA GPUs. Fork of VIctory. No game files.",
+  "stars": 236,
+  "forks": 52
 }

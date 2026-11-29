@@ -1,146 +1,146 @@
 [
   {
-    "repo": "cortexproject/cortex",
+    "repo": "ShyVortex/dlss-unlocked",
+    "branch": "main",
+    "language": "Rich Text Format",
+    "description": "Unlock DLSS Upscaler, Multi-Frame Generation (MFG) and DLSS Neural Rendering features on any NVIDIA RTX GPU in any DirectX 12 game that supports DLSS2 and DLSS3 natively."
+  },
+  {
+    "repo": "taisly/agent",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Taisly Agent Kit: SDK, CLI, examples, and docs for AI agents that publish videos through Taisly."
+  },
+  {
+    "repo": "The-Vibe-Company/claude-code-controller",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Programmatic TypeScript API to pilot Claude Code agents via the internal teams/inbox/tasks filesystem protocol"
+  },
+  {
+    "repo": "Conway-Research/automaton",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "The first AI that can earn its own existence, replicate, and evolve — without needing a human"
+  },
+  {
+    "repo": "lib/pq",
     "branch": "master",
     "language": "Go",
-    "description": "A horizontally scalable, highly available, multi-tenant, long term Prometheus."
+    "description": "Go PostgreSQL driver for database/sql"
   },
   {
-    "repo": "PrimeKeeper58/blooket-hacks",
+    "repo": "coyvalyss1/model-matchmaker",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "blooket menu || blooket || blooket hacks"
+    "language": "Shell",
+    "description": "Local hook for Cursor and Claude Code that routes prompts to the right model tier. Stop paying Opus prices to rename files."
   },
   {
-    "repo": "nguyenduchoai/bizclaw",
-    "branch": "master",
+    "repo": "Follow-Gabagool22/5min-btc-polymarket-trading-bot",
+    "branch": "main",
     "language": "Rust",
-    "description": "BizClaw là nền tảng AI Agent kiến trúc trait-driven, có thể chạy mọi nơi — từ Raspberry Pi đến cloud server. Hỗ trợ nhiều LLM provider, kênh giao tiếp, và công cụ thông qua kiến trúc thống nhất, hoán đổi được."
+    "description": "5min btc polymarket trading bot that is polymarket trading bot that trade in 5 btc market polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot"
   },
   {
-    "repo": "761696148/Game-Map-Tracker",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "d4ncboz/museai",
-    "branch": "main",
-    "language": "Python",
-    "description": "High-performance OpenAI-compatible API gateway and bridge for muse.ai personal AI agents, ready for 9Router multi-model integration."
-  },
-  {
-    "repo": "GuDaStudio/commands",
-    "branch": "main",
-    "language": "PowerShell",
-    "description": ""
-  },
-  {
-    "repo": "ncvgl/slawk",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "A 14 day experiment to clone Slack with Claude Code"
-  },
-  {
-    "repo": "epoko77-ai/im-not-ai",
-    "branch": "main",
-    "language": "Python",
-    "description": "AI가 쓴 글이 아닌 것처럼 윤문해주는 스킬"
-  },
-  {
-    "repo": "boratanrikulu/gecit",
-    "branch": "main",
+    "repo": "istio/istio",
+    "branch": "master",
     "language": "Go",
-    "description": "DPI bypass tool - eBPF on Linux, TUN on macOS/Windows."
+    "description": "Connect, secure, control, and observe services."
   },
   {
-    "repo": "ecto/vcad",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Parametric CAD in Rust — CSG modeling with multi-format export"
-  },
-  {
-    "repo": "Windy3f3f3f3f/claude-code-from-scratch",
+    "repo": "prisma/prisma",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Build your own coding agent from scratch in ~1300 lines of TypeScript. / 从零构建你自己的 Claude Code，~1300 行代码，分步教程"
+    "description": "Next-generation ORM for Node.js & TypeScript | PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, MongoDB and CockroachDB"
   },
   {
-    "repo": "klsf/codex-register",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "用于批量注册 OpenAI 账号、登录生成 `auth` 授权文件，以及批量检查凭证剩余可用额度。"
-  },
-  {
-    "repo": "NamKhoa-07/Voidstrap",
-    "branch": "main",
-    "language": "C#",
-    "description": "Voidstrap is a simple yet advanced fork of Bloxstrap, advanced customization and improvements."
-  },
-  {
-    "repo": "azl397985856/leetcode",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "LeetCode Solutions: A Record of My Problem Solving Journey.( leetcode题解，记录自己的leetcode解题之路。)"
-  },
-  {
-    "repo": "parcadei/ouros",
-    "branch": "main",
-    "language": "Rust",
-    "description": "A sandboxed Python runtime for AI agents, written in Rust."
-  },
-  {
-    "repo": "Dokhacgiakhoa/google-antigravity",
+    "repo": "openai/point-e",
     "branch": "main",
     "language": "Python",
+    "description": "Point cloud diffusion for 3D model synthesis"
+  },
+  {
+    "repo": "serde-rs/serde",
+    "branch": "master",
+    "language": "Rust",
+    "description": "Serialization framework for Rust"
+  },
+  {
+    "repo": "tokio-rs/tokio",
+    "branch": "master",
+    "language": "Rust",
+    "description": "A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ..."
+  },
+  {
+    "repo": "HKUDS/CLI-Anything",
+    "branch": "main",
+    "language": "Python",
+    "description": "CLI-Anything: Making ALL Software Agent-Native"
+  },
+  {
+    "repo": "nushell/nushell",
+    "branch": "main",
+    "language": "Rust",
+    "description": "A new type of shell"
+  },
+  {
+    "repo": "daniel3303/ClaudeCodeStatusLine",
+    "branch": "main",
+    "language": "Shell",
     "description": ""
   },
   {
-    "repo": "yeuxuan/openclaw-docs",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "openclaw 剖析、拆解、教程在线文档"
-  },
-  {
-    "repo": "VoctorX/All-the-Mods-11-Minecraft",
-    "branch": "main",
-    "language": "C++",
-    "description": "All the Mods 11 Download Minecraft 1.21 Release ATM11 GregTech Modern Questing Server Pack Performance Optimization Productive Bees Ad Astra Allthemodium Guide Multiplayer Gameplay Tutorial CurseForge Modrinth Latest Update Stable Build"
-  },
-  {
-    "repo": "spaceraccoon/vulnerability-spoiler-alert-action",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "GitHub Action to alert on security patches before the CVE drops."
-  },
-  {
-    "repo": "ForecastForge/coinbase-trading-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "coinbase trading bot, coinbase bot, AI/automated crypto trading, Coinbase Advanced Trade/Pro, spot and futures, grid DCA scalping arbitrage, copy and signal bots, strategy setup tutorial guide automation"
-  },
-  {
-    "repo": "mayfer/electrobun-macos-native-blur",
+    "repo": "apache/spark",
     "branch": "master",
-    "language": "TypeScript",
-    "description": "Enable background blur like a native app in Electrobun"
+    "language": "Scala",
+    "description": "Apache Spark - A unified analytics engine for large-scale data processing"
   },
   {
-    "repo": "openyak/desktop",
+    "repo": "encode/django-rest-framework",
+    "branch": "master",
+    "language": "Python",
+    "description": "Web APIs for Django. 🎸"
+  },
+  {
+    "repo": "WtxwNs/RepoCheck",
     "branch": "main",
     "language": "Python",
-    "description": "Yak is all you need"
+    "description": "A tool for analyzing and checking open-source repositories, especially when you are unsure whether they are truly open source."
   },
   {
-    "repo": "wh1te4ever/super-tart-vphone-writeup",
+    "repo": "termux/termux-packages",
+    "branch": "master",
+    "language": "Shell",
+    "description": "A package build system for Termux."
+  },
+  {
+    "repo": "joshavant/clawbox",
     "branch": "main",
-    "language": "Swift",
+    "language": "Python",
+    "description": "OpenClaw-ready macOS VMs"
+  },
+  {
+    "repo": "ylytdeng/wechat-decrypt",
+    "branch": "main",
+    "language": "Python",
+    "description": "WeChat 4.0 database decryptor - extract keys from memory, decrypt SQLCipher 4 databases, real-time message monitor"
+  },
+  {
+    "repo": "hiragram/claude-docker",
+    "branch": "main",
+    "language": "Shell",
     "description": ""
   },
   {
-    "repo": "appergb/openless",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Hold a key, speak, release — AI-polished text appears at your cursor in any app. Open-source voice input for macOS & Windows. (按住快捷键说话，松开即得润色后的文字)"
+    "repo": "quasarframework/quasar",
+    "branch": "dev",
+    "language": "JavaScript",
+    "description": "Quasar Framework - Build high-performance VueJS user interfaces in record time"
+  },
+  {
+    "repo": "supabase/supabase",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications."
   }
 ]
