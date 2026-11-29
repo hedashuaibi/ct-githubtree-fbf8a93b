@@ -1,146 +1,146 @@
 [
   {
-    "repo": "tensorflow/hub",
-    "branch": "master",
-    "language": "Python",
-    "description": "A library for transfer learning by reusing parts of TensorFlow models."
+    "repo": "brendazure/robinhood-meme-token-stock-launchpad",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "robinhood chain meme coin launchpad robinhood chain meme coin launchpad robinhood chain meme coin launchpad robinhood chain meme coin launchpad robinhood stock launchpad robinhood stock launchpad robinhood stock launchpad robinhood stock launchpad robinhood meme stock launchpad robinhood meme stock launchpad robinhood meme stock launchpad robinhood"
   },
   {
-    "repo": "SmileLikeYe/agent-chief",
+    "repo": "tigerless-labs/agent-memory",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "jaywcjlove/awesome-mac",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": " Now we have become very big, Different from the original idea. Collect premium software in various categories."
-  },
-  {
-    "repo": "trading-2028/polymarket-ai-trading",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Polymarket Polymarket AI trading AI trading prediction markets prediction markets paper trading paper trading OpenAI OpenAI Node.js Node.js Express Express Docker Docker CLOB CLOB mean reversion mean reversion dashboard dashboard crypto bot crypto bot SQLite SQLite automated trading automated trading API API research trading research trading"
-  },
-  {
-    "repo": "joeseesun/qiaomu-ai-prd",
-    "branch": "main",
-    "language": "Python",
-    "description": "Turn one-line product ideas into AI-implementable PRDs with speed-read cards, constraint layers, overdelivery ideas, metrics, and acceptance scripts."
-  },
-  {
-    "repo": "mksglu/claude-context-mode",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Stop losing context to large outputs."
-  },
-  {
-    "repo": "capybara-zy/xiaoye-ai",
-    "branch": "main",
-    "language": "Vue",
-    "description": ""
-  },
-  {
-    "repo": "spaceraccoon/vulnerability-spoiler-alert-action",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "GitHub Action to alert on security patches before the CVE drops."
-  },
-  {
-    "repo": "JuliusBrussee/caveman",
-    "branch": "main",
-    "language": "Python",
-    "description": "🪨 why use many token when few token do trick — Claude Code skill that cuts 75% of tokens by talking like caveman"
-  },
-  {
-    "repo": "owengretzinger/constellagent",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Desktop app for running multiple AI agents in parallel. Each agent gets its own terminal, editor, and git worktree, all in one window."
-  },
-  {
-    "repo": "HKUDS/MoChat",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "MoChat: Reconnecting the World through AI Agents (OpenClaw & nanobot & ClaudeCode) https://mochat.io"
-  },
-  {
-    "repo": "Neighbor-Z/SwiftMTP",
-    "branch": "main",
-    "language": "Swift",
-    "description": "A modern MTP device management tool for macOS."
-  },
-  {
-    "repo": "Klotzkette/claude-fuer-deutsches-recht",
-    "branch": "main",
-    "language": "Python",
-    "description": "⚠️ Experimentelle Skill-Sammlung für deutsches Recht (Arbeits-, Gesellschafts-, Insolvenz-, Datenschutz-, Prozessrecht u.a.) – inzwischen verbessert und im Alltag getestet, aber weiterhin Experiment. Bitte selber ausprobieren, Issues/PRs willkommen! Keine Rechtsberatung. Mandatsgeheimnis (§§ 203/204 StGB, § 43e BRAO), DSGVO, US-Transfer, KI-VO & Co"
-  },
-  {
-    "repo": "therealXiaomanChu/ex-skill",
-    "branch": "main",
-    "language": "Python",
-    "description": "把前任蒸馏成 AI Skill，用ta的方式跟你说话。Inspired by colleague-skill（同事skill）."
-  },
-  {
-    "repo": "AgriciDaniel/claude-seo",
-    "branch": "main",
-    "language": "Python",
-    "description": "Universal SEO skill for Claude Code. Comprehensive SEO analysis for any website or business type."
-  },
-  {
-    "repo": "mosaxiv/picoclaw",
-    "branch": "main",
-    "language": "Go",
-    "description": "Lightweight Personal AI Assistant (Single Binary, Simple Setup)"
-  },
-  {
-    "repo": "windowsMarketLab/polymarket-arbitrage-bot-v2",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket arbitrage bot V2 to interact with CLOB V2 polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot"
-  },
-  {
-    "repo": "ZettPW/KMSTools",
-    "branch": "main",
-    "language": "C#",
-    "description": "windows tool, office 2026 perpetual license command, net download, digital entitlement permanent custom host"
-  },
-  {
-    "repo": "ChristosChristofidis/awesome-deep-learning",
-    "branch": "master",
-    "language": "Other",
-    "description": "A curated list of awesome Deep Learning tutorials, projects and communities."
-  },
-  {
-    "repo": "dev-protocol/polymarket-copy-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot"
-  },
-  {
-    "repo": "sentrux/sentrux",
+    "repo": "mdspan/posix-sync",
     "branch": "main",
     "language": "Rust",
-    "description": "See what your AI agent is building. Real-time architecture visualization + structural quality scoring for AI-generated code. Pure Rust."
+    "description": "Idiomatic Rust interface for POSIX synchronisation primitives"
   },
   {
-    "repo": "mfornos/awesome-microservices",
-    "branch": "master",
-    "language": "Other",
-    "description": "A curated list of Microservice Architecture related principles and technologies."
+    "repo": "dmoshehun-prog/learn-from-materials",
+    "branch": "main",
+    "language": "Python",
+    "description": "Turn PDFs, books and papers into interactive learning webpages｜将复杂材料转化为可追溯、可测验、可做笔记的学习网页"
   },
   {
-    "repo": "chu2bard/pinion-os",
+    "repo": "HRuiCcc/RuiC-card-skill",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "全息闪卡 Codex Skill：一句话生成可拖转、会流光、带层次景深的 3D 闪卡网页，附可编辑 Blender 工程"
+  },
+  {
+    "repo": "Player-YN/PawWork_ZhuaZhua",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Paw Work - selection-first web agent for Chrome: select on the live page, describe the outcome, take away an editable office file. BYOK, sandboxed, no server."
+  },
+  {
+    "repo": "NIGos/dlss5-dx11-bridge",
+    "branch": "main",
+    "language": "C++",
+    "description": "Lets D3D12-only DLSS 5 Neural Rendering add-ons run in DirectX 11 games"
+  },
+  {
+    "repo": "Apeireth/Apeireth",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Apeireth — A Pure Safe Rust AGI Operating System & Cognitive Microkernel. 16 crates: continuous topological memory, causal world model, cognitive scheduler, Ember HUD, triple-onion security & portable USB agent."
+  },
+  {
+    "repo": "rokbenko/quackd",
+    "branch": "main",
+    "language": "Python",
+    "description": "🦆🧠 Give your Microduck a brain. Tell a small robot with two legs what you want in plain language. An LLM (Claude, OpenAI, Gemini, Grok, or a local model via Ollama, vLLM or llama.cpp) uses the skills it already has to do it. Includes a simulator, .duck task files, MCP and a flock mode where multiple simulated ducks cooperate. Apache 2.0 license."
+  },
+  {
+    "repo": "HEJustinSun/my-girlfriend-jingtian-latex",
+    "branch": "main",
+    "language": "TeX",
+    "description": ""
+  },
+  {
+    "repo": "Leveetememorialize/gta-6-download-cyberleek",
+    "branch": "main",
+    "language": "C#",
+    "description": "GTA 6 Alpha build leaked by CyberLeek. Full playable build with Vice City map, gameplay, cutscenes, and assets. Launcher is 100 MB — downloads the full 106 GB build during installation."
+  },
+  {
+    "repo": "david66l/Paw-memory",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Client SDK, Claude plugin and skill framework for the Pinion protocol. x402 micropayments on Base."
+    "description": ""
   },
   {
-    "repo": "louisho5/picobot",
+    "repo": "angusdevgo/IDM_Pro_Tool",
     "branch": "main",
-    "language": "Go",
-    "description": "A lightweight self-hosted bot in a single binary, written in Go."
+    "language": "C#",
+    "description": "现代化IDM激活与状态维护套件"
+  },
+  {
+    "repo": "crmne/fastpotify",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows."
+  },
+  {
+    "repo": "byJoey/warp-masque-actions",
+    "branch": "main",
+    "language": "Python",
+    "description": "GitHub Actions 自动生成 Cloudflare WARP (MASQUE) 密钥与 mihomo 配置，产物只存 artifact"
+  },
+  {
+    "repo": "sapientinc/PRAXIST",
+    "branch": "main",
+    "language": "Python",
+    "description": "Autonomous research system for measurable, computer-executable research."
+  },
+  {
+    "repo": "FlagOpen/InsertAny3D",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "SpatiaOS/Procedura",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Agentic 3D Modeling with Procedural Control — turns a text prompt into an editable parametric program, with optional per-part materials and articulation."
+  },
+  {
+    "repo": "AMAP-ML/DreamX-Creator",
+    "branch": "main",
+    "language": "Python",
+    "description": "Democratizing Native Audio-Video Generation at 2K Resolution"
+  },
+  {
+    "repo": "nateherkai/snagtime",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Free, self-hostable scheduling app with booking links, Google Calendar sync, SMTP notifications, and Stripe test payments."
+  },
+  {
+    "repo": "theo-kirby/tmax",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "kydlikebtc/awesome-grokbot",
+    "branch": "main",
+    "language": "Python",
+    "description": "361 live x.ai/bot shares for Grok Bot — every link status-checked, every row attributed. Bilingual EN/中文 catalog with a JSON schema, CI, and a searchable site."
+  },
+  {
+    "repo": "reiluisii/1-Click-DLSS5",
+    "branch": "main",
+    "language": "HLSL",
+    "description": "Universal Steam-style Game Center & 1-Click Neural DLSS 5 Injector for ALL PC Games (DX11/DX12/Vulkan) & All NVIDIA GeForce RTX 20, 30, 40 & 50 Series. Featuring 100% Native DLAA Feeder Mode, OptiScaler Bridge & Direct Injection."
+  },
+  {
+    "repo": "HaichaoLihc/create-photo-flipbook-ui",
+    "branch": "main",
+    "language": "Python",
+    "description": "Codex skill for building responsive 3D photo flipbook websites from user-supplied images"
   }
 ]

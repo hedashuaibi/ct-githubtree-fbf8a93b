@@ -1,8 +1,8 @@
 {
-  "repo": "fzakaria/tabernetes",
+  "repo": "AI-FanGe/A-MicroRobot-that-can-Rollerskate",
   "branch": "main",
-  "language": "Go",
-  "description": "A Kubernetes cluster whose nodes are browser tabs",
-  "stars": 244,
-  "forks": 10
+  "language": "Python",
+  "description": "A small desktop robot with LLM-based interactions and reinforcement learning capabilities that you can train to act as you want. And it can remember you！",
+  "stars": 262,
+  "forks": 51
 }
