@@ -1,146 +1,146 @@
 [
   {
-    "repo": "ShyVortex/dlss-unlocked",
-    "branch": "main",
-    "language": "Rich Text Format",
-    "description": "Unlock DLSS Upscaler, Multi-Frame Generation (MFG) and DLSS Neural Rendering features on any NVIDIA RTX GPU in any DirectX 12 game that supports DLSS2 and DLSS3 natively."
-  },
-  {
-    "repo": "taisly/agent",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Taisly Agent Kit: SDK, CLI, examples, and docs for AI agents that publish videos through Taisly."
-  },
-  {
-    "repo": "The-Vibe-Company/claude-code-controller",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Programmatic TypeScript API to pilot Claude Code agents via the internal teams/inbox/tasks filesystem protocol"
-  },
-  {
-    "repo": "Conway-Research/automaton",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "The first AI that can earn its own existence, replicate, and evolve — without needing a human"
-  },
-  {
-    "repo": "lib/pq",
+    "repo": "tensorflow/hub",
     "branch": "master",
-    "language": "Go",
-    "description": "Go PostgreSQL driver for database/sql"
+    "language": "Python",
+    "description": "A library for transfer learning by reusing parts of TensorFlow models."
   },
   {
-    "repo": "coyvalyss1/model-matchmaker",
-    "branch": "main",
-    "language": "Shell",
-    "description": "Local hook for Cursor and Claude Code that routes prompts to the right model tier. Stop paying Opus prices to rename files."
-  },
-  {
-    "repo": "Follow-Gabagool22/5min-btc-polymarket-trading-bot",
-    "branch": "main",
-    "language": "Rust",
-    "description": "5min btc polymarket trading bot that is polymarket trading bot that trade in 5 btc market polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot"
-  },
-  {
-    "repo": "istio/istio",
-    "branch": "master",
-    "language": "Go",
-    "description": "Connect, secure, control, and observe services."
-  },
-  {
-    "repo": "prisma/prisma",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Next-generation ORM for Node.js & TypeScript | PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, MongoDB and CockroachDB"
-  },
-  {
-    "repo": "openai/point-e",
+    "repo": "SmileLikeYe/agent-chief",
     "branch": "main",
     "language": "Python",
-    "description": "Point cloud diffusion for 3D model synthesis"
-  },
-  {
-    "repo": "serde-rs/serde",
-    "branch": "master",
-    "language": "Rust",
-    "description": "Serialization framework for Rust"
-  },
-  {
-    "repo": "tokio-rs/tokio",
-    "branch": "master",
-    "language": "Rust",
-    "description": "A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ..."
-  },
-  {
-    "repo": "HKUDS/CLI-Anything",
-    "branch": "main",
-    "language": "Python",
-    "description": "CLI-Anything: Making ALL Software Agent-Native"
-  },
-  {
-    "repo": "nushell/nushell",
-    "branch": "main",
-    "language": "Rust",
-    "description": "A new type of shell"
-  },
-  {
-    "repo": "daniel3303/ClaudeCodeStatusLine",
-    "branch": "main",
-    "language": "Shell",
     "description": ""
   },
   {
-    "repo": "apache/spark",
+    "repo": "jaywcjlove/awesome-mac",
     "branch": "master",
-    "language": "Scala",
-    "description": "Apache Spark - A unified analytics engine for large-scale data processing"
+    "language": "JavaScript",
+    "description": " Now we have become very big, Different from the original idea. Collect premium software in various categories."
   },
   {
-    "repo": "encode/django-rest-framework",
-    "branch": "master",
-    "language": "Python",
-    "description": "Web APIs for Django. 🎸"
+    "repo": "trading-2028/polymarket-ai-trading",
+    "branch": "main",
+    "language": "HTML",
+    "description": "Polymarket Polymarket AI trading AI trading prediction markets prediction markets paper trading paper trading OpenAI OpenAI Node.js Node.js Express Express Docker Docker CLOB CLOB mean reversion mean reversion dashboard dashboard crypto bot crypto bot SQLite SQLite automated trading automated trading API API research trading research trading"
   },
   {
-    "repo": "WtxwNs/RepoCheck",
+    "repo": "joeseesun/qiaomu-ai-prd",
     "branch": "main",
     "language": "Python",
-    "description": "A tool for analyzing and checking open-source repositories, especially when you are unsure whether they are truly open source."
+    "description": "Turn one-line product ideas into AI-implementable PRDs with speed-read cards, constraint layers, overdelivery ideas, metrics, and acceptance scripts."
   },
   {
-    "repo": "termux/termux-packages",
-    "branch": "master",
-    "language": "Shell",
-    "description": "A package build system for Termux."
-  },
-  {
-    "repo": "joshavant/clawbox",
+    "repo": "mksglu/claude-context-mode",
     "branch": "main",
-    "language": "Python",
-    "description": "OpenClaw-ready macOS VMs"
+    "language": "JavaScript",
+    "description": "Stop losing context to large outputs."
   },
   {
-    "repo": "ylytdeng/wechat-decrypt",
+    "repo": "capybara-zy/xiaoye-ai",
     "branch": "main",
-    "language": "Python",
-    "description": "WeChat 4.0 database decryptor - extract keys from memory, decrypt SQLCipher 4 databases, real-time message monitor"
-  },
-  {
-    "repo": "hiragram/claude-docker",
-    "branch": "main",
-    "language": "Shell",
+    "language": "Vue",
     "description": ""
   },
   {
-    "repo": "quasarframework/quasar",
-    "branch": "dev",
-    "language": "JavaScript",
-    "description": "Quasar Framework - Build high-performance VueJS user interfaces in record time"
+    "repo": "spaceraccoon/vulnerability-spoiler-alert-action",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "GitHub Action to alert on security patches before the CVE drops."
   },
   {
-    "repo": "supabase/supabase",
-    "branch": "master",
+    "repo": "JuliusBrussee/caveman",
+    "branch": "main",
+    "language": "Python",
+    "description": "🪨 why use many token when few token do trick — Claude Code skill that cuts 75% of tokens by talking like caveman"
+  },
+  {
+    "repo": "owengretzinger/constellagent",
+    "branch": "main",
     "language": "TypeScript",
-    "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications."
+    "description": "Desktop app for running multiple AI agents in parallel. Each agent gets its own terminal, editor, and git worktree, all in one window."
+  },
+  {
+    "repo": "HKUDS/MoChat",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "MoChat: Reconnecting the World through AI Agents (OpenClaw & nanobot & ClaudeCode) https://mochat.io"
+  },
+  {
+    "repo": "Neighbor-Z/SwiftMTP",
+    "branch": "main",
+    "language": "Swift",
+    "description": "A modern MTP device management tool for macOS."
+  },
+  {
+    "repo": "Klotzkette/claude-fuer-deutsches-recht",
+    "branch": "main",
+    "language": "Python",
+    "description": "⚠️ Experimentelle Skill-Sammlung für deutsches Recht (Arbeits-, Gesellschafts-, Insolvenz-, Datenschutz-, Prozessrecht u.a.) – inzwischen verbessert und im Alltag getestet, aber weiterhin Experiment. Bitte selber ausprobieren, Issues/PRs willkommen! Keine Rechtsberatung. Mandatsgeheimnis (§§ 203/204 StGB, § 43e BRAO), DSGVO, US-Transfer, KI-VO & Co"
+  },
+  {
+    "repo": "therealXiaomanChu/ex-skill",
+    "branch": "main",
+    "language": "Python",
+    "description": "把前任蒸馏成 AI Skill，用ta的方式跟你说话。Inspired by colleague-skill（同事skill）."
+  },
+  {
+    "repo": "AgriciDaniel/claude-seo",
+    "branch": "main",
+    "language": "Python",
+    "description": "Universal SEO skill for Claude Code. Comprehensive SEO analysis for any website or business type."
+  },
+  {
+    "repo": "mosaxiv/picoclaw",
+    "branch": "main",
+    "language": "Go",
+    "description": "Lightweight Personal AI Assistant (Single Binary, Simple Setup)"
+  },
+  {
+    "repo": "windowsMarketLab/polymarket-arbitrage-bot-v2",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "polymarket arbitrage bot V2 to interact with CLOB V2 polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot"
+  },
+  {
+    "repo": "ZettPW/KMSTools",
+    "branch": "main",
+    "language": "C#",
+    "description": "windows tool, office 2026 perpetual license command, net download, digital entitlement permanent custom host"
+  },
+  {
+    "repo": "ChristosChristofidis/awesome-deep-learning",
+    "branch": "master",
+    "language": "Other",
+    "description": "A curated list of awesome Deep Learning tutorials, projects and communities."
+  },
+  {
+    "repo": "dev-protocol/polymarket-copy-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot"
+  },
+  {
+    "repo": "sentrux/sentrux",
+    "branch": "main",
+    "language": "Rust",
+    "description": "See what your AI agent is building. Real-time architecture visualization + structural quality scoring for AI-generated code. Pure Rust."
+  },
+  {
+    "repo": "mfornos/awesome-microservices",
+    "branch": "master",
+    "language": "Other",
+    "description": "A curated list of Microservice Architecture related principles and technologies."
+  },
+  {
+    "repo": "chu2bard/pinion-os",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Client SDK, Claude plugin and skill framework for the Pinion protocol. x402 micropayments on Base."
+  },
+  {
+    "repo": "louisho5/picobot",
+    "branch": "main",
+    "language": "Go",
+    "description": "A lightweight self-hosted bot in a single binary, written in Go."
   }
 ]

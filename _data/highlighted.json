@@ -1,8 +1,8 @@
 {
-  "repo": "edsuuu/VI-BR-PORT",
+  "repo": "fzakaria/tabernetes",
   "branch": "main",
-  "language": "Rust",
-  "description": "Xbox Series X|S (Scarlett, GDK) compatibility layer for Windows: native D3D12 runtime and GFX10 to DXIL shader recompiler, tuned for 8 GB NVIDIA GPUs. Fork of VIctory. No game files.",
-  "stars": 236,
-  "forks": 52
+  "language": "Go",
+  "description": "A Kubernetes cluster whose nodes are browser tabs",
+  "stars": 244,
+  "forks": 10
 }
