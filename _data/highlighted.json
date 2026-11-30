@@ -1,8 +1,8 @@
 {
-  "repo": "AI-FanGe/A-MicroRobot-that-can-Rollerskate",
+  "repo": "TesfayeHansen835/comfyui-triton-windows-cuda-x64",
   "branch": "main",
   "language": "Python",
-  "description": "A small desktop robot with LLM-based interactions and reinforcement learning capabilities that you can train to act as you want. And it can remember you！",
-  "stars": 262,
-  "forks": 51
+  "description": "ComfyUI Triton Windows — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v1.0.6).",
+  "stars": 340,
+  "forks": 0
 }

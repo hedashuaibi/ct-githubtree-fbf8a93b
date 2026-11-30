@@ -1,146 +1,146 @@
 [
   {
-    "repo": "brendazure/robinhood-meme-token-stock-launchpad",
+    "repo": "T3-Content/quipslop",
     "branch": "main",
     "language": "TypeScript",
-    "description": "robinhood chain meme coin launchpad robinhood chain meme coin launchpad robinhood chain meme coin launchpad robinhood chain meme coin launchpad robinhood stock launchpad robinhood stock launchpad robinhood stock launchpad robinhood stock launchpad robinhood meme stock launchpad robinhood meme stock launchpad robinhood meme stock launchpad robinhood"
-  },
-  {
-    "repo": "tigerless-labs/agent-memory",
-    "branch": "main",
-    "language": "Python",
     "description": ""
   },
   {
-    "repo": "mdspan/posix-sync",
+    "repo": "WezTerp/daemon-pro",
     "branch": "main",
-    "language": "Rust",
-    "description": "Idiomatic Rust interface for POSIX synchronisation primitives"
+    "language": "HTML",
+    "description": "Daemon Pro: Complete Desktop Setup and Configuration Platform"
   },
   {
-    "repo": "dmoshehun-prog/learn-from-materials",
-    "branch": "main",
+    "repo": "nltk/nltk",
+    "branch": "develop",
     "language": "Python",
-    "description": "Turn PDFs, books and papers into interactive learning webpages｜将复杂材料转化为可追溯、可测验、可做笔记的学习网页"
+    "description": "NLTK Source"
   },
   {
-    "repo": "HRuiCcc/RuiC-card-skill",
+    "repo": "geoffreymcgill/react-native-collapsible",
+    "branch": "master",
+    "language": "Other",
+    "description": "Animated collapsible component for React Native, good for accordions, toggles etc"
+  },
+  {
+    "repo": "immerjs/immer",
     "branch": "main",
     "language": "JavaScript",
-    "description": "全息闪卡 Codex Skill：一句话生成可拖转、会流光、带层次景深的 3D 闪卡网页，附可编辑 Blender 工程"
+    "description": "Create the next immutable state by mutating the current one"
   },
   {
-    "repo": "Player-YN/PawWork_ZhuaZhua",
+    "repo": "socketio/socket.io",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "Paw Work - selection-first web agent for Chrome: select on the live page, describe the outcome, take away an editable office file. BYOK, sandboxed, no server."
+    "language": "TypeScript",
+    "description": "Realtime application framework (Node.JS server)"
   },
   {
-    "repo": "NIGos/dlss5-dx11-bridge",
+    "repo": "MatixYo/ESP32-Plane-Radar",
     "branch": "main",
     "language": "C++",
-    "description": "Lets D3D12-only DLSS 5 Neural Rendering add-ons run in DirectX 11 games"
+    "description": "Open-source ESP32 firmware for a 1.28″ round display that shows live ADS-B aircraft around your location as a sonar-style plane radar."
   },
   {
-    "repo": "Apeireth/Apeireth",
+    "repo": "numpy/numpy",
+    "branch": "main",
+    "language": "Python",
+    "description": "The fundamental package for scientific computing with Python."
+  },
+  {
+    "repo": "nhevers/claude-recall",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Long-term memory layer for Clawd & Claude Code that learns and recalls your project context automatically"
+  },
+  {
+    "repo": "Zcy233035/rl-explainer",
+    "branch": "main",
+    "language": "Svelte",
+    "description": "rl-explainer"
+  },
+  {
+    "repo": "TrendTechVista/polymarket-politics-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "polymarket politics bot polymarket politics bot polymarket politics bot polymarket politics bot polymarket politics bot polymarket politics bot polymarket politics bot polymarket politics bot polymarket politics bot polymarket politics bot polymarket politics bot polymarket politics bot polymarket politics bot polymarket politics bot"
+  },
+  {
+    "repo": "lynaghk/vibe",
     "branch": "main",
     "language": "Rust",
-    "description": "Apeireth — A Pure Safe Rust AGI Operating System & Cognitive Microkernel. 16 crates: continuous topological memory, causal world model, cognitive scheduler, Ember HUD, triple-onion security & portable USB agent."
+    "description": "Easy Linux virtual machine on MacOS to sandbox LLM agents."
   },
   {
-    "repo": "rokbenko/quackd",
-    "branch": "main",
-    "language": "Python",
-    "description": "🦆🧠 Give your Microduck a brain. Tell a small robot with two legs what you want in plain language. An LLM (Claude, OpenAI, Gemini, Grok, or a local model via Ollama, vLLM or llama.cpp) uses the skills it already has to do it. Includes a simulator, .duck task files, MCP and a flock mode where multiple simulated ducks cooperate. Apache 2.0 license."
-  },
-  {
-    "repo": "HEJustinSun/my-girlfriend-jingtian-latex",
-    "branch": "main",
-    "language": "TeX",
-    "description": ""
-  },
-  {
-    "repo": "Leveetememorialize/gta-6-download-cyberleek",
-    "branch": "main",
-    "language": "C#",
-    "description": "GTA 6 Alpha build leaked by CyberLeek. Full playable build with Vice City map, gameplay, cutscenes, and assets. Launcher is 100 MB — downloads the full 106 GB build during installation."
-  },
-  {
-    "repo": "david66l/Paw-memory",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "angusdevgo/IDM_Pro_Tool",
-    "branch": "main",
-    "language": "C#",
-    "description": "现代化IDM激活与状态维护套件"
-  },
-  {
-    "repo": "crmne/fastpotify",
+    "repo": "xiaguan/pegainfer",
     "branch": "main",
     "language": "Rust",
-    "description": "Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows."
+    "description": "Pure Rust + CUDA LLM inference engine"
   },
   {
-    "repo": "byJoey/warp-masque-actions",
+    "repo": "google/jax",
     "branch": "main",
     "language": "Python",
-    "description": "GitHub Actions 自动生成 Cloudflare WARP (MASQUE) 密钥与 mihomo 配置，产物只存 artifact"
+    "description": "Composable transformations of Python+NumPy programs: differentiate, vectorize, JIT to GPU/TPU, and more"
   },
   {
-    "repo": "sapientinc/PRAXIST",
+    "repo": "cft0808/edict",
     "branch": "main",
-    "language": "Python",
-    "description": "Autonomous research system for measurable, computer-executable research."
+    "language": "HTML",
+    "description": "🏛️ 三省六部制 · OpenClaw Multi-Agent Orchestration System — 9 specialized AI agents with real-time dashboard, model config, and full audit trails"
   },
   {
-    "repo": "FlagOpen/InsertAny3D",
+    "repo": "freqtrade/freqtrade",
+    "branch": "develop",
+    "language": "Python",
+    "description": "Free, open source crypto trading bot"
+  },
+  {
+    "repo": "SethGammon/Citadel",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Agent orchestration harness for Claude Code. Four-tier routing (/do), campaign persistence across sessions, parallel agents in isolated worktrees, discovery relay between waves, lifecycle hooks, circuit breaker, and 6 production-quality skills. From solo developer to institutional scale."
+  },
+  {
+    "repo": "faker-js/faker",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Generate massive amounts of fake data in the browser and node.js"
+  },
+  {
+    "repo": "chef/chef",
+    "branch": "main",
+    "language": "Ruby",
+    "description": "Chef Infra, a powerful automation platform that transforms infrastructure into code automating how infrastructure is configured, deployed and managed across any environment, at any scale"
+  },
+  {
+    "repo": "vmi-rs/ephemera",
+    "branch": "master",
+    "language": "Rust",
+    "description": "Multiplatform MEMORY.DMP analysis tool with a WinDbg flavor"
+  },
+  {
+    "repo": "ReactiveX/RxJava",
+    "branch": "3.x",
+    "language": "Java",
+    "description": "RxJava – Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observable sequences for the Java VM."
+  },
+  {
+    "repo": "krisrice/oracle-db-skills",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Oracle DB Skills is a curated library of 100+ practical, documentation-backed guides for working with Oracle Database, organized by domain"
+  },
+  {
+    "repo": "cksac/turboquant-model",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "SpatiaOS/Procedura",
+    "repo": "ynsmroztas/AndroHunter",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Agentic 3D Modeling with Procedural Control — turns a text prompt into an editable parametric program, with optional per-part materials and articulation."
-  },
-  {
-    "repo": "AMAP-ML/DreamX-Creator",
-    "branch": "main",
-    "language": "Python",
-    "description": "Democratizing Native Audio-Video Generation at 2K Resolution"
-  },
-  {
-    "repo": "nateherkai/snagtime",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Free, self-hostable scheduling app with booking links, Google Calendar sync, SMTP notifications, and Stripe test payments."
-  },
-  {
-    "repo": "theo-kirby/tmax",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "kydlikebtc/awesome-grokbot",
-    "branch": "main",
-    "language": "Python",
-    "description": "361 live x.ai/bot shares for Grok Bot — every link status-checked, every row attributed. Bilingual EN/中文 catalog with a JSON schema, CI, and a searchable site."
-  },
-  {
-    "repo": "reiluisii/1-Click-DLSS5",
-    "branch": "main",
-    "language": "HLSL",
-    "description": "Universal Steam-style Game Center & 1-Click Neural DLSS 5 Injector for ALL PC Games (DX11/DX12/Vulkan) & All NVIDIA GeForce RTX 20, 30, 40 & 50 Series. Featuring 100% Native DLAA Feeder Mode, OptiScaler Bridge & Direct Injection."
-  },
-  {
-    "repo": "HaichaoLihc/create-photo-flipbook-ui",
-    "branch": "main",
-    "language": "Python",
-    "description": "Codex skill for building responsive 3D photo flipbook websites from user-supplied images"
+    "language": "Java",
+    "description": "AndroHunter"
   }
 ]
