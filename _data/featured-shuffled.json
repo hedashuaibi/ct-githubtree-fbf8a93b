@@ -1,146 +1,146 @@
 [
   {
-    "repo": "T3-Content/quipslop",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "WezTerp/daemon-pro",
+    "repo": "alchaincyf/deepseek-harness-orange-book",
     "branch": "main",
     "language": "HTML",
-    "description": "Daemon Pro: Complete Desktop Setup and Configuration Platform"
+    "description": "DeepSeek Harness橙皮书《从开机到拆开》：完整系统提示词、129行启动清单、三份原始会话日志——官方文档没有的一手实测。PDF/EPUB/HTML免费下载"
   },
   {
-    "repo": "nltk/nltk",
-    "branch": "develop",
-    "language": "Python",
-    "description": "NLTK Source"
-  },
-  {
-    "repo": "geoffreymcgill/react-native-collapsible",
-    "branch": "master",
-    "language": "Other",
-    "description": "Animated collapsible component for React Native, good for accordions, toggles etc"
-  },
-  {
-    "repo": "immerjs/immer",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Create the next immutable state by mutating the current one"
-  },
-  {
-    "repo": "socketio/socket.io",
+    "repo": "windowsMarketLab/polymarket-arbitrage-bot-v2",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Realtime application framework (Node.JS server)"
+    "description": "polymarket arbitrage bot V2 to interact with CLOB V2 polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot"
   },
   {
-    "repo": "MatixYo/ESP32-Plane-Radar",
+    "repo": "kubernetes/kompose",
+    "branch": "master",
+    "language": "Go",
+    "description": "Convert Compose to Kubernetes"
+  },
+  {
+    "repo": "starkware-libs/cairo",
     "branch": "main",
+    "language": "Rust",
+    "description": "Cairo is the first Turing-complete language for creating provable programs for general computation."
+  },
+  {
+    "repo": "istio/api",
+    "branch": "master",
+    "language": "Go",
+    "description": "API definitions for the Istio project"
+  },
+  {
+    "repo": "pypa/pipx",
+    "branch": "main",
+    "language": "Python",
+    "description": "Install and Run Python Applications in Isolated Environments"
+  },
+  {
+    "repo": "testcontainers/testcontainers-java",
+    "branch": "main",
+    "language": "Java",
+    "description": "Testcontainers is a Java library that supports JUnit tests, providing lightweight, throwaway instances of common databases, Selenium web browsers, or anything else that can run in a Docker container."
+  },
+  {
+    "repo": "open-policy-agent/gatekeeper",
+    "branch": "master",
+    "language": "Go",
+    "description": "🐊 Policy Controller for Kubernetes"
+  },
+  {
+    "repo": "kubernetes-sigs/kind",
+    "branch": "main",
+    "language": "Go",
+    "description": "Kubernetes IN Docker - local clusters for testing Kubernetes"
+  },
+  {
+    "repo": "tj/commander.js",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "node.js command-line interfaces made easy"
+  },
+  {
+    "repo": "prusa3d/PrusaSlicer",
+    "branch": "master",
     "language": "C++",
-    "description": "Open-source ESP32 firmware for a 1.28″ round display that shows live ADS-B aircraft around your location as a sonar-style plane radar."
+    "description": "G-code generator for 3D printers (RepRap, Makerbot, Ultimaker etc.)"
   },
   {
-    "repo": "numpy/numpy",
+    "repo": "arduino/Arduino",
+    "branch": "master",
+    "language": "Java",
+    "description": "Arduino IDE 1.x"
+  },
+  {
+    "repo": "spring-projects/spring-data-jpa",
     "branch": "main",
-    "language": "Python",
-    "description": "The fundamental package for scientific computing with Python."
+    "language": "Java",
+    "description": "Simplifies the development of creating a JPA-based data access layer."
   },
   {
-    "repo": "nhevers/claude-recall",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Long-term memory layer for Clawd & Claude Code that learns and recalls your project context automatically"
-  },
-  {
-    "repo": "Zcy233035/rl-explainer",
-    "branch": "main",
-    "language": "Svelte",
-    "description": "rl-explainer"
-  },
-  {
-    "repo": "TrendTechVista/polymarket-politics-bot",
+    "repo": "electron-userland/electron-forge",
     "branch": "main",
     "language": "TypeScript",
-    "description": "polymarket politics bot polymarket politics bot polymarket politics bot polymarket politics bot polymarket politics bot polymarket politics bot polymarket politics bot polymarket politics bot polymarket politics bot polymarket politics bot polymarket politics bot polymarket politics bot polymarket politics bot polymarket politics bot"
+    "description": ":electron: A complete tool for building and publishing Electron applications"
   },
   {
-    "repo": "lynaghk/vibe",
+    "repo": "GrapheneOS/Camera",
     "branch": "main",
-    "language": "Rust",
-    "description": "Easy Linux virtual machine on MacOS to sandbox LLM agents."
+    "language": "Java",
+    "description": "Modern camera app focused on privacy and security with QR & barcode scanning."
   },
   {
-    "repo": "xiaguan/pegainfer",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Pure Rust + CUDA LLM inference engine"
+    "repo": "rvm/rvm",
+    "branch": "master",
+    "language": "Shell",
+    "description": "Ruby enVironment Manager (RVM)"
   },
   {
-    "repo": "google/jax",
-    "branch": "main",
-    "language": "Python",
-    "description": "Composable transformations of Python+NumPy programs: differentiate, vectorize, JIT to GPU/TPU, and more"
+    "repo": "nextcloud/ios",
+    "branch": "master",
+    "language": "Swift",
+    "description": "📱 Nextcloud iOS App"
   },
   {
-    "repo": "cft0808/edict",
+    "repo": "auth0/node-jsonwebtoken",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "JsonWebToken implementation for node.js http://self-issued.info/docs/draft-ietf-oauth-json-web-token.html"
+  },
+  {
+    "repo": "kubernetes/minikube",
+    "branch": "master",
+    "language": "Go",
+    "description": "Run Kubernetes locally"
+  },
+  {
+    "repo": "CalyxOS/calyxos",
     "branch": "main",
     "language": "HTML",
-    "description": "🏛️ 三省六部制 · OpenClaw Multi-Agent Orchestration System — 9 specialized AI agents with real-time dashboard, model config, and full audit trails"
+    "description": "CalyxOS - Google-free Android"
   },
   {
-    "repo": "freqtrade/freqtrade",
-    "branch": "develop",
-    "language": "Python",
-    "description": "Free, open source crypto trading bot"
-  },
-  {
-    "repo": "SethGammon/Citadel",
+    "repo": "yargs/yargs",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Agent orchestration harness for Claude Code. Four-tier routing (/do), campaign persistence across sessions, parallel agents in isolated worktrees, discovery relay between waves, lifecycle hooks, circuit breaker, and 6 production-quality skills. From solo developer to institutional scale."
+    "description": "yargs the modern, pirate-themed successor to optimist."
   },
   {
-    "repo": "faker-js/faker",
+    "repo": "elastic/kibana",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Generate massive amounts of fake data in the browser and node.js"
+    "description": "Your window into all of your data"
   },
   {
-    "repo": "chef/chef",
-    "branch": "main",
-    "language": "Ruby",
-    "description": "Chef Infra, a powerful automation platform that transforms infrastructure into code automating how infrastructure is configured, deployed and managed across any environment, at any scale"
-  },
-  {
-    "repo": "vmi-rs/ephemera",
+    "repo": "kubernetes-sigs/external-dns",
     "branch": "master",
-    "language": "Rust",
-    "description": "Multiplatform MEMORY.DMP analysis tool with a WinDbg flavor"
+    "language": "Go",
+    "description": "Configure external DNS servers dynamically from Kubernetes resources"
   },
   {
-    "repo": "ReactiveX/RxJava",
-    "branch": "3.x",
-    "language": "Java",
-    "description": "RxJava – Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observable sequences for the Java VM."
-  },
-  {
-    "repo": "krisrice/oracle-db-skills",
+    "repo": "knative/serving",
     "branch": "main",
-    "language": "Shell",
-    "description": "Oracle DB Skills is a curated library of 100+ practical, documentation-backed guides for working with Oracle Database, organized by domain"
-  },
-  {
-    "repo": "cksac/turboquant-model",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "ynsmroztas/AndroHunter",
-    "branch": "main",
-    "language": "Java",
-    "description": "AndroHunter"
+    "language": "Go",
+    "description": "Kubernetes-based, scale-to-zero, request-driven compute"
   }
 ]
