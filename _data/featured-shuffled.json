@@ -1,27 +1,93 @@
 [
   {
-    "repo": "alchaincyf/deepseek-harness-orange-book",
+    "repo": "simonmakzon/GitDeepSearch",
     "branch": "main",
-    "language": "HTML",
-    "description": "DeepSeek Harness橙皮书《从开机到拆开》：完整系统提示词、129行启动清单、三份原始会话日志——官方文档没有的一手实测。PDF/EPUB/HTML免费下载"
+    "language": "JavaScript",
+    "description": "GitDeepSearch - Deep search repository"
   },
   {
-    "repo": "windowsMarketLab/polymarket-arbitrage-bot-v2",
+    "repo": "mirarr-app/network-checker",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket arbitrage bot V2 to interact with CLOB V2 polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot"
+    "language": "Dart",
+    "description": ""
   },
   {
-    "repo": "kubernetes/kompose",
+    "repo": "keephq/keep",
+    "branch": "main",
+    "language": "Python",
+    "description": "The open-source AIOps and alert management platform"
+  },
+  {
+    "repo": "Zehong-Ma/PixelGen",
+    "branch": "main",
+    "language": "Python",
+    "description": "Official repository for “PixelGen: Pixel Diffusion Beats Latent Diffusion with Perceptual Loss”"
+  },
+  {
+    "repo": "huggingface/hf-agents",
+    "branch": "main",
+    "language": "Shell",
+    "description": "HF CLI extension to run local coding agent powered by llmfit and llama.cpp"
+  },
+  {
+    "repo": "antonmedv/fx",
     "branch": "master",
     "language": "Go",
-    "description": "Convert Compose to Kubernetes"
+    "description": "Terminal JSON viewer & processor"
   },
   {
-    "repo": "starkware-libs/cairo",
+    "repo": "jiaoyanming0-bot/OPAutoClicker",
     "branch": "main",
-    "language": "Rust",
-    "description": "Cairo is the first Turing-complete language for creating provable programs for general computation."
+    "language": "C#",
+    "description": "OP Auto Clicker: Fast click interval, milliseconds, seconds. Left, right, middle button. keyboard auto clicker Single, double, triple click. Repeat until stopped, fixed count. Current location, pick coordinates. Hotkey trigger, start stop shortcut. Record playback, macro, Roblox AFK, Minecraft, mouse emulator, portable."
+  },
+  {
+    "repo": "btahir/react-kino",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Cinematic scroll-driven storytelling for React"
+  },
+  {
+    "repo": "Juwluuu/Subnautica-2-Release",
+    "branch": "main",
+    "language": "C++",
+    "description": "Subnautica 2: Early Access release, Have Multiplayer 4-player co-op multiplayer, Planet Zazura exploration, DNA BioMod system, Tadpole modular submersible, new Leviathans list, CICADA crash site lore. Xbox Game Pass, Steam preload, base building blueprints, ocean currents, crafting recipes"
+  },
+  {
+    "repo": "jae-jae/fetcher-mcp",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "MCP server for fetch web page content using Playwright headless browser."
+  },
+  {
+    "repo": "nicepkg/ctxport",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Copy AI conversations as clean Markdown Context Bundles — one click from ChatGPT, Claude, Gemini, DeepSeek, Grok & GitHub. Copy from sidebar without opening. Zero upload, 100% local, open source."
+  },
+  {
+    "repo": "bedriyan/medkit-app",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "A voice-first AI patient simulator bringing the future of medical education to your browser, built with Claude Opus 4.7."
+  },
+  {
+    "repo": "Wechat-ggGitHub/wechat-claude-code",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Chat with Claude Code from WeChat - a Claude Code Skill"
+  },
+  {
+    "repo": "val1813/kwcode",
+    "branch": "master",
+    "language": "Python",
+    "description": "一个能持续增强本地开源模型的cli，专门为本地部署模型优化的coding窗口。目前仍然处于mvp未能大规模测试和端到端跑通，欢迎指正🙏🏻🙏🏻🙏🏻"
+  },
+  {
+    "repo": "FireRedTeam/FireRedASR2S",
+    "branch": "main",
+    "language": "Python",
+    "description": "FireRedASR2S is a SOTA Industrial-Grade All-in-One ASR system with ASR, VAD, LID, and Punc modules. FireRedASR2 supports Chinese (Mandarin, 20+ dialects/accents), English, code-switching, and singing lyrics recognition. FireRedVAD supports speech/singing/music in 100+ langs. FireRedLID supports 100+ langs and 20+ zh dialects."
   },
   {
     "repo": "istio/api",
@@ -30,117 +96,51 @@
     "description": "API definitions for the Istio project"
   },
   {
-    "repo": "pypa/pipx",
+    "repo": "kerlos/pordee",
     "branch": "main",
-    "language": "Python",
-    "description": "Install and Run Python Applications in Isolated Environments"
-  },
-  {
-    "repo": "testcontainers/testcontainers-java",
-    "branch": "main",
-    "language": "Java",
-    "description": "Testcontainers is a Java library that supports JUnit tests, providing lightweight, throwaway instances of common databases, Selenium web browsers, or anything else that can run in a Docker container."
-  },
-  {
-    "repo": "open-policy-agent/gatekeeper",
-    "branch": "master",
-    "language": "Go",
-    "description": "🐊 Policy Controller for Kubernetes"
-  },
-  {
-    "repo": "kubernetes-sigs/kind",
-    "branch": "main",
-    "language": "Go",
-    "description": "Kubernetes IN Docker - local clusters for testing Kubernetes"
-  },
-  {
-    "repo": "tj/commander.js",
-    "branch": "master",
     "language": "JavaScript",
-    "description": "node.js command-line interfaces made easy"
+    "description": "ตอบสั้นๆ ก็เข้าใจแบบพอดีๆ"
   },
   {
-    "repo": "prusa3d/PrusaSlicer",
-    "branch": "master",
-    "language": "C++",
-    "description": "G-code generator for 3D printers (RepRap, Makerbot, Ultimaker etc.)"
-  },
-  {
-    "repo": "arduino/Arduino",
-    "branch": "master",
-    "language": "Java",
-    "description": "Arduino IDE 1.x"
-  },
-  {
-    "repo": "spring-projects/spring-data-jpa",
-    "branch": "main",
-    "language": "Java",
-    "description": "Simplifies the development of creating a JPA-based data access layer."
-  },
-  {
-    "repo": "electron-userland/electron-forge",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ":electron: A complete tool for building and publishing Electron applications"
-  },
-  {
-    "repo": "GrapheneOS/Camera",
-    "branch": "main",
-    "language": "Java",
-    "description": "Modern camera app focused on privacy and security with QR & barcode scanning."
-  },
-  {
-    "repo": "rvm/rvm",
-    "branch": "master",
-    "language": "Shell",
-    "description": "Ruby enVironment Manager (RVM)"
-  },
-  {
-    "repo": "nextcloud/ios",
-    "branch": "master",
-    "language": "Swift",
-    "description": "📱 Nextcloud iOS App"
-  },
-  {
-    "repo": "auth0/node-jsonwebtoken",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "JsonWebToken implementation for node.js http://self-issued.info/docs/draft-ietf-oauth-json-web-token.html"
-  },
-  {
-    "repo": "kubernetes/minikube",
-    "branch": "master",
-    "language": "Go",
-    "description": "Run Kubernetes locally"
-  },
-  {
-    "repo": "CalyxOS/calyxos",
+    "repo": "hallucinogen/agent-viewer",
     "branch": "main",
     "language": "HTML",
-    "description": "CalyxOS - Google-free Android"
+    "description": "Kanban board for managing Claude Code agents in tmux"
   },
   {
-    "repo": "yargs/yargs",
+    "repo": "openwalrus/walrus",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Home of your agents"
+  },
+  {
+    "repo": "avaco-cloud/Vercel-XHTTP",
     "branch": "main",
     "language": "JavaScript",
-    "description": "yargs the modern, pirate-themed successor to optimist."
+    "description": "XHTTP relay for Xray/V2Ray on Vercel Edge — Complete Persian setup guide. Hide your origin server IP behind *.vercel.app"
   },
   {
-    "repo": "elastic/kibana",
+    "repo": "ZettPW/KMSTools",
+    "branch": "main",
+    "language": "C#",
+    "description": "windows tool, office 2026 perpetual license command, net download, digital entitlement permanent custom host"
+  },
+  {
+    "repo": "openai/openai-cookbook",
+    "branch": "main",
+    "language": "Jupyter Notebook",
+    "description": "Examples and guides for using the OpenAI API"
+  },
+  {
+    "repo": "gar212/VoidStrap-Roblox",
+    "branch": "main",
+    "language": "C++",
+    "description": "VoidStrap Roblox download bootstrapper launcher custom client optimization tools FPS unlocker utility scripts framework desktop app update manager setup installer repository."
+  },
+  {
+    "repo": "inbrainfun/inbrain",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Your window into all of your data"
-  },
-  {
-    "repo": "kubernetes-sigs/external-dns",
-    "branch": "master",
-    "language": "Go",
-    "description": "Configure external DNS servers dynamically from Kubernetes resources"
-  },
-  {
-    "repo": "knative/serving",
-    "branch": "main",
-    "language": "Go",
-    "description": "Kubernetes-based, scale-to-zero, request-driven compute"
+    "description": ""
   }
 ]
