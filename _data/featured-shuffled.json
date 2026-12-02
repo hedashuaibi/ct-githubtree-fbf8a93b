@@ -1,146 +1,146 @@
 [
   {
-    "repo": "simonmakzon/GitDeepSearch",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "GitDeepSearch - Deep search repository"
-  },
-  {
-    "repo": "mirarr-app/network-checker",
-    "branch": "main",
-    "language": "Dart",
-    "description": ""
-  },
-  {
-    "repo": "keephq/keep",
-    "branch": "main",
-    "language": "Python",
-    "description": "The open-source AIOps and alert management platform"
-  },
-  {
-    "repo": "Zehong-Ma/PixelGen",
-    "branch": "main",
-    "language": "Python",
-    "description": "Official repository for “PixelGen: Pixel Diffusion Beats Latent Diffusion with Perceptual Loss”"
-  },
-  {
-    "repo": "huggingface/hf-agents",
+    "repo": "hamelsmu/claude-review-loop",
     "branch": "main",
     "language": "Shell",
-    "description": "HF CLI extension to run local coding agent powered by llmfit and llama.cpp"
+    "description": "Claude Code plugin: automated code review loop with Codex"
   },
   {
-    "repo": "antonmedv/fx",
-    "branch": "master",
-    "language": "Go",
-    "description": "Terminal JSON viewer & processor"
-  },
-  {
-    "repo": "jiaoyanming0-bot/OPAutoClicker",
-    "branch": "main",
-    "language": "C#",
-    "description": "OP Auto Clicker: Fast click interval, milliseconds, seconds. Left, right, middle button. keyboard auto clicker Single, double, triple click. Repeat until stopped, fixed count. Current location, pick coordinates. Hotkey trigger, start stop shortcut. Record playback, macro, Roblox AFK, Minecraft, mouse emulator, portable."
-  },
-  {
-    "repo": "btahir/react-kino",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Cinematic scroll-driven storytelling for React"
-  },
-  {
-    "repo": "Juwluuu/Subnautica-2-Release",
-    "branch": "main",
-    "language": "C++",
-    "description": "Subnautica 2: Early Access release, Have Multiplayer 4-player co-op multiplayer, Planet Zazura exploration, DNA BioMod system, Tadpole modular submersible, new Leviathans list, CICADA crash site lore. Xbox Game Pass, Steam preload, base building blueprints, ocean currents, crafting recipes"
-  },
-  {
-    "repo": "jae-jae/fetcher-mcp",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "MCP server for fetch web page content using Playwright headless browser."
-  },
-  {
-    "repo": "nicepkg/ctxport",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Copy AI conversations as clean Markdown Context Bundles — one click from ChatGPT, Claude, Gemini, DeepSeek, Grok & GitHub. Copy from sidebar without opening. Zero upload, 100% local, open source."
-  },
-  {
-    "repo": "bedriyan/medkit-app",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "A voice-first AI patient simulator bringing the future of medical education to your browser, built with Claude Opus 4.7."
-  },
-  {
-    "repo": "Wechat-ggGitHub/wechat-claude-code",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Chat with Claude Code from WeChat - a Claude Code Skill"
-  },
-  {
-    "repo": "val1813/kwcode",
-    "branch": "master",
-    "language": "Python",
-    "description": "一个能持续增强本地开源模型的cli，专门为本地部署模型优化的coding窗口。目前仍然处于mvp未能大规模测试和端到端跑通，欢迎指正🙏🏻🙏🏻🙏🏻"
-  },
-  {
-    "repo": "FireRedTeam/FireRedASR2S",
+    "repo": "open-embodied/deephand",
     "branch": "main",
     "language": "Python",
-    "description": "FireRedASR2S is a SOTA Industrial-Grade All-in-One ASR system with ASR, VAD, LID, and Punc modules. FireRedASR2 supports Chinese (Mandarin, 20+ dialects/accents), English, code-switching, and singing lyrics recognition. FireRedVAD supports speech/singing/music in 100+ langs. FireRedLID supports 100+ langs and 20+ zh dialects."
+    "description": "DeepHand: 开源触觉灵巧手平台（UCLA RoMeLa MIDAS Hand 一比一复刻中文社区版）— 直驱低阻抗 · 283 三轴触觉 · 全栈软件开源"
   },
   {
-    "repo": "istio/api",
-    "branch": "master",
-    "language": "Go",
-    "description": "API definitions for the Istio project"
-  },
-  {
-    "repo": "kerlos/pordee",
+    "repo": "daimon3332/OutlookRegister",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "ตอบสั้นๆ ก็เข้าใจแบบพอดีๆ"
+    "language": "Python",
+    "description": ""
   },
   {
-    "repo": "hallucinogen/agent-viewer",
+    "repo": "rabeelaimony/Archive_Password_Recovery",
+    "branch": "main",
+    "language": "Python",
+    "description": "Recover forgotten passwords for ZIP, RAR, 7Z archives using brute-force, dictionary, or mask attacks. Useful for accessing old files."
+  },
+  {
+    "repo": "x4gKing/Amnezia-VPN-Config",
     "branch": "main",
     "language": "HTML",
-    "description": "Kanban board for managing Claude Code agents in tmux"
+    "description": ""
   },
   {
-    "repo": "openwalrus/walrus",
+    "repo": "NecroticAngel/Helldivers_2_Unlimited_Stratagems",
     "branch": "main",
-    "language": "Rust",
-    "description": "Home of your agents"
+    "language": "Python",
+    "description": "Unlimited stratagems, health, and ammo for Helldivers 2. Never run out of orbital strikes, unlimited health, and infinite ammo. Spread managed democracy."
   },
   {
-    "repo": "avaco-cloud/Vercel-XHTTP",
+    "repo": "sanjayragavendra/MecchaChameleon-AutoPaintTool",
+    "branch": "main",
+    "language": "Python",
+    "description": "Instant camouflage tool for Meccha Chameleon. Auto-detects surface color and paints you instantly."
+  },
+  {
+    "repo": "Vibhav11Krishna/Application_Uninstaller_Pro",
+    "branch": "main",
+    "language": "Python",
+    "description": "Uninstall applications completely, including leftover files and registry entries. Remove stubborn software."
+  },
+  {
+    "repo": "anthropics/zeta-23-lean",
+    "branch": "main",
+    "language": "Lean",
+    "description": ""
+  },
+  {
+    "repo": "steelbrain/metal2vulkan",
+    "branch": "master",
+    "language": "Rust",
+    "description": "Translate Metal AIR / LLVM IR to Vulkan SPIR-V with a native Rust emitter"
+  },
+  {
+    "repo": "aleksandr-alhoff/seo-landing",
+    "branch": "main",
+    "language": "HTML",
+    "description": "SEO Landing: Give your AI coding agent the capabilities of a senior Technical SEO engineer.  An agent skill for building high-performance, technically optimized SEO landing pages. Turn an AI coding agent into a technical SEO specialist.  Build and improve landing pages with: • 🚀 100/100 Google PageSpeed target • ⚡ Core Web Vitals optimization"
+  },
+  {
+    "repo": "glad47/Folder_Size_Analyzer",
+    "branch": "main",
+    "language": "Python",
+    "description": "Analyze folder sizes and see disk usage breakdown. Visualize with pie chart or tree map."
+  },
+  {
+    "repo": "real-Elysia886/Todo-Tree-Next",
     "branch": "main",
     "language": "JavaScript",
-    "description": "XHTTP relay for Xray/V2Ray on Vercel Edge — Complete Persian setup guide. Hide your origin server IP behind *.vercel.app"
+    "description": "Modern rewrite of Todo Tree — TypeScript + Rust architecture for blazing-fast TODO scanning in VS Code"
   },
   {
-    "repo": "ZettPW/KMSTools",
+    "repo": "sonicloudco/recorder",
+    "branch": "main",
+    "language": "Objective-C",
+    "description": "Recorder Sdk"
+  },
+  {
+    "repo": "jazzzooo/buz",
+    "branch": "master",
+    "language": "Zig",
+    "description": "A fork of Bun based on modern Zig"
+  },
+  {
+    "repo": "mikiarlo3/awesome-growth-hacking-skills",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Find agentic growth hacking skills for Claude, ChatGPT, Manus | by enso.bot"
+  },
+  {
+    "repo": "OpenBMB/StaffDeck",
+    "branch": "main",
+    "language": "Python",
+    "description": "Enterprise Digital Employee Platform"
+  },
+  {
+    "repo": "CaptainCodex/Among_Us_Ghost_Mode",
+    "branch": "main",
+    "language": "Python",
+    "description": "See all roles, tasks, and chat logs in Among Us. Ghost vision, task tracker, role reveal, and chat logger. Host or client."
+  },
+  {
+    "repo": "mikiarlo3/ai-copywriter",
+    "branch": "claude/humanizer-copywriting-skill-u5x4vd",
+    "language": "Python",
+    "description": "An AI copywriter that uses real copywriting skills + real marketing knowledge with human tone."
+  },
+  {
+    "repo": "florinp93/hells-gate-recomp",
     "branch": "main",
     "language": "C#",
-    "description": "windows tool, office 2026 perpetual license command, net download, digital entitlement permanent custom host"
+    "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)"
   },
   {
-    "repo": "openai/openai-cookbook",
+    "repo": "tryOpenRAM/OpenRAM",
     "branch": "main",
-    "language": "Jupyter Notebook",
-    "description": "Examples and guides for using the OpenAI API"
+    "language": "Vue",
+    "description": "Rent GPUs and run any AI model, paid in SOL. Buy with $RAM and every $RAM spent gets burned."
   },
   {
-    "repo": "gar212/VoidStrap-Roblox",
+    "repo": "blairxu13/persona3-website",
     "branch": "main",
-    "language": "C++",
-    "description": "VoidStrap Roblox download bootstrapper launcher custom client optimization tools FPS unlocker utility scripts framework desktop app update manager setup installer repository."
+    "language": "JavaScript",
+    "description": ""
   },
   {
-    "repo": "inbrainfun/inbrain",
+    "repo": "rahul03524/YellowKey-Bitlocker",
     "branch": "main",
     "language": "TypeScript",
-    "description": ""
+    "description": "YellowKey Github: bitlocker encryption bypass tool, winre physical access zero-day exploit, chaotic eclipse nightmare-eclipse github, tpm-only default configuration vulnerability. windows 11 server 2022 2025 unpatched, fstx folder system volume information, transactional ntfs metadata exploit, usb"
+  },
+  {
+    "repo": "shitagaki-lab/see-through",
+    "branch": "main",
+    "language": "Jupyter Notebook",
+    "description": "Single-image Layer Decomposition for Anime Characters (SIGGRAPH 2026, Conditionally Accepted)"
   }
 ]
