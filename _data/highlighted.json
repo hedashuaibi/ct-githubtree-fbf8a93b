@@ -1,8 +1,8 @@
 {
-  "repo": "oatraven/pro-tools-audio-x64",
+  "repo": "ronalde2781/pictory-ai-pro",
   "branch": "main",
-  "language": "Python",
-  "description": "Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools",
-  "stars": 652,
-  "forks": 17
+  "language": "Rust",
+  "description": "Pictory AI Pro for Windows 10/11. Turns long videos and text scripts into short branded clips with AI, auto captions and voiceover, then exports them for social media and presentations.",
+  "stars": 330,
+  "forks": 0
 }

@@ -1,146 +1,146 @@
 [
   {
-    "repo": "hamelsmu/claude-review-loop",
-    "branch": "main",
-    "language": "Shell",
-    "description": "Claude Code plugin: automated code review loop with Codex"
-  },
-  {
-    "repo": "open-embodied/deephand",
+    "repo": "alainnothere/llm-circuit-finder",
     "branch": "main",
     "language": "Python",
-    "description": "DeepHand: 开源触觉灵巧手平台（UCLA RoMeLa MIDAS Hand 一比一复刻中文社区版）— 直驱低阻抗 · 283 三轴触觉 · 全栈软件开源"
+    "description": "I replicated Ng's RYS method and found that duplicating 3 specific layers in Qwen2.5-32B boosts reasoning by 17% and duplicating layers 12-14 in Devstral-24B improves logical deduction from 0.22→0.76 on BBH — no training, no weight changes, just routing hidden states through the same circuit twice. Tools included. Two AMD GPUs, one evening."
   },
   {
-    "repo": "daimon3332/OutlookRegister",
+    "repo": "google-deepmind/alphaprotein-novo",
     "branch": "main",
     "language": "Python",
-    "description": ""
+    "description": "AlphaProtein Novo"
   },
   {
-    "repo": "rabeelaimony/Archive_Password_Recovery",
-    "branch": "main",
-    "language": "Python",
-    "description": "Recover forgotten passwords for ZIP, RAR, 7Z archives using brute-force, dictionary, or mask attacks. Useful for accessing old files."
-  },
-  {
-    "repo": "x4gKing/Amnezia-VPN-Config",
-    "branch": "main",
-    "language": "HTML",
-    "description": ""
-  },
-  {
-    "repo": "NecroticAngel/Helldivers_2_Unlimited_Stratagems",
-    "branch": "main",
-    "language": "Python",
-    "description": "Unlimited stratagems, health, and ammo for Helldivers 2. Never run out of orbital strikes, unlimited health, and infinite ammo. Spread managed democracy."
-  },
-  {
-    "repo": "sanjayragavendra/MecchaChameleon-AutoPaintTool",
-    "branch": "main",
-    "language": "Python",
-    "description": "Instant camouflage tool for Meccha Chameleon. Auto-detects surface color and paints you instantly."
-  },
-  {
-    "repo": "Vibhav11Krishna/Application_Uninstaller_Pro",
-    "branch": "main",
-    "language": "Python",
-    "description": "Uninstall applications completely, including leftover files and registry entries. Remove stubborn software."
-  },
-  {
-    "repo": "anthropics/zeta-23-lean",
-    "branch": "main",
-    "language": "Lean",
-    "description": ""
-  },
-  {
-    "repo": "steelbrain/metal2vulkan",
-    "branch": "master",
-    "language": "Rust",
-    "description": "Translate Metal AIR / LLVM IR to Vulkan SPIR-V with a native Rust emitter"
-  },
-  {
-    "repo": "aleksandr-alhoff/seo-landing",
-    "branch": "main",
-    "language": "HTML",
-    "description": "SEO Landing: Give your AI coding agent the capabilities of a senior Technical SEO engineer.  An agent skill for building high-performance, technically optimized SEO landing pages. Turn an AI coding agent into a technical SEO specialist.  Build and improve landing pages with: • 🚀 100/100 Google PageSpeed target • ⚡ Core Web Vitals optimization"
-  },
-  {
-    "repo": "glad47/Folder_Size_Analyzer",
-    "branch": "main",
-    "language": "Python",
-    "description": "Analyze folder sizes and see disk usage breakdown. Visualize with pie chart or tree map."
-  },
-  {
-    "repo": "real-Elysia886/Todo-Tree-Next",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Modern rewrite of Todo Tree — TypeScript + Rust architecture for blazing-fast TODO scanning in VS Code"
-  },
-  {
-    "repo": "sonicloudco/recorder",
-    "branch": "main",
-    "language": "Objective-C",
-    "description": "Recorder Sdk"
-  },
-  {
-    "repo": "jazzzooo/buz",
-    "branch": "master",
-    "language": "Zig",
-    "description": "A fork of Bun based on modern Zig"
-  },
-  {
-    "repo": "mikiarlo3/awesome-growth-hacking-skills",
-    "branch": "main",
-    "language": "Shell",
-    "description": "Find agentic growth hacking skills for Claude, ChatGPT, Manus | by enso.bot"
-  },
-  {
-    "repo": "OpenBMB/StaffDeck",
-    "branch": "main",
-    "language": "Python",
-    "description": "Enterprise Digital Employee Platform"
-  },
-  {
-    "repo": "CaptainCodex/Among_Us_Ghost_Mode",
-    "branch": "main",
-    "language": "Python",
-    "description": "See all roles, tasks, and chat logs in Among Us. Ghost vision, task tracker, role reveal, and chat logger. Host or client."
-  },
-  {
-    "repo": "mikiarlo3/ai-copywriter",
-    "branch": "claude/humanizer-copywriting-skill-u5x4vd",
-    "language": "Python",
-    "description": "An AI copywriter that uses real copywriting skills + real marketing knowledge with human tone."
-  },
-  {
-    "repo": "florinp93/hells-gate-recomp",
-    "branch": "main",
-    "language": "C#",
-    "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)"
-  },
-  {
-    "repo": "tryOpenRAM/OpenRAM",
-    "branch": "main",
-    "language": "Vue",
-    "description": "Rent GPUs and run any AI model, paid in SOL. Buy with $RAM and every $RAM spent gets burned."
-  },
-  {
-    "repo": "blairxu13/persona3-website",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": ""
-  },
-  {
-    "repo": "rahul03524/YellowKey-Bitlocker",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "YellowKey Github: bitlocker encryption bypass tool, winre physical access zero-day exploit, chaotic eclipse nightmare-eclipse github, tpm-only default configuration vulnerability. windows 11 server 2022 2025 unpatched, fstx folder system volume information, transactional ntfs metadata exploit, usb"
-  },
-  {
-    "repo": "shitagaki-lab/see-through",
+    "repo": "google-research/vision_transformer",
     "branch": "main",
     "language": "Jupyter Notebook",
-    "description": "Single-image Layer Decomposition for Anime Characters (SIGGRAPH 2026, Conditionally Accepted)"
+    "description": "Vision Transformer in JAX."
+  },
+  {
+    "repo": "sanketagarwal/hyperliquid-trading-agent",
+    "branch": "master",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "bahdotsh/mdterm",
+    "branch": "main",
+    "language": "Rust",
+    "description": "A terminal-based Markdown browser."
+  },
+  {
+    "repo": "luolangaga/tubatool",
+    "branch": "master",
+    "language": "C#",
+    "description": ""
+  },
+  {
+    "repo": "logseq/logseq",
+    "branch": "master",
+    "language": "Clojure",
+    "description": "A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://discuss.logseq.com/t/logseq-product-roadmap/34267"
+  },
+  {
+    "repo": "k3s-io/k3s",
+    "branch": "master",
+    "language": "Go",
+    "description": "Lightweight Kubernetes"
+  },
+  {
+    "repo": "typicode/json-server",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "Get a full fake REST API with zero coding in less than 30 seconds (seriously)"
+  },
+  {
+    "repo": "chartist/chartist",
+    "branch": "develop",
+    "language": "Ruby",
+    "description": "Final Project @ Makers Academy"
+  },
+  {
+    "repo": "docmd-io/docmd",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Build production-ready documentation from Markdown in seconds. No React, no bloat, just content."
+  },
+  {
+    "repo": "d-samaun/Tomodachi-Share-Mii",
+    "branch": "main",
+    "language": "C#",
+    "description": "tomodachi share mii tomodachi life mii sharing qr codes mii editor database github web utility export mii import mii nintendo 3ds citra emulator save editor avatar generator custom miis collection archive fan made project open source browser app"
+  },
+  {
+    "repo": "pixijs/pixijs",
+    "branch": "dev",
+    "language": "TypeScript",
+    "description": "The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer."
+  },
+  {
+    "repo": "dev-protocol/polymarket-arbitrage-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Polymarket arbitrage bot || Dump Hedge Strategy || detect arbitrage opportunity between UP & Down token prices movement - RTDS based strategical Bot"
+  },
+  {
+    "repo": "Justineo/working-with-ai",
+    "branch": "main",
+    "language": "HTML",
+    "description": "Working with AI - presentation slides"
+  },
+  {
+    "repo": "LadybirdBrowser/ladybird",
+    "branch": "master",
+    "language": "C++",
+    "description": "Truly independent web browser"
+  },
+  {
+    "repo": "vapor/vapor",
+    "branch": "main",
+    "language": "Swift",
+    "description": "💧 A server-side Swift HTTP web framework."
+  },
+  {
+    "repo": "KorroAi/drunk-claude",
+    "branch": "master",
+    "language": "TeX",
+    "description": "Drunk Claude : intensity slider (0.1 tipsy to 1.0 blackout), 5 moods, 8 creative techniques. The unfiltered genius skill for Claude Code. MIT."
+  },
+  {
+    "repo": "testcontainers/testcontainers-java",
+    "branch": "main",
+    "language": "Java",
+    "description": "Testcontainers is a Java library that supports JUnit tests, providing lightweight, throwaway instances of common databases, Selenium web browsers, or anything else that can run in a Docker container."
+  },
+  {
+    "repo": "CompVis/latent-diffusion",
+    "branch": "main",
+    "language": "Jupyter Notebook",
+    "description": "High-Resolution Image Synthesis with Latent Diffusion Models"
+  },
+  {
+    "repo": "op7418/guizang-social-card-skill",
+    "branch": "main",
+    "language": "HTML",
+    "description": "🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对"
+  },
+  {
+    "repo": "marktext/marktext",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "📝A simple and elegant markdown editor, available for Linux, macOS and Windows."
+  },
+  {
+    "repo": "Joefix2010/Jenny-Mod-Minecraft-ALL-Versions",
+    "branch": "main",
+    "language": "C++",
+    "description": "Jenny Mod Minecraft ALL Versions — complete collection of Jenny Mod for every Minecraft version from 1.8 to 1.21.5. Add a fully customizable interactive companion character with animations, outfits, and multiplayer support."
+  },
+  {
+    "repo": "requirejs/requirejs",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "A file and module loader for JavaScript"
   }
 ]
