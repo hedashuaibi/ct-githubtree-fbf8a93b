@@ -1,146 +1,146 @@
 [
   {
-    "repo": "ossu/computer-science",
-    "branch": "master",
-    "language": "HTML",
-    "description": "🎓 Path to a free self-taught education in Computer Science!"
-  },
-  {
-    "repo": "ai-twinkle/rlhf-book-zh-tw",
+    "repo": "harrymunro/nelson",
     "branch": "main",
-    "language": "HTML",
-    "description": "《Reinforcement Learning from Human Feedback》繁體中文全譯本＋每章互動實驗 | Unofficial zh-TW community translation of the RLHF Book with interactive labs"
+    "language": "Shell",
+    "description": "A Claude Code skill for coordinating agent work based on a Royal Navy themed framework. It provides structured sailing orders, battle plans, action stations, and a captain's log to manage complex tasks; from single-session work through to parallel subagent squadrons."
   },
   {
-    "repo": "rasoir0591/Crosshair-X",
+    "repo": "MUSE-AI-Lab/Concept-Brittleness",
+    "branch": "main",
+    "language": "Python",
+    "description": "Concept Brittleness"
+  },
+  {
+    "repo": "lifedever/TaskTick",
+    "branch": "main",
+    "language": "Swift",
+    "description": "A native macOS app for managing scheduled tasks. Built with SwiftUI + SwiftData. Menu bar resident, cron expressions, script execution, and more."
+  },
+  {
+    "repo": "mantinedev/mantine",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "A fully featured React components library"
+  },
+  {
+    "repo": "unicodeveloper/globalthreatmap",
     "branch": "main",
     "language": "TypeScript",
-    "description": "crosshair x steam download custom crosshair free overlay extension torrent valorant cs2 apex pro settings windows"
+    "description": "Global threat map. Learn wars, conflicts, military bases and history of nations."
   },
   {
-    "repo": "YunjueTech/Yunjue-Agent",
+    "repo": "zarazhangrui/youtube-to-ebook",
     "branch": "main",
     "language": "Python",
-    "description": "Yunjue Agent: A Fully Reproducible, Zero-Start In-Situ Self-Evolving Agent System for Open-Ended Tasks"
+    "description": "Claude skill for turning YouTube transcripts from your favorite channels into EPUB ebooks, delivered to your email inbox regularly"
   },
   {
-    "repo": "Astraltenprosper/uncensored-ai-image-video-generator",
+    "repo": "Blimp-Labs/claude-usage-bar",
     "branch": "main",
-    "language": "Python",
-    "description": "AI tool for generating uncensored images and videos (18+)"
+    "language": "Swift",
+    "description": "A macOS menu bar app that shows your Claude API usage at a glance"
   },
   {
-    "repo": "googleapis/python-storage",
-    "branch": "main",
-    "language": "Python",
-    "description": "Python SDK for GCS (Google Cloud Storage)"
-  },
-  {
-    "repo": "Bhojendra-dev/LSFG-Desktop",
-    "branch": "main",
-    "language": "C++",
-    "description": "lossless scaling steam desck download github reddit android lsfg 3 frame generation best settings upscaling ai ls1 fsr nis integer scaling windows 11 steam deck decky loader lsfg-vk setup"
-  },
-  {
-    "repo": "scrapy/scrapy",
-    "branch": "master",
-    "language": "Python",
-    "description": "Scrapy, a fast high-level web crawling & scraping framework for Python."
-  },
-  {
-    "repo": "millionco/debug-agent",
+    "repo": "ochyai/open-japan-politech-platform",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Debugging skill for AI agents"
+    "description": "政党・企業によらない政治のデジタル化オープンソース基盤"
   },
   {
-    "repo": "epiral/agent-clip",
-    "branch": "main",
-    "language": "Go",
-    "description": "AI Agent as a Pinix Clip — agentic loop with memory, tools, and vision"
-  },
-  {
-    "repo": "JasonLam08/cursor_agent_status_light",
-    "branch": "main",
-    "language": "C++",
-    "description": "A BLE-powered status light for Cursor Agent, using ESP32-C3 to visualize AI coding states such as thinking, busy,  success, error, and waiting for user action. 基于 ESP32-C3 的 Cursor Agent BLE 状态灯，用红绿灯直观显示 AI 编程过程中的思考、忙碌、成功、错误以及等待用户操作 等状态。"
-  },
-  {
-    "repo": "sstklen/trump-code",
+    "repo": "QwenLM/Qwen3-TTS",
     "branch": "main",
     "language": "Python",
-    "description": "AI cryptanalysis of Trump's social media posts × stock market impact. 31.5M models tested, 551 survivors, 61.3% hit rate. Live dashboard + open data + API."
+    "description": "Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Cloud, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning."
   },
   {
-    "repo": "qwikverse/qwik",
+    "repo": "mo1app/pipemagic",
     "branch": "main",
+    "language": "TypeScript",
+    "description": "Visual image processing pipeline editor"
+  },
+  {
+    "repo": "Zyora-Dev/zse",
+    "branch": "main",
+    "language": "Python",
+    "description": "Zyora Server Inference Engine for LLM ."
+  },
+  {
+    "repo": "dair-ai/ML-Papers-Explained",
+    "branch": "gh-pages",
     "language": "Other",
-    "description": "The HTML-first framework. Instant apps of any size with ~ 1kb JS"
+    "description": "Explanation to key concepts in ML"
   },
   {
-    "repo": "spring-projects/spring-boot",
+    "repo": "huggingface/diffusers",
     "branch": "main",
-    "language": "Java",
-    "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss."
-  },
-  {
-    "repo": "AUTOMATIC1111/stable-diffusion-webui",
-    "branch": "master",
     "language": "Python",
-    "description": "Stable Diffusion web UI"
+    "description": "🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch."
   },
   {
-    "repo": "0xSero/pi-brain",
+    "repo": "paid-tw/skills",
+    "branch": "main",
+    "language": "PHP",
+    "description": "台灣第三方金流 Skills for AI Agents - 藍新金流、綠界科技 ECPay、統一金流 PAYUNi"
+  },
+  {
+    "repo": "Prismer-AI/Prismer",
+    "branch": "main",
+    "language": "Python",
+    "description": "Open Source OpenAI Prism Alternative"
+  },
+  {
+    "repo": "videojs/video.js",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Video.js - open source HTML5 video player"
+  },
+  {
+    "repo": "anthropics/claudes-c-compiler",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Claude Opus 4.6 wrote a dependency-free C compiler in Rust, with backends targeting x86 (64- and 32-bit), ARM, and RISC-V, capable of compiling a booting Linux kernel."
+  },
+  {
+    "repo": "immich-app/immich",
     "branch": "main",
     "language": "TypeScript",
-    "description": ""
+    "description": "High performance self-hosted photo and video management solution."
   },
   {
-    "repo": "cncf/toc",
+    "repo": "balancer/balancer-v2-monorepo",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Balancer V2 Monorepo"
+  },
+  {
+    "repo": "THUDM/CogVLM",
+    "branch": "main",
+    "language": "Python",
+    "description": "a state-of-the-art-level open visual language model | 多模态预训练模型"
+  },
+  {
+    "repo": "python-telegram-bot/python-telegram-bot",
+    "branch": "master",
+    "language": "Python",
+    "description": "We have made you a wrapper you can't refuse"
+  },
+  {
+    "repo": "kristelTech/make_me_a_meme",
+    "branch": "main",
+    "language": "Python",
+    "description": "This repository detects your facial expressions and matches you with a famous meme."
+  },
+  {
+    "repo": "Gentleman-Programming/engram",
     "branch": "main",
     "language": "Go",
-    "description": "⚖️ The CNCF Technical Oversight Committee (TOC) is the technical governing body of the CNCF Foundation."
+    "description": "Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI."
   },
   {
-    "repo": "prettier/eslint-plugin-prettier",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "ESLint plugin for Prettier formatting"
-  },
-  {
-    "repo": "beeware/briefcase",
-    "branch": "main",
-    "language": "Python",
-    "description": "Tools to support converting a Python project into a standalone native application."
-  },
-  {
-    "repo": "iluwatar/java-design-patterns",
+    "repo": "starship/starship",
     "branch": "master",
-    "language": "Java",
-    "description": "Design patterns implemented in Java"
-  },
-  {
-    "repo": "ghostwright/phantom",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "An AI co-worker with its own computer. Self-evolving, persistent memory, MCP server, secure credential collection, email identity. Built on the Claude Agent SDK."
-  },
-  {
-    "repo": "silverstein/minutes",
-    "branch": "main",
     "language": "Rust",
-    "description": "Every meeting, every idea, every voice note — searchable by your AI. Open-source, privacy-first conversation memory layer."
-  },
-  {
-    "repo": "swc-project/swc",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Rust-based platform for the Web"
-  },
-  {
-    "repo": "hammerjs/hammer.js",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "A javascript library for multi-touch gestures :// You can touch this"
+    "description": "☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!"
   }
 ]
