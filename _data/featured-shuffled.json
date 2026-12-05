@@ -1,146 +1,146 @@
 [
   {
-    "repo": "buaochatuqa/open-source-games",
+    "repo": "BlueSharks-apps/Gemini-app-windows",
+    "branch": "main",
+    "language": "C#",
+    "description": "chatgpt google gemini pro ai flash 3.5 app windows  download pc google ai desktop client windows 11 10 official application free exe install shortcut workspace chat assistant"
+  },
+  {
+    "repo": "m1ckc3s/claude-status-bar",
+    "branch": "main",
+    "language": "Swift",
+    "description": "A tiny macOS menu bar status indicator for Claude Code: animated spark, elapsed timer, and open/close lifecycle."
+  },
+  {
+    "repo": "kouhxp/yapsnap",
     "branch": "main",
     "language": "Python",
-    "description": "A list of open source games."
+    "description": "Snap any video URL or audio file into plaintext. No GPU. No cloud. One command."
   },
   {
-    "repo": "buaacyw/code-world-model",
+    "repo": "chiefautism/privacy-parser",
     "branch": "main",
     "language": "Python",
-    "description": "Code World Model  Official Repo"
+    "description": "Reverse of OpenAI Privacy Filter: same 1.5B model, returns PII as structured spans instead of masking."
   },
   {
-    "repo": "LazyVim/LazyVim",
-    "branch": "main",
-    "language": "Lua",
-    "description": "Neovim config for the lazy"
-  },
-  {
-    "repo": "canwhite/MicroRAG",
-    "branch": "main",
-    "language": "Python",
-    "description": "The minimal implementation of rag"
-  },
-  {
-    "repo": "anima-aios/anima",
-    "branch": "main",
-    "language": "Python",
-    "description": "Growth Visible, Cognition Measurable"
-  },
-  {
-    "repo": "WenXiaoWendy/cyberboss",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": ""
-  },
-  {
-    "repo": "microsoft/guidance",
-    "branch": "main",
-    "language": "Jupyter Notebook",
-    "description": "A guidance language for controlling large language models."
-  },
-  {
-    "repo": "paraschopra/make-pages-interactive",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": ""
-  },
-  {
-    "repo": "kepengxu/PRISM-VL",
-    "branch": "main",
-    "language": "Python",
-    "description": "PRISM-VL studies measurement-grounded VLM learning with RAW-derived Meas.-XYZ inputs, camera-conditioned grounding, and exposure-bracketed supervision transfer."
-  },
-  {
-    "repo": "PyCQA/flake8",
-    "branch": "main",
-    "language": "Python",
-    "description": "flake8 is a python tool that glues together pycodestyle, pyflakes, mccabe, and third-party plugins to check the style and quality of some python code."
-  },
-  {
-    "repo": "510myRday/Cursor-Toolbox",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": ""
-  },
-  {
-    "repo": "thellimist/clihub",
+    "repo": "santifer/career-ops",
     "branch": "main",
     "language": "Go",
-    "description": ""
+    "description": "AI-powered job search system built on Claude Code. 14 skill modes, Go dashboard, PDF generation, batch processing."
   },
   {
-    "repo": "test-time-training/discover",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "ponponon/claude_code_src",
+    "repo": "ant-design/ant-design-mobile",
     "branch": "master",
     "language": "TypeScript",
+    "description": "Essential UI blocks for building mobile web apps."
+  },
+  {
+    "repo": "OpenMOSS/MOSS-VL",
+    "branch": "main",
+    "language": "Python",
+    "description": "MOSS-VL is the core multimodal model series within the OpenMOSS ecosystem, dedicated to visual understanding."
+  },
+  {
+    "repo": "junaid-mahmood/nlsh",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Turn natural language to terminal commands"
+  },
+  {
+    "repo": "maybe-finance/maybe",
+    "branch": "main",
+    "language": "Ruby",
+    "description": "The personal finance app for everyone"
+  },
+  {
+    "repo": "l0ng-ai/papr",
+    "branch": "main",
+    "language": "Rust",
+    "description": "A fast, native RSS reader for the desktop."
+  },
+  {
+    "repo": "infraform/polymarket-copytrading-bot-sports",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "polymarket copytrading bot polymarket copy trading bot polymarket copytrading bot polymarket copy trading bot polymarket copytrading bot polymarket copy trading bot polymarket copytrading bot polymarket copy trading bot polymarket copytrading bot polymarket copy trading bot polymarket copytrading bot polymarket copy trading bot polymarket bot"
+  },
+  {
+    "repo": "perkfly/ex-skill",
+    "branch": "main",
+    "language": "Python",
+    "description": "前女友 skill"
+  },
+  {
+    "repo": "agentara/skills",
+    "branch": "main",
+    "language": "HTML",
+    "description": "Original and practical skills for AI builders."
+  },
+  {
+    "repo": "Kaushal-Parmar/CrosshairX",
+    "branch": "main",
+    "language": "C#",
+    "description": "crosshair x valorant custom crosshair overlay steam download xbox game bar extension fps gaming  reticle designer valorant cs2 apex legends fortnite fullscreen overlay center screen pointer community designs hud customization utility"
+  },
+  {
+    "repo": "Einsia/OpenChronicle",
+    "branch": "main",
+    "language": "Python",
     "description": ""
   },
   {
-    "repo": "facebookresearch/xformers",
+    "repo": "lifo-sh/lifo",
     "branch": "main",
-    "language": "Python",
-    "description": "Hackable and optimized Transformers building blocks, supporting a composable construction."
+    "language": "TypeScript",
+    "description": "A browser-native operating system. Unix/Linux reimagined where the browser IS the kernel and Web APIs ARE syscalls. 60+ commands, bash-like shell, virtual filesystem, and IndexedDB persistence."
   },
   {
-    "repo": "khalildh/garment-notation",
+    "repo": "whwh1233/StepFlow-Duck",
     "branch": "main",
     "language": "JavaScript",
+    "description": "cpa+duck结合体"
+  },
+  {
+    "repo": "Gustavo1900/bevy-tokio-tasks",
+    "branch": "master",
+    "language": "Rust",
     "description": ""
   },
   {
-    "repo": "YuJunZhiXue/qwen2API",
-    "branch": "main",
-    "language": "Python",
-    "description": "A project converting the Qwen web page to an API."
-  },
-  {
-    "repo": "ngrx/platform",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Reactive State for Angular"
-  },
-  {
-    "repo": "Krypto-Hashers-Community/polymarket-trading-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot"
-  },
-  {
-    "repo": "ziplab/TriSplat",
-    "branch": "main",
-    "language": "Python",
-    "description": "TriSplat: Simulation-Ready Feed-Forward 3D Scene Reconstruction"
-  },
-  {
-    "repo": "Uniswap/v3-core",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "🦄 🦄 🦄 Core smart contracts of Uniswap v3"
-  },
-  {
-    "repo": "qdrant/qdrant",
+    "repo": "tensorflow/models",
     "branch": "master",
-    "language": "Rust",
-    "description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/"
+    "language": "Python",
+    "description": "Models and examples built with TensorFlow"
   },
   {
-    "repo": "cisco-ai-defense/skill-scanner",
+    "repo": "andrew-kramer-inno/claude-code-source-build",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "imxv/Pretty-mermaid-skills",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "To provide AI with Mermaid chart rendering capability, supporting both SVG and ASCII output formats"
+  },
+  {
+    "repo": "pagel-s/termcraft",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Terminal-only 2D sandbox survival in Rust."
+  },
+  {
+    "repo": "zscole/model-hierarchy-skill",
     "branch": "main",
     "language": "Python",
-    "description": "Security Scanner for Agent Skills"
+    "description": "OpenClaw skill for cost-optimized model routing based on task complexity"
   },
   {
-    "repo": "react-native-async-storage/async-storage",
+    "repo": "gakiyukr/Codex_team_auto",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "An asynchronous, persistent, key-value storage system for React Native."
+    "language": "Python",
+    "description": ""
   }
 ]
