@@ -1,8 +1,8 @@
 {
-  "repo": "Zhenglong1992/copernic-desktop-search",
+  "repo": "bekov001/dsh-android",
   "branch": "main",
-  "language": "Rust",
-  "description": "Copernic Desktop Search for Windows 10/11. Searches files, emails, documents and attachments stored anywhere on your PC, letting you filter results by type, date or folder and preview matches without opening them.",
-  "stars": 329,
-  "forks": 1
+  "language": "Kotlin",
+  "description": "Native Android messenger client for DeepSeek Harness (DSH): pin sessions as named chats, no WebView, 2.8 MB APK, Kotlin + Compose",
+  "stars": 186,
+  "forks": 17
 }

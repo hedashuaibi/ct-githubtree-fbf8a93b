@@ -1,146 +1,146 @@
 [
   {
-    "repo": "harrymunro/nelson",
-    "branch": "main",
-    "language": "Shell",
-    "description": "A Claude Code skill for coordinating agent work based on a Royal Navy themed framework. It provides structured sailing orders, battle plans, action stations, and a captain's log to manage complex tasks; from single-session work through to parallel subagent squadrons."
-  },
-  {
-    "repo": "MUSE-AI-Lab/Concept-Brittleness",
+    "repo": "buaochatuqa/open-source-games",
     "branch": "main",
     "language": "Python",
-    "description": "Concept Brittleness"
+    "description": "A list of open source games."
   },
   {
-    "repo": "lifedever/TaskTick",
-    "branch": "main",
-    "language": "Swift",
-    "description": "A native macOS app for managing scheduled tasks. Built with SwiftUI + SwiftData. Menu bar resident, cron expressions, script execution, and more."
-  },
-  {
-    "repo": "mantinedev/mantine",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "A fully featured React components library"
-  },
-  {
-    "repo": "unicodeveloper/globalthreatmap",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Global threat map. Learn wars, conflicts, military bases and history of nations."
-  },
-  {
-    "repo": "zarazhangrui/youtube-to-ebook",
+    "repo": "buaacyw/code-world-model",
     "branch": "main",
     "language": "Python",
-    "description": "Claude skill for turning YouTube transcripts from your favorite channels into EPUB ebooks, delivered to your email inbox regularly"
+    "description": "Code World Model  Official Repo"
   },
   {
-    "repo": "Blimp-Labs/claude-usage-bar",
+    "repo": "LazyVim/LazyVim",
     "branch": "main",
-    "language": "Swift",
-    "description": "A macOS menu bar app that shows your Claude API usage at a glance"
+    "language": "Lua",
+    "description": "Neovim config for the lazy"
   },
   {
-    "repo": "ochyai/open-japan-politech-platform",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "政党・企業によらない政治のデジタル化オープンソース基盤"
-  },
-  {
-    "repo": "QwenLM/Qwen3-TTS",
+    "repo": "canwhite/MicroRAG",
     "branch": "main",
     "language": "Python",
-    "description": "Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Cloud, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning."
+    "description": "The minimal implementation of rag"
   },
   {
-    "repo": "mo1app/pipemagic",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Visual image processing pipeline editor"
-  },
-  {
-    "repo": "Zyora-Dev/zse",
+    "repo": "anima-aios/anima",
     "branch": "main",
     "language": "Python",
-    "description": "Zyora Server Inference Engine for LLM ."
+    "description": "Growth Visible, Cognition Measurable"
   },
   {
-    "repo": "dair-ai/ML-Papers-Explained",
-    "branch": "gh-pages",
-    "language": "Other",
-    "description": "Explanation to key concepts in ML"
-  },
-  {
-    "repo": "huggingface/diffusers",
-    "branch": "main",
-    "language": "Python",
-    "description": "🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch."
-  },
-  {
-    "repo": "paid-tw/skills",
-    "branch": "main",
-    "language": "PHP",
-    "description": "台灣第三方金流 Skills for AI Agents - 藍新金流、綠界科技 ECPay、統一金流 PAYUNi"
-  },
-  {
-    "repo": "Prismer-AI/Prismer",
-    "branch": "main",
-    "language": "Python",
-    "description": "Open Source OpenAI Prism Alternative"
-  },
-  {
-    "repo": "videojs/video.js",
+    "repo": "WenXiaoWendy/cyberboss",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Video.js - open source HTML5 video player"
+    "description": ""
   },
   {
-    "repo": "anthropics/claudes-c-compiler",
+    "repo": "microsoft/guidance",
     "branch": "main",
-    "language": "Rust",
-    "description": "Claude Opus 4.6 wrote a dependency-free C compiler in Rust, with backends targeting x86 (64- and 32-bit), ARM, and RISC-V, capable of compiling a booting Linux kernel."
+    "language": "Jupyter Notebook",
+    "description": "A guidance language for controlling large language models."
   },
   {
-    "repo": "immich-app/immich",
+    "repo": "paraschopra/make-pages-interactive",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "High performance self-hosted photo and video management solution."
+    "language": "JavaScript",
+    "description": ""
   },
   {
-    "repo": "balancer/balancer-v2-monorepo",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "Balancer V2 Monorepo"
-  },
-  {
-    "repo": "THUDM/CogVLM",
+    "repo": "kepengxu/PRISM-VL",
     "branch": "main",
     "language": "Python",
-    "description": "a state-of-the-art-level open visual language model | 多模态预训练模型"
+    "description": "PRISM-VL studies measurement-grounded VLM learning with RAW-derived Meas.-XYZ inputs, camera-conditioned grounding, and exposure-bracketed supervision transfer."
   },
   {
-    "repo": "python-telegram-bot/python-telegram-bot",
-    "branch": "master",
-    "language": "Python",
-    "description": "We have made you a wrapper you can't refuse"
-  },
-  {
-    "repo": "kristelTech/make_me_a_meme",
+    "repo": "PyCQA/flake8",
     "branch": "main",
     "language": "Python",
-    "description": "This repository detects your facial expressions and matches you with a famous meme."
+    "description": "flake8 is a python tool that glues together pycodestyle, pyflakes, mccabe, and third-party plugins to check the style and quality of some python code."
   },
   {
-    "repo": "Gentleman-Programming/engram",
+    "repo": "510myRday/Cursor-Toolbox",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": ""
+  },
+  {
+    "repo": "thellimist/clihub",
     "branch": "main",
     "language": "Go",
-    "description": "Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI."
+    "description": ""
   },
   {
-    "repo": "starship/starship",
+    "repo": "test-time-training/discover",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "ponponon/claude_code_src",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "facebookresearch/xformers",
+    "branch": "main",
+    "language": "Python",
+    "description": "Hackable and optimized Transformers building blocks, supporting a composable construction."
+  },
+  {
+    "repo": "khalildh/garment-notation",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": ""
+  },
+  {
+    "repo": "YuJunZhiXue/qwen2API",
+    "branch": "main",
+    "language": "Python",
+    "description": "A project converting the Qwen web page to an API."
+  },
+  {
+    "repo": "ngrx/platform",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Reactive State for Angular"
+  },
+  {
+    "repo": "Krypto-Hashers-Community/polymarket-trading-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot"
+  },
+  {
+    "repo": "ziplab/TriSplat",
+    "branch": "main",
+    "language": "Python",
+    "description": "TriSplat: Simulation-Ready Feed-Forward 3D Scene Reconstruction"
+  },
+  {
+    "repo": "Uniswap/v3-core",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "🦄 🦄 🦄 Core smart contracts of Uniswap v3"
+  },
+  {
+    "repo": "qdrant/qdrant",
     "branch": "master",
     "language": "Rust",
-    "description": "☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!"
+    "description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/"
+  },
+  {
+    "repo": "cisco-ai-defense/skill-scanner",
+    "branch": "main",
+    "language": "Python",
+    "description": "Security Scanner for Agent Skills"
+  },
+  {
+    "repo": "react-native-async-storage/async-storage",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "An asynchronous, persistent, key-value storage system for React Native."
   }
 ]
