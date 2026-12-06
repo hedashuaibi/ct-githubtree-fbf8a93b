@@ -1,146 +1,146 @@
 [
   {
-    "repo": "jd-opensource/JoyAI-Echo",
-    "branch": "main",
+    "repo": "ops120/wechat-local-viewer",
+    "branch": "master",
     "language": "Python",
-    "description": "JoyAI-Echo: Pushing the Frontier of Long Audio-Visual Generation"
+    "description": "微信本地聊天记录查看器 — 会话浏览/全文搜索/多格式导出/可选 LLM 智能总结，全部本地运行，零外部依赖。"
   },
   {
-    "repo": "zaidoonkamil/TikTok_Follower_Farm",
+    "repo": "simchowitzlabpublic/nano-world-model",
     "branch": "main",
     "language": "Python",
-    "description": "Auto-view, like, follow, and comment for TikTok. Get followers, increase views, add likes, and auto-comment. Grow your TikTok presence rapidly."
+    "description": "A Minimalist, Batteries-included Repository for Advancing World Model Science."
   },
   {
-    "repo": "google/flax",
+    "repo": "gluon-framework/gluon",
     "branch": "main",
+    "language": "JavaScript",
+    "description": "A new framework for creating desktop apps from websites, using system installed browsers and NodeJS"
+  },
+  {
+    "repo": "shuyu-labs/BigBanana-AI-Director",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "BigBanana AI Director是一个 AI 一站式短剧/漫剧平台，面向创作者，实现从灵感到成片的高效生产。  它摇弃了传统的“抽卡式”生成，采用 Script-to-Asset-to-Keyframe 的工业化工作流。实现 “一句话生成完整短剧，从剧本到成片全自动化”，同时精准控制角色一致性、场景连续性与镜头运动。"
+  },
+  {
+    "repo": "newrelic/newrelic-python-agent",
+    "branch": "main",
+    "language": "Python",
+    "description": "New Relic Python Agent"
+  },
+  {
+    "repo": "lemma-work/lemma-platform",
+    "branch": "main",
+    "language": "Python",
+    "description": "The open-source workspace where humans and AI agents work as one team."
+  },
+  {
+    "repo": "grpc/grpc",
+    "branch": "master",
+    "language": "C++",
+    "description": "C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)"
+  },
+  {
+    "repo": "Aloni-zin/Equity-Ray-Tracer",
+    "branch": "main",
+    "language": "HTML",
+    "description": "Advanced Equity Line Strategy 2026: MT4/MT5 Multi-Timeframe Profit Visualizer"
+  },
+  {
+    "repo": "Inferact/tpu-megakernels",
+    "branch": "main",
+    "language": "Python",
+    "description": "A collection of megakernels for TPU"
+  },
+  {
+    "repo": "luckyzyx/LuckyTool",
+    "branch": "main",
+    "language": "Kotlin",
+    "description": "对ColorOS进行扩展优化的Xposed模块，永久免费"
+  },
+  {
+    "repo": "dikurdikur/palmier-pro-windows",
+    "branch": "main",
+    "language": "C#",
+    "description": "Palmier Pro AI video editor macOS windows timeline multitrack NLE footage model context protocol MCP server agent Claude Cursor Swift SwiftUI AVFoundation storyboard audio prores metal automation rendering fx"
+  },
+  {
+    "repo": "actix/actix-web",
+    "branch": "master",
+    "language": "Rust",
+    "description": "Actix Web is a powerful, pragmatic, and extremely fast web framework for Rust."
+  },
+  {
+    "repo": "disler/fusion-harness",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "llvm/llvm-project",
+    "branch": "main",
+    "language": "LLVM",
+    "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies."
+  },
+  {
+    "repo": "jbarach2012/AuthProbe",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "EbookFoundation/free-programming-books",
+    "branch": "main",
+    "language": "Python",
+    "description": ":books: Freely available programming books"
+  },
+  {
+    "repo": "PanJiaChen/vue-element-admin",
+    "branch": "master",
+    "language": "Vue",
+    "description": ":tada: A magical vue admin                                                                https://panjiachen.github.io/vue-element-admin"
+  },
+  {
+    "repo": "JetBrains/kotlin",
+    "branch": "master",
+    "language": "Kotlin",
+    "description": "The Kotlin Programming Language."
+  },
+  {
+    "repo": "avelino/awesome-go",
+    "branch": "main",
+    "language": "Go",
+    "description": "A curated list of awesome Go frameworks, libraries and software"
+  },
+  {
+    "repo": "atagon-GmbH/kogiqa-mcp",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "This web browser has been designed to help your agent debug and develop complex web applications. (MCP Server)"
+  },
+  {
+    "repo": "DefinitelyTyped/DefinitelyTyped",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "The repository for high quality TypeScript type definitions."
+  },
+  {
+    "repo": "microsoft/calculator",
+    "branch": "main",
+    "language": "C++",
+    "description": "Windows Calculator: A simple yet powerful calculator that ships with Windows"
+  },
+  {
+    "repo": "huggingface/diffusers",
+    "branch": "main",
+    "language": "Python",
+    "description": "🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch."
+  },
+  {
+    "repo": "google-research/google-research",
+    "branch": "master",
     "language": "Jupyter Notebook",
-    "description": "Flax is a neural network library for JAX that is designed for flexibility."
-  },
-  {
-    "repo": "kyutai-labs/hibiki-zero",
-    "branch": "main",
-    "language": "Python",
-    "description": "A real-time and multilingual speech translation model"
-  },
-  {
-    "repo": "frank-vpl/IRBox",
-    "branch": "master",
-    "language": "Rust",
-    "description": "A versatile proxy client supporting multiple protocols including VLESS, VMess, Shadowsocks, Trojan, Hysteria2, and TUIC with advanced management features, subscription support, routing rules, and system proxy/TUN modes"
-  },
-  {
-    "repo": "xyzthiago/claude-flows",
-    "branch": "main",
-    "language": "Shell",
-    "description": "🌊 The leading agent orchestration platform for Claude. Deploy intelligent multi-agent swarms, coordinate autonomous workflows, and build conversational AI systems. Features enterprise-grade architecture, distributed swarm intelligence, RAG integration, and native Claude Code support via MCP protocol. Ranked #1 in agent-based frameworks."
-  },
-  {
-    "repo": "dev-protocol/polymarket-sports-trading-bot",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Polymarket Sports trading bot that bet on sport pool. polymarket sports trading | polymarket sport betting | polymarket sports bot"
-  },
-  {
-    "repo": "angel10x/Crash-Frontend",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "About Crash game - frontend"
-  },
-  {
-    "repo": "dazzyddos/ClickOnceBlobber",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "pinchtab/pinchtab",
-    "branch": "main",
-    "language": "Go",
-    "description": ""
-  },
-  {
-    "repo": "SamuelQZQ/auto-coding-agent-demo",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "一个长达 10 小时的 AI 全自动编程实验"
-  },
-  {
-    "repo": "Zaneham/BarraCUDA",
-    "branch": "master",
-    "language": "C",
-    "description": "Open-source CUDA compiler targeting AMD GPUs (and more in the future!). Compiles .cu to GFX11 machine code."
-  },
-  {
-    "repo": "elder-plinius/GLOSSOPETRAE",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "LINGUISTIC ENGINE FOR AI"
-  },
-  {
-    "repo": "fffaraz/awesome-cpp",
-    "branch": "master",
-    "language": "Other",
-    "description": "A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff."
-  },
-  {
-    "repo": "dwzhu-pku/PaperBanana",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "PaperBanana: Automating Academic Illustration For AI Scientists"
-  },
-  {
-    "repo": "matteyeux/coruna",
-    "branch": "main",
-    "language": "Python",
-    "description": "deobfuscated JS and blobs from https://b27[.]icu, first attempt at using claude"
-  },
-  {
-    "repo": "m1heng/clawdbot-feishu",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "tanaer/WindowsClear",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Windows C盘清理工具/C盘瘦身工具，还你Appdata的大量硬盘空间 | Windows System disk cleanup, returning a large amount of hard drive space from your Appdata"
-  },
-  {
-    "repo": "npmx-dev/npmx.dev",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "a fast, modern browser for the npm registry"
-  },
-  {
-    "repo": "doocs/leetcode",
-    "branch": "main",
-    "language": "Java",
-    "description": "🔥LeetCode solutions in any programming language | 多种编程语言实现 LeetCode、《剑指 Offer（第 2 版）》、《程序员面试金典（第 6 版）》题解"
-  },
-  {
-    "repo": "RevylAI/greenlight",
-    "branch": "main",
-    "language": "Go",
-    "description": "Pre-submission compliance scanner for the Apple App Store"
-  },
-  {
-    "repo": "missing-semester/missing-semester",
-    "branch": "master",
-    "language": "CSS",
-    "description": "The Missing Semester of Your CS Education 📚"
-  },
-  {
-    "repo": "zsh-users/zsh-syntax-highlighting",
-    "branch": "master",
-    "language": "Shell",
-    "description": "Fish shell like syntax highlighting for Zsh."
-  },
-  {
-    "repo": "b-nnett/goose",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Goose Swift proof-of-concept README"
+    "description": "Google Research"
   }
 ]
