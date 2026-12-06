@@ -1,146 +1,146 @@
 [
   {
-    "repo": "BlueSharks-apps/Gemini-app-windows",
+    "repo": "Longbridges/polymarket-kalshi-arbitrage-bot",
     "branch": "main",
-    "language": "C#",
-    "description": "chatgpt google gemini pro ai flash 3.5 app windows  download pc google ai desktop client windows 11 10 official application free exe install shortcut workspace chat assistant"
+    "language": "TypeScript",
+    "description": "polymarket trading bot, polymarket bot, polymarket kalshi trading bot, polymarket trading bot, polymarket bot, polymarket kalshi trading bot, polymarket trading bot, polymarket bot, polymarket kalshi trading bot, polymarket trading bot, polymarket bot, polymarket kalshi trading bot, polymarket trading bot, polymarket bot"
   },
   {
-    "repo": "m1ckc3s/claude-status-bar",
+    "repo": "Kronop/vibe-aso",
     "branch": "main",
-    "language": "Swift",
-    "description": "A tiny macOS menu bar status indicator for Claude Code: animated spark, elapsed timer, and open/close lifecycle."
+    "language": "JavaScript",
+    "description": "You vibe-coded the app — now vibe the ASO. A Claude Code skill: keyword research, 50-locale App Store metadata, localized screenshots, worldwide pricing, in-app localization."
   },
   {
-    "repo": "kouhxp/yapsnap",
-    "branch": "main",
-    "language": "Python",
-    "description": "Snap any video URL or audio file into plaintext. No GPU. No cloud. One command."
+    "repo": "apache/groovy",
+    "branch": "master",
+    "language": "Java",
+    "description": "Apache Groovy: A powerful multi-faceted programming language for the JVM platform"
   },
   {
-    "repo": "chiefautism/privacy-parser",
+    "repo": "dododook/FlowZ",
     "branch": "main",
-    "language": "Python",
-    "description": "Reverse of OpenAI Privacy Filter: same 1.5B model, returns PII as structured spans instead of masking."
+    "language": "TypeScript",
+    "description": ""
   },
   {
-    "repo": "santifer/career-ops",
+    "repo": "launchbadge/sqlx",
+    "branch": "main",
+    "language": "Rust",
+    "description": "🧰 The Rust SQL Toolkit. An async, pure Rust SQL crate featuring compile-time checked queries without a DSL. Supports PostgreSQL, MySQL, and SQLite."
+  },
+  {
+    "repo": "ramitsurana/awesome-kubernetes",
+    "branch": "master",
+    "language": "Shell",
+    "description": "A curated list for awesome kubernetes sources :ship::tada:"
+  },
+  {
+    "repo": "MichMich/MagicMirror",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "MagicMirror² is an open source modular smart mirror platform. With a growing list of installable modules, the MagicMirror² allows you to convert your hallway or bathroom mirror into your personal assistant."
+  },
+  {
+    "repo": "godotengine/godot-proposals",
+    "branch": "master",
+    "language": "Other",
+    "description": "Godot Improvement Proposals (GIPs)"
+  },
+  {
+    "repo": "earthly/earthly",
     "branch": "main",
     "language": "Go",
-    "description": "AI-powered job search system built on Claude Code. 14 skill modes, Go dashboard, PDF generation, batch processing."
+    "description": "Super simple build framework with fast, repeatable builds and an instantly familiar syntax – like Dockerfile and Makefile had a baby."
   },
   {
-    "repo": "ant-design/ant-design-mobile",
+    "repo": "sindresorhus/type-fest",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "A collection of essential TypeScript types"
+  },
+  {
+    "repo": "MunGell/awesome-for-beginners",
     "branch": "master",
+    "language": "Other",
+    "description": "A list of awesome beginners-friendly projects."
+  },
+  {
+    "repo": "jlevy/the-art-of-command-line",
+    "branch": "master",
+    "language": "Other",
+    "description": "Master the command line, in one page"
+  },
+  {
+    "repo": "bazelbuild/bazel",
+    "branch": "master",
+    "language": "Java",
+    "description": "a fast, scalable, multi-language and extensible build system"
+  },
+  {
+    "repo": "unicodeveloper/globalthreatmap",
+    "branch": "main",
     "language": "TypeScript",
-    "description": "Essential UI blocks for building mobile web apps."
+    "description": "Global threat map. Learn wars, conflicts, military bases and history of nations."
   },
   {
-    "repo": "OpenMOSS/MOSS-VL",
-    "branch": "main",
-    "language": "Python",
-    "description": "MOSS-VL is the core multimodal model series within the OpenMOSS ecosystem, dedicated to visual understanding."
-  },
-  {
-    "repo": "junaid-mahmood/nlsh",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Turn natural language to terminal commands"
-  },
-  {
-    "repo": "maybe-finance/maybe",
-    "branch": "main",
-    "language": "Ruby",
-    "description": "The personal finance app for everyone"
-  },
-  {
-    "repo": "l0ng-ai/papr",
+    "repo": "Shopify/javy",
     "branch": "main",
     "language": "Rust",
-    "description": "A fast, native RSS reader for the desktop."
+    "description": "JS to WebAssembly toolchain"
   },
   {
-    "repo": "infraform/polymarket-copytrading-bot-sports",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket copytrading bot polymarket copy trading bot polymarket copytrading bot polymarket copy trading bot polymarket copytrading bot polymarket copy trading bot polymarket copytrading bot polymarket copy trading bot polymarket copytrading bot polymarket copy trading bot polymarket copytrading bot polymarket copy trading bot polymarket bot"
-  },
-  {
-    "repo": "perkfly/ex-skill",
+    "repo": "Fishaudio/Fish-Speech",
     "branch": "main",
     "language": "Python",
-    "description": "前女友 skill"
+    "description": "SOTA Open Source TTS"
   },
   {
-    "repo": "agentara/skills",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Original and practical skills for AI builders."
-  },
-  {
-    "repo": "Kaushal-Parmar/CrosshairX",
-    "branch": "main",
-    "language": "C#",
-    "description": "crosshair x valorant custom crosshair overlay steam download xbox game bar extension fps gaming  reticle designer valorant cs2 apex legends fortnite fullscreen overlay center screen pointer community designs hud customization utility"
-  },
-  {
-    "repo": "Einsia/OpenChronicle",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "lifo-sh/lifo",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "A browser-native operating system. Unix/Linux reimagined where the browser IS the kernel and Web APIs ARE syscalls. 60+ commands, bash-like shell, virtual filesystem, and IndexedDB persistence."
-  },
-  {
-    "repo": "whwh1233/StepFlow-Duck",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "cpa+duck结合体"
-  },
-  {
-    "repo": "Gustavo1900/bevy-tokio-tasks",
+    "repo": "JStumpp/awesome-android",
     "branch": "master",
-    "language": "Rust",
-    "description": ""
+    "language": "Other",
+    "description": "A curated list of awesome Android packages and resources."
   },
   {
-    "repo": "tensorflow/models",
+    "repo": "facebookresearch/audiocraft",
+    "branch": "main",
+    "language": "Jupyter Notebook",
+    "description": "Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning."
+  },
+  {
+    "repo": "edgedb/edgedb",
     "branch": "master",
     "language": "Python",
-    "description": "Models and examples built with TensorFlow"
+    "description": "Gel supercharges Postgres with a modern data model, graph queries, Auth & AI solutions, and much more."
   },
   {
-    "repo": "andrew-kramer-inno/claude-code-source-build",
+    "repo": "jesseduffield/lazygit",
     "branch": "master",
-    "language": "TypeScript",
-    "description": ""
+    "language": "Go",
+    "description": "simple terminal UI for git commands"
   },
   {
-    "repo": "imxv/Pretty-mermaid-skills",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "To provide AI with Mermaid chart rendering capability, supporting both SVG and ASCII output formats"
-  },
-  {
-    "repo": "pagel-s/termcraft",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Terminal-only 2D sandbox survival in Rust."
-  },
-  {
-    "repo": "zscole/model-hierarchy-skill",
+    "repo": "pypa/packaging",
     "branch": "main",
     "language": "Python",
-    "description": "OpenClaw skill for cost-optimized model routing based on task complexity"
+    "description": "Core utilities for Python packages"
   },
   {
-    "repo": "gakiyukr/Codex_team_auto",
+    "repo": "wailsapp/wails",
+    "branch": "master",
+    "language": "Go",
+    "description": "Create beautiful applications using Go"
+  },
+  {
+    "repo": "aquasecurity/kube-bench",
     "branch": "main",
+    "language": "Go",
+    "description": "Checks whether Kubernetes is deployed according to security best practices as defined in the CIS Kubernetes Benchmark"
+  },
+  {
+    "repo": "pandas-profiling/pandas-profiling",
+    "branch": "develop",
     "language": "Python",
-    "description": ""
+    "description": "1 Line of code data quality profiling & exploratory data analysis for Pandas and Spark DataFrames."
   }
 ]
