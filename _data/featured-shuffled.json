@@ -1,146 +1,146 @@
 [
   {
-    "repo": "Longbridges/polymarket-kalshi-arbitrage-bot",
+    "repo": "jd-opensource/JoyAI-Echo",
+    "branch": "main",
+    "language": "Python",
+    "description": "JoyAI-Echo: Pushing the Frontier of Long Audio-Visual Generation"
+  },
+  {
+    "repo": "zaidoonkamil/TikTok_Follower_Farm",
+    "branch": "main",
+    "language": "Python",
+    "description": "Auto-view, like, follow, and comment for TikTok. Get followers, increase views, add likes, and auto-comment. Grow your TikTok presence rapidly."
+  },
+  {
+    "repo": "google/flax",
+    "branch": "main",
+    "language": "Jupyter Notebook",
+    "description": "Flax is a neural network library for JAX that is designed for flexibility."
+  },
+  {
+    "repo": "kyutai-labs/hibiki-zero",
+    "branch": "main",
+    "language": "Python",
+    "description": "A real-time and multilingual speech translation model"
+  },
+  {
+    "repo": "frank-vpl/IRBox",
+    "branch": "master",
+    "language": "Rust",
+    "description": "A versatile proxy client supporting multiple protocols including VLESS, VMess, Shadowsocks, Trojan, Hysteria2, and TUIC with advanced management features, subscription support, routing rules, and system proxy/TUN modes"
+  },
+  {
+    "repo": "xyzthiago/claude-flows",
+    "branch": "main",
+    "language": "Shell",
+    "description": "🌊 The leading agent orchestration platform for Claude. Deploy intelligent multi-agent swarms, coordinate autonomous workflows, and build conversational AI systems. Features enterprise-grade architecture, distributed swarm intelligence, RAG integration, and native Claude Code support via MCP protocol. Ranked #1 in agent-based frameworks."
+  },
+  {
+    "repo": "dev-protocol/polymarket-sports-trading-bot",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Polymarket Sports trading bot that bet on sport pool. polymarket sports trading | polymarket sport betting | polymarket sports bot"
+  },
+  {
+    "repo": "angel10x/Crash-Frontend",
     "branch": "main",
     "language": "TypeScript",
-    "description": "polymarket trading bot, polymarket bot, polymarket kalshi trading bot, polymarket trading bot, polymarket bot, polymarket kalshi trading bot, polymarket trading bot, polymarket bot, polymarket kalshi trading bot, polymarket trading bot, polymarket bot, polymarket kalshi trading bot, polymarket trading bot, polymarket bot"
+    "description": "About Crash game - frontend"
   },
   {
-    "repo": "Kronop/vibe-aso",
+    "repo": "dazzyddos/ClickOnceBlobber",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "pinchtab/pinchtab",
+    "branch": "main",
+    "language": "Go",
+    "description": ""
+  },
+  {
+    "repo": "SamuelQZQ/auto-coding-agent-demo",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "一个长达 10 小时的 AI 全自动编程实验"
+  },
+  {
+    "repo": "Zaneham/BarraCUDA",
+    "branch": "master",
+    "language": "C",
+    "description": "Open-source CUDA compiler targeting AMD GPUs (and more in the future!). Compiles .cu to GFX11 machine code."
+  },
+  {
+    "repo": "elder-plinius/GLOSSOPETRAE",
     "branch": "main",
     "language": "JavaScript",
-    "description": "You vibe-coded the app — now vibe the ASO. A Claude Code skill: keyword research, 50-locale App Store metadata, localized screenshots, worldwide pricing, in-app localization."
+    "description": "LINGUISTIC ENGINE FOR AI"
   },
   {
-    "repo": "apache/groovy",
+    "repo": "fffaraz/awesome-cpp",
     "branch": "master",
-    "language": "Java",
-    "description": "Apache Groovy: A powerful multi-faceted programming language for the JVM platform"
+    "language": "Other",
+    "description": "A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff."
   },
   {
-    "repo": "dododook/FlowZ",
+    "repo": "dwzhu-pku/PaperBanana",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "PaperBanana: Automating Academic Illustration For AI Scientists"
+  },
+  {
+    "repo": "matteyeux/coruna",
+    "branch": "main",
+    "language": "Python",
+    "description": "deobfuscated JS and blobs from https://b27[.]icu, first attempt at using claude"
+  },
+  {
+    "repo": "m1heng/clawdbot-feishu",
     "branch": "main",
     "language": "TypeScript",
     "description": ""
   },
   {
-    "repo": "launchbadge/sqlx",
+    "repo": "tanaer/WindowsClear",
     "branch": "main",
     "language": "Rust",
-    "description": "🧰 The Rust SQL Toolkit. An async, pure Rust SQL crate featuring compile-time checked queries without a DSL. Supports PostgreSQL, MySQL, and SQLite."
+    "description": "Windows C盘清理工具/C盘瘦身工具，还你Appdata的大量硬盘空间 | Windows System disk cleanup, returning a large amount of hard drive space from your Appdata"
   },
   {
-    "repo": "ramitsurana/awesome-kubernetes",
+    "repo": "npmx-dev/npmx.dev",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "a fast, modern browser for the npm registry"
+  },
+  {
+    "repo": "doocs/leetcode",
+    "branch": "main",
+    "language": "Java",
+    "description": "🔥LeetCode solutions in any programming language | 多种编程语言实现 LeetCode、《剑指 Offer（第 2 版）》、《程序员面试金典（第 6 版）》题解"
+  },
+  {
+    "repo": "RevylAI/greenlight",
+    "branch": "main",
+    "language": "Go",
+    "description": "Pre-submission compliance scanner for the Apple App Store"
+  },
+  {
+    "repo": "missing-semester/missing-semester",
+    "branch": "master",
+    "language": "CSS",
+    "description": "The Missing Semester of Your CS Education 📚"
+  },
+  {
+    "repo": "zsh-users/zsh-syntax-highlighting",
     "branch": "master",
     "language": "Shell",
-    "description": "A curated list for awesome kubernetes sources :ship::tada:"
+    "description": "Fish shell like syntax highlighting for Zsh."
   },
   {
-    "repo": "MichMich/MagicMirror",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "MagicMirror² is an open source modular smart mirror platform. With a growing list of installable modules, the MagicMirror² allows you to convert your hallway or bathroom mirror into your personal assistant."
-  },
-  {
-    "repo": "godotengine/godot-proposals",
-    "branch": "master",
-    "language": "Other",
-    "description": "Godot Improvement Proposals (GIPs)"
-  },
-  {
-    "repo": "earthly/earthly",
-    "branch": "main",
-    "language": "Go",
-    "description": "Super simple build framework with fast, repeatable builds and an instantly familiar syntax – like Dockerfile and Makefile had a baby."
-  },
-  {
-    "repo": "sindresorhus/type-fest",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "A collection of essential TypeScript types"
-  },
-  {
-    "repo": "MunGell/awesome-for-beginners",
-    "branch": "master",
-    "language": "Other",
-    "description": "A list of awesome beginners-friendly projects."
-  },
-  {
-    "repo": "jlevy/the-art-of-command-line",
-    "branch": "master",
-    "language": "Other",
-    "description": "Master the command line, in one page"
-  },
-  {
-    "repo": "bazelbuild/bazel",
-    "branch": "master",
-    "language": "Java",
-    "description": "a fast, scalable, multi-language and extensible build system"
-  },
-  {
-    "repo": "unicodeveloper/globalthreatmap",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Global threat map. Learn wars, conflicts, military bases and history of nations."
-  },
-  {
-    "repo": "Shopify/javy",
+    "repo": "b-nnett/goose",
     "branch": "main",
     "language": "Rust",
-    "description": "JS to WebAssembly toolchain"
-  },
-  {
-    "repo": "Fishaudio/Fish-Speech",
-    "branch": "main",
-    "language": "Python",
-    "description": "SOTA Open Source TTS"
-  },
-  {
-    "repo": "JStumpp/awesome-android",
-    "branch": "master",
-    "language": "Other",
-    "description": "A curated list of awesome Android packages and resources."
-  },
-  {
-    "repo": "facebookresearch/audiocraft",
-    "branch": "main",
-    "language": "Jupyter Notebook",
-    "description": "Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning."
-  },
-  {
-    "repo": "edgedb/edgedb",
-    "branch": "master",
-    "language": "Python",
-    "description": "Gel supercharges Postgres with a modern data model, graph queries, Auth & AI solutions, and much more."
-  },
-  {
-    "repo": "jesseduffield/lazygit",
-    "branch": "master",
-    "language": "Go",
-    "description": "simple terminal UI for git commands"
-  },
-  {
-    "repo": "pypa/packaging",
-    "branch": "main",
-    "language": "Python",
-    "description": "Core utilities for Python packages"
-  },
-  {
-    "repo": "wailsapp/wails",
-    "branch": "master",
-    "language": "Go",
-    "description": "Create beautiful applications using Go"
-  },
-  {
-    "repo": "aquasecurity/kube-bench",
-    "branch": "main",
-    "language": "Go",
-    "description": "Checks whether Kubernetes is deployed according to security best practices as defined in the CIS Kubernetes Benchmark"
-  },
-  {
-    "repo": "pandas-profiling/pandas-profiling",
-    "branch": "develop",
-    "language": "Python",
-    "description": "1 Line of code data quality profiling & exploratory data analysis for Pandas and Spark DataFrames."
+    "description": "Goose Swift proof-of-concept README"
   }
 ]
