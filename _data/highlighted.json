@@ -3,6 +3,6 @@
   "branch": "main",
   "language": "Python",
   "description": "Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a curated security-skill library. For authorized security testing only.",
-  "stars": 191,
-  "forks": 54
+  "stars": 204,
+  "forks": 57
 }

@@ -1,146 +1,146 @@
 [
   {
-    "repo": "alishamari/InferSync",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Hyper-converged, machine learning-driven InferSync accelerates real-time data processing, ensuring scalable, highly available, and self-healing integrations."
-  },
-  {
-    "repo": "wuyoscar/gpt_image_2_skill",
-    "branch": "main",
-    "language": "Python",
-    "description": "Curated T2I prompts and skill/CLI wrappers for GPT Image 2"
-  },
-  {
-    "repo": "JimLiu/baoyu-design",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Run Claude Design locally as an Agent Skill — Cursor, Claude Code & more. Produce polished UI mockups, prototypes, decks & wireframes as self-contained HTML, without claude.ai/design. Best with Opus 4.8."
-  },
-  {
-    "repo": "sii-research/tau-0-wm",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "NoopApp/noop",
-    "branch": "main",
-    "language": "Swift",
-    "description": "Offline WHOOP companion — pair your strap over Bluetooth, keep all data on your own device. No cloud, no account, no subscription."
-  },
-  {
-    "repo": "lukasHoel/video_to_world",
-    "branch": "main",
-    "language": "Python",
-    "description": "Our method reconstructs 3D worlds from video diffusion models using non-rigid alignment to resolve inherent 3D inconsistencies in the generated sequences."
-  },
-  {
-    "repo": "meodai/heerich",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Tiny engine for 3D voxel scenes rendered to SVG — boolean ops, oblique/perspective cameras, zero dependencies. Inspired by the geometric cardboard sculptures of Erwin Heerich."
-  },
-  {
-    "repo": "nesaminua/claude-code-lsp-enforcement-kit",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Hooks that force Claude Code to use LSP instead of Grep for code navigation. Saves   ~80% tokens"
-  },
-  {
-    "repo": "johnmiddleton12/my-whoop",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "HTX-Trading-ToolKit/HTX-human-elite-copy-trading-bot",
+    "repo": "SMNETSTUDIO/StarLive",
     "branch": "main",
     "language": "TypeScript",
-    "description": "HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot"
+    "description": "StarLive System - 星播系统"
   },
   {
-    "repo": "MrsEWE44/musicDownload",
+    "repo": "smileyprathu/Color_Picker",
+    "branch": "main",
+    "language": "Python",
+    "description": "Pick colors from anywhere on screen, get hex/RGB values, and build color palettes. Perfect for designers."
+  },
+  {
+    "repo": "Moh4696/build-ai-agents-free",
     "branch": "master",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "nader0913/ocpp-rag",
+    "repo": "ahmedkhan1/ngx-ai-devtools",
     "branch": "main",
-    "language": "Python",
-    "description": "MCP server with RAG knowledge base for OCPP 1.6, OCPP 2.0.1, and EV charging standards"
+    "language": "TypeScript",
+    "description": "Floating DevTools panel that intercepts OpenAI, Anthropic, Gemini, Mistral, Groq, and Cohere calls in your Angular app and shows you the prompt, response, tokens, cost, and tool use."
   },
   {
-    "repo": "6551Team/claude-code-design-guide",
+    "repo": "stong/gradscii-art",
+    "branch": "master",
+    "language": "Python",
+    "description": "An extremely good ASCII art generator, based on machine learning"
+  },
+  {
+    "repo": "yoheinakajima/graphcon-deck",
     "branch": "main",
-    "language": "JavaScript",
+    "language": "HTML",
     "description": ""
   },
   {
-    "repo": "3x-haust/workshop-wallpaper-bridge",
-    "branch": "main",
-    "language": "Swift",
-    "description": "Local-only macOS bridge for personally copied Wallpaper Engine Workshop wallpapers"
-  },
-  {
-    "repo": "yifangao112/Camyla",
+    "repo": "Robbyant/lingbot-depth",
     "branch": "main",
     "language": "Python",
-    "description": "Scaling Autonomous Research in Medical Image Segmentation"
+    "description": ""
   },
   {
-    "repo": "jdevalk/specification.website",
+    "repo": "johnbean393/KeyType",
+    "branch": "main",
+    "language": "Swift",
+    "description": "An open-source Cotypist with macOS system wide AI autocomplete"
+  },
+  {
+    "repo": "modelscope/ms-cookbook",
+    "branch": "main",
+    "language": "HTML",
+    "description": "魔搭紫皮书｜ModelScope Cookbook：面向开发者的开源模型应用实战指南，覆盖模型选型、推理、微调、评测、RAG、Agent 与 AIGC，从跑通第一个模型到构建实际应用。"
+  },
+  {
+    "repo": "better-auth/better-icons",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Website specification — HTML, accessibility, security, SEO, agent-readiness. Platform-agnostic, sourced, MIT."
+    "description": "Skill and MCP server for searching and retrieving icons"
   },
   {
-    "repo": "incursi0n/BlueSAM",
+    "repo": "deckerpaislee89916/AI-Voice-Mod-Pro-Studio-2",
     "branch": "main",
-    "language": "C",
-    "description": "A Cobalt Strike Beacon Object File that exploits the BlueHammer vulnerability that to obtain a copy of the SAM database."
+    "language": "C++",
+    "description": "An open-source, local AI-powered voice changer and audio enhancement utility."
   },
   {
-    "repo": "Brunofancy/polymarket-copy-trading-bot-agent",
+    "repo": "Doriandarko/texts-to-transformer",
+    "branch": "main",
+    "language": "Python",
+    "description": "Train a tiny Transformer from scratch on your iMessage history, entirely on your Mac."
+  },
+  {
+    "repo": "juanceresa/sift-kg",
+    "branch": "main",
+    "language": "Python",
+    "description": "Turn any collection of documents into a knowledge graph. Domain-configurable entity extraction, human-in-the-loop dedup, and narrative generation — all from the CLI."
+  },
+  {
+    "repo": "CraftyGeezer/Kalshi-Polymarket-Ai-bot",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "l0K1ngg/how-to-train-your-gpt-zh",
+    "branch": "main",
+    "language": "Jupyter Notebook",
+    "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释"
+  },
+  {
+    "repo": "jarrodwatts/jev-trader",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "One AI trade decision every Monad block. Jev on Kuru MON-USDC."
+  },
+  {
+    "repo": "ai4s-research/open-science",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Open Science — an open AI workbench for scientists. Open-source alternative to Claude Science: local-first, model-agnostic, reproducible AI research desktop (macOS & Windows), built on Tauri + MCP + agent skills."
+  },
+  {
+    "repo": "nhevers/claude-recall",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Long-term memory layer for Clawd & Claude Code that learns and recalls your project context automatically"
+  },
+  {
+    "repo": "tamesenseiangular/blooketauto-soft",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "BEST MENU FOR BLOOKET IN 2026 | WORKING | UNDETECTED"
+  },
+  {
+    "repo": "Polymarket-DevRel/polymarket-devrel",
     "branch": "main",
     "language": "Rust",
     "description": ""
   },
   {
-    "repo": "amanayayatu-tech/Alaya",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "flow everything"
-  },
-  {
-    "repo": "pattieatengco27671636211/kms-pico-latest-m4",
-    "branch": "main",
-    "language": "C#",
-    "description": "A secure, educational toolkit for understanding KMS activation, designed for lab environments."
-  },
-  {
-    "repo": "Forlives/pearl-proxy-release",
-    "branch": "main",
-    "language": "Shell",
-    "description": "珍珠币(PEARL/PRL)矿池中转加速器 · 一键安装 · 实时面板 · 透明抽水 · 仅发布二进制"
-  },
-  {
-    "repo": "mizuamedesu/ReportSkills",
-    "branch": "main",
-    "language": "Shell",
-    "description": ""
-  },
-  {
-    "repo": "Leonxlnx/lumenshaders",
+    "repo": "eternityspring/shuohao-skills",
     "branch": "main",
     "language": "JavaScript",
-    "description": "LUMEN, a generative shader studio. 9 WebGL2 art modes plus synth style blending, perfect-loop animation, gradient sets, share codes and PNG/WebM/GIF export. Zero dependencies."
+    "description": "给 AI 编码 agent 用的 skill 集合，Claude Code 和 codex 都能跑。novel-characters：把小说拆成角色设定集——人物画像、卡通形象提示词、音色提示词、三视图。 | Skills for AI coding agents, working in both Claude Code and codex. novel-characters turns a novel into a character bible: profiles, cartoon-design prompts, voice prompts and turnaround sheets."
   },
   {
-    "repo": "amanning3390/deepswarm",
+    "repo": "zhristophe/Claude-Mythos-AI-Anthropic-App",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "claude mythos ai anthropic app github open source desktop mobile client abhishekk130804 anthropic api key creative writing roleplay character cards deep reasoning chain of thought system prompts jailbreak windows macos linux android apk next js electron tauri python rust download setup guide tutorial latest version 2026 free update"
+  },
+  {
+    "repo": "cryingcheems/codex-team-oauth",
     "branch": "main",
     "language": "Python",
-    "description": ""
+    "description": "利用Team 空间域名free 账号跳过手机号登录 codex的研究脚本"
+  },
+  {
+    "repo": "overflowy/make-look-scanned",
+    "branch": "main",
+    "language": "Go",
+    "description": "Makes PDFs look scanned (CLI or in the browser via WASM)"
   }
 ]
