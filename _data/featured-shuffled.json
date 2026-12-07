@@ -1,146 +1,146 @@
 [
   {
-    "repo": "ops120/wechat-local-viewer",
-    "branch": "master",
-    "language": "Python",
-    "description": "微信本地聊天记录查看器 — 会话浏览/全文搜索/多格式导出/可选 LLM 智能总结，全部本地运行，零外部依赖。"
-  },
-  {
-    "repo": "simchowitzlabpublic/nano-world-model",
-    "branch": "main",
-    "language": "Python",
-    "description": "A Minimalist, Batteries-included Repository for Advancing World Model Science."
-  },
-  {
-    "repo": "gluon-framework/gluon",
+    "repo": "alishamari/InferSync",
     "branch": "main",
     "language": "JavaScript",
-    "description": "A new framework for creating desktop apps from websites, using system installed browsers and NodeJS"
+    "description": "Hyper-converged, machine learning-driven InferSync accelerates real-time data processing, ensuring scalable, highly available, and self-healing integrations."
   },
   {
-    "repo": "shuyu-labs/BigBanana-AI-Director",
+    "repo": "wuyoscar/gpt_image_2_skill",
+    "branch": "main",
+    "language": "Python",
+    "description": "Curated T2I prompts and skill/CLI wrappers for GPT Image 2"
+  },
+  {
+    "repo": "JimLiu/baoyu-design",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Run Claude Design locally as an Agent Skill — Cursor, Claude Code & more. Produce polished UI mockups, prototypes, decks & wireframes as self-contained HTML, without claude.ai/design. Best with Opus 4.8."
+  },
+  {
+    "repo": "sii-research/tau-0-wm",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "NoopApp/noop",
+    "branch": "main",
+    "language": "Swift",
+    "description": "Offline WHOOP companion — pair your strap over Bluetooth, keep all data on your own device. No cloud, no account, no subscription."
+  },
+  {
+    "repo": "lukasHoel/video_to_world",
+    "branch": "main",
+    "language": "Python",
+    "description": "Our method reconstructs 3D worlds from video diffusion models using non-rigid alignment to resolve inherent 3D inconsistencies in the generated sequences."
+  },
+  {
+    "repo": "meodai/heerich",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Tiny engine for 3D voxel scenes rendered to SVG — boolean ops, oblique/perspective cameras, zero dependencies. Inspired by the geometric cardboard sculptures of Erwin Heerich."
+  },
+  {
+    "repo": "nesaminua/claude-code-lsp-enforcement-kit",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Hooks that force Claude Code to use LSP instead of Grep for code navigation. Saves   ~80% tokens"
+  },
+  {
+    "repo": "johnmiddleton12/my-whoop",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "HTX-Trading-ToolKit/HTX-human-elite-copy-trading-bot",
     "branch": "main",
     "language": "TypeScript",
-    "description": "BigBanana AI Director是一个 AI 一站式短剧/漫剧平台，面向创作者，实现从灵感到成片的高效生产。  它摇弃了传统的“抽卡式”生成，采用 Script-to-Asset-to-Keyframe 的工业化工作流。实现 “一句话生成完整短剧，从剧本到成片全自动化”，同时精准控制角色一致性、场景连续性与镜头运动。"
+    "description": "HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot"
   },
   {
-    "repo": "newrelic/newrelic-python-agent",
-    "branch": "main",
-    "language": "Python",
-    "description": "New Relic Python Agent"
-  },
-  {
-    "repo": "lemma-work/lemma-platform",
-    "branch": "main",
-    "language": "Python",
-    "description": "The open-source workspace where humans and AI agents work as one team."
-  },
-  {
-    "repo": "grpc/grpc",
+    "repo": "MrsEWE44/musicDownload",
     "branch": "master",
-    "language": "C++",
-    "description": "C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)"
+    "language": "Python",
+    "description": ""
   },
   {
-    "repo": "Aloni-zin/Equity-Ray-Tracer",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Advanced Equity Line Strategy 2026: MT4/MT5 Multi-Timeframe Profit Visualizer"
-  },
-  {
-    "repo": "Inferact/tpu-megakernels",
+    "repo": "nader0913/ocpp-rag",
     "branch": "main",
     "language": "Python",
-    "description": "A collection of megakernels for TPU"
+    "description": "MCP server with RAG knowledge base for OCPP 1.6, OCPP 2.0.1, and EV charging standards"
   },
   {
-    "repo": "luckyzyx/LuckyTool",
+    "repo": "6551Team/claude-code-design-guide",
     "branch": "main",
-    "language": "Kotlin",
-    "description": "对ColorOS进行扩展优化的Xposed模块，永久免费"
+    "language": "JavaScript",
+    "description": ""
   },
   {
-    "repo": "dikurdikur/palmier-pro-windows",
+    "repo": "3x-haust/workshop-wallpaper-bridge",
+    "branch": "main",
+    "language": "Swift",
+    "description": "Local-only macOS bridge for personally copied Wallpaper Engine Workshop wallpapers"
+  },
+  {
+    "repo": "yifangao112/Camyla",
+    "branch": "main",
+    "language": "Python",
+    "description": "Scaling Autonomous Research in Medical Image Segmentation"
+  },
+  {
+    "repo": "jdevalk/specification.website",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Website specification — HTML, accessibility, security, SEO, agent-readiness. Platform-agnostic, sourced, MIT."
+  },
+  {
+    "repo": "incursi0n/BlueSAM",
+    "branch": "main",
+    "language": "C",
+    "description": "A Cobalt Strike Beacon Object File that exploits the BlueHammer vulnerability that to obtain a copy of the SAM database."
+  },
+  {
+    "repo": "Brunofancy/polymarket-copy-trading-bot-agent",
+    "branch": "main",
+    "language": "Rust",
+    "description": ""
+  },
+  {
+    "repo": "amanayayatu-tech/Alaya",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "flow everything"
+  },
+  {
+    "repo": "pattieatengco27671636211/kms-pico-latest-m4",
     "branch": "main",
     "language": "C#",
-    "description": "Palmier Pro AI video editor macOS windows timeline multitrack NLE footage model context protocol MCP server agent Claude Cursor Swift SwiftUI AVFoundation storyboard audio prores metal automation rendering fx"
+    "description": "A secure, educational toolkit for understanding KMS activation, designed for lab environments."
   },
   {
-    "repo": "actix/actix-web",
-    "branch": "master",
-    "language": "Rust",
-    "description": "Actix Web is a powerful, pragmatic, and extremely fast web framework for Rust."
-  },
-  {
-    "repo": "disler/fusion-harness",
+    "repo": "Forlives/pearl-proxy-release",
     "branch": "main",
-    "language": "TypeScript",
+    "language": "Shell",
+    "description": "珍珠币(PEARL/PRL)矿池中转加速器 · 一键安装 · 实时面板 · 透明抽水 · 仅发布二进制"
+  },
+  {
+    "repo": "mizuamedesu/ReportSkills",
+    "branch": "main",
+    "language": "Shell",
     "description": ""
   },
   {
-    "repo": "llvm/llvm-project",
-    "branch": "main",
-    "language": "LLVM",
-    "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies."
-  },
-  {
-    "repo": "jbarach2012/AuthProbe",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "EbookFoundation/free-programming-books",
-    "branch": "main",
-    "language": "Python",
-    "description": ":books: Freely available programming books"
-  },
-  {
-    "repo": "PanJiaChen/vue-element-admin",
-    "branch": "master",
-    "language": "Vue",
-    "description": ":tada: A magical vue admin                                                                https://panjiachen.github.io/vue-element-admin"
-  },
-  {
-    "repo": "JetBrains/kotlin",
-    "branch": "master",
-    "language": "Kotlin",
-    "description": "The Kotlin Programming Language."
-  },
-  {
-    "repo": "avelino/awesome-go",
-    "branch": "main",
-    "language": "Go",
-    "description": "A curated list of awesome Go frameworks, libraries and software"
-  },
-  {
-    "repo": "atagon-GmbH/kogiqa-mcp",
+    "repo": "Leonxlnx/lumenshaders",
     "branch": "main",
     "language": "JavaScript",
-    "description": "This web browser has been designed to help your agent debug and develop complex web applications. (MCP Server)"
+    "description": "LUMEN, a generative shader studio. 9 WebGL2 art modes plus synth style blending, perfect-loop animation, gradient sets, share codes and PNG/WebM/GIF export. Zero dependencies."
   },
   {
-    "repo": "DefinitelyTyped/DefinitelyTyped",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "The repository for high quality TypeScript type definitions."
-  },
-  {
-    "repo": "microsoft/calculator",
-    "branch": "main",
-    "language": "C++",
-    "description": "Windows Calculator: A simple yet powerful calculator that ships with Windows"
-  },
-  {
-    "repo": "huggingface/diffusers",
+    "repo": "amanning3390/deepswarm",
     "branch": "main",
     "language": "Python",
-    "description": "🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch."
-  },
-  {
-    "repo": "google-research/google-research",
-    "branch": "master",
-    "language": "Jupyter Notebook",
-    "description": "Google Research"
+    "description": ""
   }
 ]

@@ -1,8 +1,8 @@
 {
-  "repo": "PramaLLC/BEN3",
+  "repo": "aels/redcat",
   "branch": "main",
   "language": "Python",
-  "description": "BEN3 — Image and video background removal",
-  "stars": 216,
-  "forks": 11
+  "description": "Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a curated security-skill library. For authorized security testing only.",
+  "stars": 191,
+  "forks": 54
 }
