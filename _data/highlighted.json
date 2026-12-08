@@ -1,8 +1,8 @@
 {
-  "repo": "traumzip/Ounce2NX",
+  "repo": "veristack-ai/synthetic-test-documents-api-javascript",
   "branch": "main",
-  "language": "C",
-  "description": "Play your own Switch 2 game dumps natively on a Switch 1, with a desktop app that builds everything for you.",
-  "stars": 245,
-  "forks": 27
+  "language": "JavaScript",
+  "description": "Synthetic test document API examples for Node.js: generate fictional, watermarked test IDs for KYC QA.",
+  "stars": 241,
+  "forks": 108
 }

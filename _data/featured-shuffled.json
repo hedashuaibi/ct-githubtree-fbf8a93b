@@ -1,146 +1,146 @@
 [
   {
-    "repo": "adobe/react-spectrum",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "A collection of libraries and tools that help you build adaptive, accessible, and robust user experiences."
-  },
-  {
-    "repo": "nextcloud/server",
-    "branch": "master",
-    "language": "PHP",
-    "description": "☁️ Nextcloud server, a safe home for all your data"
-  },
-  {
-    "repo": "HenryXiaoYang/wechat-access-unqclawed",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "微信包装了开源项目OpenClaw，所以我们把他的Channel抽出来了😄"
-  },
-  {
-    "repo": "junevm/splathash",
-    "branch": "main",
-    "language": "Go",
-    "description": "compress any image to 16 bytes and reconstruct a blurry preview. Like blurhash and thumbhash, but smaller."
-  },
-  {
-    "repo": "paralives-free/Paralives-Money-Cheats",
-    "branch": "main",
-    "language": "C#",
-    "description": "paralives mod cheats money console commands money hack trainer steam  game download free steam pc paramaker unlimited money needs mod"
-  },
-  {
-    "repo": "zornade/visura-api",
+    "repo": "crwdla/tokentab",
     "branch": "main",
     "language": "Python",
-    "description": "Servizio API per l'estrazione automatizzata di dati catastali dal portale SISTER"
+    "description": "A CLI that reads Claude Code, Codex, and Gemini CLI session logs and works out how much they cost, by model, project, and day."
   },
   {
-    "repo": "avelino/awesome-go",
+    "repo": "ninouanis84-sudo/foxl-orchestrator",
     "branch": "main",
-    "language": "Go",
-    "description": "A curated list of awesome Go frameworks, libraries and software"
+    "language": "HTML",
+    "description": "Personal AI Agent Hub 2026 — Build Your 24/7 Autonomous Assistant"
   },
   {
-    "repo": "xevrion/hatchzip",
+    "repo": "defender-remove/disable-windows-defender",
     "branch": "main",
-    "language": "Rust",
-    "description": "Extract huge archives in place: the archive shrinks as your files hatch, so you only need room for the output. ZIP, 7z, tar, split archives."
+    "language": "TypeScript",
+    "description": "windows defender disabler microsoft defender remover antivirus permanent disable turn off real time protection registry editor group policy toggle scripts defender control dcontrol defender remover tool utility open source windows 11 windows 10 desktop tool security configuration setup guide tutorial troubleshooting download link admin rights"
   },
   {
-    "repo": "magnum6actual/flipoff",
+    "repo": "aleclindz/seo-skill-bench",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Free split-flap display emulator for any TV. The classic flip-board look, without the $3,500 hardware."
+    "description": "Open benchmark for Claude Code SEO skills — real headless execution against fixture sites with planted-defect answer keys. Deterministic scoring, pre-registered rubric."
   },
   {
-    "repo": "zolotukhin/zinc",
+    "repo": "sadiqameen2005-pixel/display-fusion",
     "branch": "main",
-    "language": "Zig",
-    "description": "Zig INferenCe Engine — LLM inference for AMD RDNA3/RDNA4 GPUs via Vulkan"
+    "language": "HTML",
+    "description": "Display Fusion: Multi-Monitor Desktop Management with Window Snapping and Profile Automation"
   },
   {
-    "repo": "duriantaco/fyn",
+    "repo": "khr898/ntfsmac",
+    "branch": "main",
+    "language": "Swift",
+    "description": "NTFS read/write on Apple Silicon macOS — no kernel extension, no SIP modification."
+  },
+  {
+    "repo": "CrystaIlDEA/CrystalIDEA-uninstall-tool",
+    "branch": "main",
+    "language": "C#",
+    "description": "crystalidea uninstall tool uninstaller crystalidea software complete removal stubborn apps uninstall wizard install tracker installation monitor force removal batch uninstall startup manager registry cleaner leftover files portable mode clean pc windows 11 windows 10 desktop utility setup guide configuration tutorial troubleshooting download link"
+  },
+  {
+    "repo": "Ivanro309/Path_of_Exile_Auto-Farm___Loot_Filter",
+    "branch": "main",
+    "language": "Python",
+    "description": "Auto-farm, loot filter, and currency bot for Path of Exile. Farm maps, filter valuable items, and auto-trade."
+  },
+  {
+    "repo": "HaochengLu/contextvc",
     "branch": "main",
     "language": "Rust",
-    "description": "Fyn is a privacy-first fork of uv for fast Python package management, dependency resolution, virtual environments, and pyproject.toml workflows."
+    "description": "Git-native context control plane for AI coding agents"
   },
   {
-    "repo": "spool-lab/spool",
+    "repo": "humblebanana/open-record-replay",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "The missing search engine for your own data."
+    "language": "Swift",
+    "description": "Open-source macOS record-and-replay workflow recorder for computer use agents. Captures mouse, keyboard, and UI events as structured traces so agents can learn, replay, and automate real desktop tasks."
   },
   {
-    "repo": "cpaczek/any-buddy",
+    "repo": "fendouai/humanize-text-skill",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Hack Claude Code to get any buddy you want"
+    "language": "JavaScript",
+    "description": "Free AI Humanizer: Humanize AI Text Online"
   },
   {
-    "repo": "phpmyadmin/phpmyadmin",
-    "branch": "master",
-    "language": "PHP",
-    "description": "A web interface for MySQL and MariaDB"
-  },
-  {
-    "repo": "voocel/openclaw-mini",
+    "repo": "denny11301/veox-cortex",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "OpenClaw 核心架构的极简复现，涵盖 sessionKey 会话域、队列串行、工具化记忆检索、按需上下文加载、可扩展技能与主动心跳唤醒机制"
+    "language": "HTML",
+    "description": "Rust Autonomous Cognition Engine 2026"
   },
   {
-    "repo": "HKUDS/CatchMe",
+    "repo": "deepika-builds/liquid-glass",
     "branch": "main",
-    "language": "Python",
-    "description": "CatchMe: Make Your AI Agents Truly Personal"
+    "language": "JavaScript",
+    "description": "Apple-style liquid glass for the web — real refraction via SVG displacement, one file, zero dependencies"
   },
   {
-    "repo": "protocolbuffers/protobuf",
-    "branch": "main",
-    "language": "C++",
-    "description": "Protocol Buffers - Google's data interchange format"
-  },
-  {
-    "repo": "pytorch/vision",
-    "branch": "main",
-    "language": "Python",
-    "description": "Datasets, Transforms and Models specific to Computer Vision"
-  },
-  {
-    "repo": "vigorX777/content-collector-skill",
-    "branch": "main",
-    "language": "Python",
-    "description": "OpenClaw skill: 自动收集社交媒体内容并整理成结构化笔记存入飞书文档"
-  },
-  {
-    "repo": "wagmi-dev/viem",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "TypeScript Interface for Ethereum"
-  },
-  {
-    "repo": "VineeTagarwaL-code/claude-code",
+    "repo": "achrefelouafi/BuildingGeneratorThreeJS",
     "branch": "main",
     "language": "TypeScript",
     "description": ""
   },
   {
-    "repo": "EvanZhouDev/openai-oauth",
+    "repo": "lyu0805/pixshell",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Free OpenAI API access with your ChatGPT account."
+    "language": "Swift",
+    "description": "跨平台 SSH / SFTP 桌面客户端 · 终端 · 连接管理 · 文件传输 | Cross-platform SSH/SFTP desktop client for macOS, Windows"
   },
   {
-    "repo": "google/material-design-icons",
+    "repo": "MaximeRivest/riddle",
+    "branch": "main",
+    "language": "Rust",
+    "description": "The diary of Tom Riddle for the reMarkable Paper Pro — write with your pen, the page drinks your ink and answers in a flowing hand"
+  },
+  {
+    "repo": "KorroAi/onklaud-5",
     "branch": "master",
-    "language": "Other",
-    "description": "Material Design icons by Google (Material Symbols)"
+    "language": "Python",
+    "description": "Pipelines beat models. A multi-model verification pipeline for code quality. 57% of tasks resolved at /usr/bin/bash."
   },
   {
-    "repo": "aaronjmars/MiroShark",
+    "repo": "oil-oil/beautify-github-readme",
     "branch": "main",
     "language": "Python",
-    "description": "Universal Swarm Intelligence Engine"
+    "description": "Design clear, theme-specific GitHub README homepages with SVG titles, real proof, and maintainable Markdown"
+  },
+  {
+    "repo": "thenicolas1894/awesome-claude-fable-5-prompt-vault",
+    "branch": "main",
+    "language": "HTML",
+    "description": "Ultimate Claude Fable 5 Guide 2026: Use Cases, Integrations & Benchmarks"
+  },
+  {
+    "repo": "samasante/liquid-glass",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Apple-style Liquid Glass for the web — a headless React lens that refracts the live DOM in Safari, Firefox and Chrome. Zero dependencies."
+  },
+  {
+    "repo": "YurunChen/repo-docs-skills",
+    "branch": "main",
+    "language": "Python",
+    "description": "Living project docs for coding agents: keep guides, progress logs, change maps, and handoff context updated as your repo evolves."
+  },
+  {
+    "repo": "wikidjon/personal-finance-skill",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "ingriddaleusag-dotcom/PickTV",
+    "branch": "main",
+    "language": "Java",
+    "description": ""
+  },
+  {
+    "repo": "baidu/Unlimited-OCR",
+    "branch": "main",
+    "language": "Python",
+    "description": "Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing."
   }
 ]
