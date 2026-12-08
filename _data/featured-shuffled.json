@@ -1,146 +1,146 @@
 [
   {
-    "repo": "SMNETSTUDIO/StarLive",
+    "repo": "adobe/react-spectrum",
     "branch": "main",
     "language": "TypeScript",
-    "description": "StarLive System - 星播系统"
+    "description": "A collection of libraries and tools that help you build adaptive, accessible, and robust user experiences."
   },
   {
-    "repo": "smileyprathu/Color_Picker",
-    "branch": "main",
-    "language": "Python",
-    "description": "Pick colors from anywhere on screen, get hex/RGB values, and build color palettes. Perfect for designers."
-  },
-  {
-    "repo": "Moh4696/build-ai-agents-free",
+    "repo": "nextcloud/server",
     "branch": "master",
-    "language": "Python",
-    "description": ""
+    "language": "PHP",
+    "description": "☁️ Nextcloud server, a safe home for all your data"
   },
   {
-    "repo": "ahmedkhan1/ngx-ai-devtools",
+    "repo": "HenryXiaoYang/wechat-access-unqclawed",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Floating DevTools panel that intercepts OpenAI, Anthropic, Gemini, Mistral, Groq, and Cohere calls in your Angular app and shows you the prompt, response, tokens, cost, and tool use."
+    "description": "微信包装了开源项目OpenClaw，所以我们把他的Channel抽出来了😄"
   },
   {
-    "repo": "stong/gradscii-art",
-    "branch": "master",
-    "language": "Python",
-    "description": "An extremely good ASCII art generator, based on machine learning"
-  },
-  {
-    "repo": "yoheinakajima/graphcon-deck",
-    "branch": "main",
-    "language": "HTML",
-    "description": ""
-  },
-  {
-    "repo": "Robbyant/lingbot-depth",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "johnbean393/KeyType",
-    "branch": "main",
-    "language": "Swift",
-    "description": "An open-source Cotypist with macOS system wide AI autocomplete"
-  },
-  {
-    "repo": "modelscope/ms-cookbook",
-    "branch": "main",
-    "language": "HTML",
-    "description": "魔搭紫皮书｜ModelScope Cookbook：面向开发者的开源模型应用实战指南，覆盖模型选型、推理、微调、评测、RAG、Agent 与 AIGC，从跑通第一个模型到构建实际应用。"
-  },
-  {
-    "repo": "better-auth/better-icons",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Skill and MCP server for searching and retrieving icons"
-  },
-  {
-    "repo": "deckerpaislee89916/AI-Voice-Mod-Pro-Studio-2",
-    "branch": "main",
-    "language": "C++",
-    "description": "An open-source, local AI-powered voice changer and audio enhancement utility."
-  },
-  {
-    "repo": "Doriandarko/texts-to-transformer",
-    "branch": "main",
-    "language": "Python",
-    "description": "Train a tiny Transformer from scratch on your iMessage history, entirely on your Mac."
-  },
-  {
-    "repo": "juanceresa/sift-kg",
-    "branch": "main",
-    "language": "Python",
-    "description": "Turn any collection of documents into a knowledge graph. Domain-configurable entity extraction, human-in-the-loop dedup, and narrative generation — all from the CLI."
-  },
-  {
-    "repo": "CraftyGeezer/Kalshi-Polymarket-Ai-bot",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "l0K1ngg/how-to-train-your-gpt-zh",
-    "branch": "main",
-    "language": "Jupyter Notebook",
-    "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释"
-  },
-  {
-    "repo": "jarrodwatts/jev-trader",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "One AI trade decision every Monad block. Jev on Kuru MON-USDC."
-  },
-  {
-    "repo": "ai4s-research/open-science",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "Open Science — an open AI workbench for scientists. Open-source alternative to Claude Science: local-first, model-agnostic, reproducible AI research desktop (macOS & Windows), built on Tauri + MCP + agent skills."
-  },
-  {
-    "repo": "nhevers/claude-recall",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Long-term memory layer for Clawd & Claude Code that learns and recalls your project context automatically"
-  },
-  {
-    "repo": "tamesenseiangular/blooketauto-soft",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "BEST MENU FOR BLOOKET IN 2026 | WORKING | UNDETECTED"
-  },
-  {
-    "repo": "Polymarket-DevRel/polymarket-devrel",
-    "branch": "main",
-    "language": "Rust",
-    "description": ""
-  },
-  {
-    "repo": "eternityspring/shuohao-skills",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "给 AI 编码 agent 用的 skill 集合，Claude Code 和 codex 都能跑。novel-characters：把小说拆成角色设定集——人物画像、卡通形象提示词、音色提示词、三视图。 | Skills for AI coding agents, working in both Claude Code and codex. novel-characters turns a novel into a character bible: profiles, cartoon-design prompts, voice prompts and turnaround sheets."
-  },
-  {
-    "repo": "zhristophe/Claude-Mythos-AI-Anthropic-App",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "claude mythos ai anthropic app github open source desktop mobile client abhishekk130804 anthropic api key creative writing roleplay character cards deep reasoning chain of thought system prompts jailbreak windows macos linux android apk next js electron tauri python rust download setup guide tutorial latest version 2026 free update"
-  },
-  {
-    "repo": "cryingcheems/codex-team-oauth",
-    "branch": "main",
-    "language": "Python",
-    "description": "利用Team 空间域名free 账号跳过手机号登录 codex的研究脚本"
-  },
-  {
-    "repo": "overflowy/make-look-scanned",
+    "repo": "junevm/splathash",
     "branch": "main",
     "language": "Go",
-    "description": "Makes PDFs look scanned (CLI or in the browser via WASM)"
+    "description": "compress any image to 16 bytes and reconstruct a blurry preview. Like blurhash and thumbhash, but smaller."
+  },
+  {
+    "repo": "paralives-free/Paralives-Money-Cheats",
+    "branch": "main",
+    "language": "C#",
+    "description": "paralives mod cheats money console commands money hack trainer steam  game download free steam pc paramaker unlimited money needs mod"
+  },
+  {
+    "repo": "zornade/visura-api",
+    "branch": "main",
+    "language": "Python",
+    "description": "Servizio API per l'estrazione automatizzata di dati catastali dal portale SISTER"
+  },
+  {
+    "repo": "avelino/awesome-go",
+    "branch": "main",
+    "language": "Go",
+    "description": "A curated list of awesome Go frameworks, libraries and software"
+  },
+  {
+    "repo": "xevrion/hatchzip",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Extract huge archives in place: the archive shrinks as your files hatch, so you only need room for the output. ZIP, 7z, tar, split archives."
+  },
+  {
+    "repo": "magnum6actual/flipoff",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Free split-flap display emulator for any TV. The classic flip-board look, without the $3,500 hardware."
+  },
+  {
+    "repo": "zolotukhin/zinc",
+    "branch": "main",
+    "language": "Zig",
+    "description": "Zig INferenCe Engine — LLM inference for AMD RDNA3/RDNA4 GPUs via Vulkan"
+  },
+  {
+    "repo": "duriantaco/fyn",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Fyn is a privacy-first fork of uv for fast Python package management, dependency resolution, virtual environments, and pyproject.toml workflows."
+  },
+  {
+    "repo": "spool-lab/spool",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "The missing search engine for your own data."
+  },
+  {
+    "repo": "cpaczek/any-buddy",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Hack Claude Code to get any buddy you want"
+  },
+  {
+    "repo": "phpmyadmin/phpmyadmin",
+    "branch": "master",
+    "language": "PHP",
+    "description": "A web interface for MySQL and MariaDB"
+  },
+  {
+    "repo": "voocel/openclaw-mini",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "OpenClaw 核心架构的极简复现，涵盖 sessionKey 会话域、队列串行、工具化记忆检索、按需上下文加载、可扩展技能与主动心跳唤醒机制"
+  },
+  {
+    "repo": "HKUDS/CatchMe",
+    "branch": "main",
+    "language": "Python",
+    "description": "CatchMe: Make Your AI Agents Truly Personal"
+  },
+  {
+    "repo": "protocolbuffers/protobuf",
+    "branch": "main",
+    "language": "C++",
+    "description": "Protocol Buffers - Google's data interchange format"
+  },
+  {
+    "repo": "pytorch/vision",
+    "branch": "main",
+    "language": "Python",
+    "description": "Datasets, Transforms and Models specific to Computer Vision"
+  },
+  {
+    "repo": "vigorX777/content-collector-skill",
+    "branch": "main",
+    "language": "Python",
+    "description": "OpenClaw skill: 自动收集社交媒体内容并整理成结构化笔记存入飞书文档"
+  },
+  {
+    "repo": "wagmi-dev/viem",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "TypeScript Interface for Ethereum"
+  },
+  {
+    "repo": "VineeTagarwaL-code/claude-code",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "EvanZhouDev/openai-oauth",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Free OpenAI API access with your ChatGPT account."
+  },
+  {
+    "repo": "google/material-design-icons",
+    "branch": "master",
+    "language": "Other",
+    "description": "Material Design icons by Google (Material Symbols)"
+  },
+  {
+    "repo": "aaronjmars/MiroShark",
+    "branch": "main",
+    "language": "Python",
+    "description": "Universal Swarm Intelligence Engine"
   }
 ]

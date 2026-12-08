@@ -1,8 +1,8 @@
 {
-  "repo": "aels/redcat",
+  "repo": "traumzip/Ounce2NX",
   "branch": "main",
-  "language": "Python",
-  "description": "Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a curated security-skill library. For authorized security testing only.",
-  "stars": 204,
-  "forks": 57
+  "language": "C",
+  "description": "Play your own Switch 2 game dumps natively on a Switch 1, with a desktop app that builds everything for you.",
+  "stars": 245,
+  "forks": 27
 }
