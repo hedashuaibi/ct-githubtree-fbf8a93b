@@ -1,8 +1,8 @@
 {
-  "repo": "veristack-ai/synthetic-test-documents-api-javascript",
+  "repo": "motease/tibridge-ce",
   "branch": "main",
-  "language": "JavaScript",
-  "description": "Synthetic test document API examples for Node.js: generate fictional, watermarked test IDs for KYC QA.",
-  "stars": 241,
-  "forks": 108
+  "language": "Go",
+  "description": "让数据融入业务，让智能走进应用",
+  "stars": 242,
+  "forks": 8
 }
