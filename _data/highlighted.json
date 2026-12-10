@@ -1,8 +1,8 @@
 {
-  "repo": "byJoey/cfnew-node",
+  "repo": "richardsondx/lean-canadian-law",
   "branch": "main",
-  "language": "JavaScript",
-  "description": "用 Node.js 跑的 VLESS 节点，能部署到 Enzonic Deploy 这类免费 PaaS，订阅和优选沿用 CFnew",
-  "stars": 229,
-  "forks": 281
+  "language": "Lean",
+  "description": "Canadian federal law in Lean 4: every Act and regulation as structural data, cross-references checked by the Lean kernel, in English and French.",
+  "stars": 253,
+  "forks": 33
 }

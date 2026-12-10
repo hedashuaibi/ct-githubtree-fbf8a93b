@@ -1,146 +1,146 @@
 [
   {
-    "repo": "tw93/Kami",
+    "repo": "Leonxlnx/claw-dev",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "huggingface/nanowhale",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "GRVYDEV/marky",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "A lightweight easy to use markdown viewer"
+  },
+  {
+    "repo": "maslah44/cinebench-benchmark",
     "branch": "main",
     "language": "HTML",
-    "description": "👩‍🚒 Good content deserves good paper."
+    "description": "Cinebench Benchmark Desktop: Component Suite for CPU Performance Testing"
   },
   {
-    "repo": "johnmai-dev/ANE-LM",
-    "branch": "main",
-    "language": "C++",
-    "description": "LLM inference on Apple Neural Engine (ANE)"
-  },
-  {
-    "repo": "Dokhacgiakhoa/google-antigravity",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "marshmallow-code/marshmallow",
-    "branch": "dev",
-    "language": "Python",
-    "description": "A lightweight library for converting complex objects to and from simple Python datatypes."
-  },
-  {
-    "repo": "electron/electron",
-    "branch": "main",
-    "language": "C++",
-    "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS"
-  },
-  {
-    "repo": "willdphan/willphan-skills",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Agent skills for making and showing interface work."
-  },
-  {
-    "repo": "EbookFoundation/free-programming-books",
-    "branch": "main",
-    "language": "Python",
-    "description": ":books: Freely available programming books"
-  },
-  {
-    "repo": "Momciloo/fun-with-clip-path",
+    "repo": "xamjiang/handout-remake",
     "branch": "main",
     "language": "CSS",
-    "description": ""
+    "description": "把上課教材變成 iPad 上好讀、可手寫的深色講義｜Agent Skill for Claude & Codex"
   },
   {
-    "repo": "YunjueTech/Yunjue-Agent",
-    "branch": "main",
-    "language": "Python",
-    "description": "Yunjue Agent: A Fully Reproducible, Zero-Start In-Situ Self-Evolving Agent System for Open-Ended Tasks"
-  },
-  {
-    "repo": "zarazhangrui/youtube-to-ebook",
-    "branch": "main",
-    "language": "Python",
-    "description": "Claude skill for turning YouTube transcripts from your favorite channels into EPUB ebooks, delivered to your email inbox regularly"
-  },
-  {
-    "repo": "herrbischoff/awesome-macos-command-line",
-    "branch": "master",
-    "language": "Other",
-    "description": "Use your macOS terminal shell to do awesome things."
-  },
-  {
-    "repo": "alecthomas/t",
-    "branch": "master",
-    "language": "Rust",
-    "description": "`t` is a concise language for manipulating text, replacing common usage patterns of Unix utilities like grep, sed, cut, awk, sort, and uniq."
-  },
-  {
-    "repo": "mgks/GitHubTree",
+    "repo": "YIAN6557/eian-riso-broll",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Visualise any GitHub repository folder structure. Available as a web app, CLI tool, and node.js library."
+    "description": "孔版双色风格的口播信息动画 Skill：逐字稿 → 1080×1920 竖屏 mp4 · Risograph-style info animations for talking-head videos"
   },
   {
-    "repo": "kamranahmedse/developer-roadmap",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers."
+    "repo": "arc-tool/.github",
+    "branch": "main",
+    "language": "HTML",
+    "description": "🔥 arc-raiders-cheats-mod-menu-hacks"
   },
   {
-    "repo": "vercel/next.js",
+    "repo": "firelex/jeff",
+    "branch": "main",
+    "language": "Python",
+    "description": "Fine-tunes of Qwen3.5 and Gemma 4 for zero-shot classification"
+  },
+  {
+    "repo": "EthanArbuckle/fairplay-decrypt",
+    "branch": "main",
+    "language": "C",
+    "description": "Offline FairPlay App Store IPA decryption with independent key derivation"
+  },
+  {
+    "repo": "op7418/guizang-product-video-skill",
+    "branch": "main",
+    "language": "Python",
+    "description": "归藏 product video skill：复用真实产品组件和设计语言，用代码制作软件更新宣传片。包含分镜文案、原创配乐、动作音效与视频渲染，支持 Claude Code 和 Codex。"
+  },
+  {
+    "repo": "kerpopule/hermes-jev-skills",
+    "branch": "main",
+    "language": "Python",
+    "description": "Jev-powered model routing, memory, compaction, skill selection, computer and browser use for Hermes agents (also Claude Code and Codex)"
+  },
+  {
+    "repo": "heydamir/unslop",
     "branch": "main",
     "language": "JavaScript",
-    "description": "The React Framework"
+    "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface"
   },
   {
-    "repo": "microsoft/TypeScript",
+    "repo": "Work-Fisher/AIFISHER",
     "branch": "main",
     "language": "TypeScript",
-    "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output."
+    "description": "AIFISHER 画布 · 2.0 起源：连接 AI 模型、ComfyUI 与 RunningHub 的本地创作画布。源码公开，仅限非商业用途，禁止接单与倒卖。"
   },
   {
-    "repo": "confluentinc/schema-registry",
-    "branch": "master",
-    "language": "Java",
-    "description": "Confluent Schema Registry for Kafka"
-  },
-  {
-    "repo": "qwikverse/qwik",
-    "branch": "main",
-    "language": "Other",
-    "description": "The HTML-first framework. Instant apps of any size with ~ 1kb JS"
-  },
-  {
-    "repo": "fastai/course-v3",
-    "branch": "master",
-    "language": "Jupyter Notebook",
-    "description": "The 3rd edition of course.fast.ai"
-  },
-  {
-    "repo": "996icu/996.ICU",
-    "branch": "master",
-    "language": "Other",
-    "description": "Repo for counting stars and contributing. Press F to pay respect to glorious developers."
-  },
-  {
-    "repo": "facebookresearch/detectron2",
-    "branch": "main",
-    "language": "Python",
-    "description": "Detectron2 is a platform for object detection, segmentation and other visual recognition tasks."
-  },
-  {
-    "repo": "numpy/numpy",
-    "branch": "main",
-    "language": "Python",
-    "description": "The fundamental package for scientific computing with Python."
-  },
-  {
-    "repo": "qiuzhi2046/Qclaw",
+    "repo": "zai-org/ZCode",
     "branch": "main",
     "language": "TypeScript",
-    "description": "不用命令行，小白也能轻松玩转 OpenClaw"
+    "description": "Z.ai's coding agent harness. Powerful, intelligent, extensible."
   },
   {
-    "repo": "fffaraz/awesome-cpp",
-    "branch": "master",
-    "language": "Other",
-    "description": "A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff."
+    "repo": "KKKKhazix/agent-autoloop",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。"
+  },
+  {
+    "repo": "VDERR/echocat-skill-panel-3.0",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "DSH 技能调用审计 + 应用内 skill 管理器"
+  },
+  {
+    "repo": "kunchenguid/compact-adviser",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Work appears completed or recorded. Run /compact to save tokens."
+  },
+  {
+    "repo": "unicodef1wn/grokbot-field-notes",
+    "branch": "main",
+    "language": "Python",
+    "description": "Rules, playbooks, bot roles and a failure log from the xAI Grok Bot team's 72-hour live build. Drop AGENTS.md into your repo and go."
+  },
+  {
+    "repo": "webprodigies-org/flute",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Cinematic 3D scenes from your live React UI. Flute by Web Prodigies."
+  },
+  {
+    "repo": "mamcjr/BOTWRecompAndroid",
+    "branch": "main",
+    "language": "C",
+    "description": "Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included"
+  },
+  {
+    "repo": "hr98w/jev-visual",
+    "branch": "main",
+    "language": "Python",
+    "description": "An educational Jev-like visual inference experiment on Apple Silicon: shared context, direct candidate scoring, and local visual demos."
+  },
+  {
+    "repo": "incoai/splash",
+    "branch": "main",
+    "language": "Python",
+    "description": "A local inference engine for Apple silicon, built around the model."
+  },
+  {
+    "repo": "stormydayy/halo-overlay",
+    "branch": "main",
+    "language": "Python",
+    "description": "Lightweight opensource AI overlay for live conversations. Hears, sees, suggests."
+  },
+  {
+    "repo": "nokia-applied-research/AnyJev",
+    "branch": "main",
+    "language": "Python",
+    "description": "Turn any LLM into a Jev-style decision model: typed decisions, real probabilities, no training. (continue updating)"
   }
 ]
