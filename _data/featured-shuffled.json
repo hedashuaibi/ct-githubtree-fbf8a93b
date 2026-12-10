@@ -1,146 +1,146 @@
 [
   {
-    "repo": "ashemag/human-atlas",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Open-source 3D anatomy explorer: 2,234 selectable BodyParts3D meshes, system layers, search, and exploded views."
-  },
-  {
-    "repo": "google-gemma/gemma-translator",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": ""
-  },
-  {
-    "repo": "leonickson1/Swiftlet",
-    "branch": "main",
-    "language": "Swift",
-    "description": ""
-  },
-  {
-    "repo": "chen10191200-hue/GlassQuota",
-    "branch": "main",
-    "language": "Swift",
-    "description": "Native macOS menu bar app for real Codex, Gemini and Claude quota."
-  },
-  {
-    "repo": "magicrew/doc7",
-    "branch": "main",
-    "language": "Go",
-    "description": "Turn documents into AI-ready Markdown with visual understanding"
-  },
-  {
-    "repo": "margelo/ai-chat-demo",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "Pixel679-cmyk/windows-titlebar-blur-customizer",
-    "branch": "main",
-    "language": "C++",
-    "description": "Customize Windows 10 and 11 title bar effects with Aero, Acrylic, Mica and advanced DWM blur effects."
-  },
-  {
-    "repo": "IAmIronMan42/MiniMax-H3-FineTuning",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "lycorp-jp/sim-use",
-    "branch": "main",
-    "language": "Swift",
-    "description": "Give your AI agent eyes and hands on iOS Simulator and Android emulator/devices."
-  },
-  {
-    "repo": "zqxwce/vphone-ws",
-    "branch": "main",
-    "language": "Swift",
-    "description": "A native macOS app for managing virtual iPhones - browse, create, and boot iOS research VMs from a single window."
-  },
-  {
-    "repo": "Retro-Diffusion/pixel-art-fixer",
-    "branch": "main",
-    "language": "Python",
-    "description": "Convert images into pixel art"
-  },
-  {
-    "repo": "GamePhanes/GamePhanes",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "An open-source game coding agent environment and benchmark for Godot."
-  },
-  {
-    "repo": "sxzz/hanji",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "探索中国大陆、香港、台湾、日本、韩国的常用汉字"
-  },
-  {
-    "repo": "xiejunjie524/handdraw-story-video",
-    "branch": "main",
-    "language": "Python",
-    "description": "Turn hand-drawn story illustrations into 35–45 second line-reveal and gradual-coloring videos with HyperFrames."
-  },
-  {
-    "repo": "deepika-builds/liquid-glass",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Apple-style liquid glass for the web — real refraction via SVG displacement, one file, zero dependencies"
-  },
-  {
-    "repo": "larashero3-dotcom/lieflat-less-ai-tone",
-    "branch": "main",
-    "language": "Python",
-    "description": "一个基于 283 万字语料统计的去 AI 味 skill · An AI-tone removal skill grounded in a 2.83-million-character corpus study"
-  },
-  {
-    "repo": "H-EmbodVis/TurboVLA",
-    "branch": "main",
-    "language": "Python",
-    "description": "TurboVLA: Real-Time Vision-Language-Action Model at 32 Hz on an RTX 4090 with <1 GB VRAM"
-  },
-  {
-    "repo": "theartistscut1-uig/Metro_Last_Light_Unlimited_Ammo___Filters",
-    "branch": "main",
-    "language": "Python",
-    "description": "Unlimited ammo, filters, and health for Metro Last Light. Never run out of oxygen, infinite military-grade rounds, and god mode."
-  },
-  {
-    "repo": "khwarij/DBD-AutoGrind-Trainer-2026-Mega",
-    "branch": "main",
-    "language": "Python",
-    "description": "Ultimate Dead by Daylight auto-grind trainer Mega edition with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
-  },
-  {
-    "repo": "dbgucci1017/MT5-Equity-Guardian-Trailing-Pro",
+    "repo": "tw93/Kami",
     "branch": "main",
     "language": "HTML",
-    "description": "MQL5 Advanced Risk Manager EA 2026 – Breakeven, Trailing Stop & Partial Close"
+    "description": "👩‍🚒 Good content deserves good paper."
   },
   {
-    "repo": "rolekkona/Polymarket-Arbitrage-Trading-Bot",
+    "repo": "johnmai-dev/ANE-LM",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket arbitragy trading Bot | | polymarket arbitragy trading Bot | | polymarket arbitragy trading Bot | | polymarket arbitragy trading Bot | |"
+    "language": "C++",
+    "description": "LLM inference on Apple Neural Engine (ANE)"
   },
   {
-    "repo": "fishstrap-roblox/Fishstrap-Roblox",
+    "repo": "Dokhacgiakhoa/google-antigravity",
     "branch": "main",
-    "language": "C#",
-    "description": "fishstrap roblox download github bootstrapper bloxstrap fflags fastflags manager fps unlocker discord rich presence performance optimization game launcher custom themes windows 11 windows 10 desktop utility installation guide setup tutorial troubleshooting crash fix runtime error"
+    "language": "Python",
+    "description": ""
   },
   {
-    "repo": "flebonan/WeatherMaster",
+    "repo": "marshmallow-code/marshmallow",
+    "branch": "dev",
+    "language": "Python",
+    "description": "A lightweight library for converting complex objects to and from simple Python datatypes."
+  },
+  {
+    "repo": "electron/electron",
     "branch": "main",
-    "language": "Kotlin",
-    "description": "A Weather app for android with multiple sources 🌦🌞☔"
+    "language": "C++",
+    "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS"
   },
   {
-    "repo": "zhulin025/Codex-QQ-Skin",
+    "repo": "willdphan/willphan-skills",
     "branch": "main",
     "language": "JavaScript",
-    "description": "一款内置复古 QQ 风格外观的 Codex 皮肤生成器。"
+    "description": "Agent skills for making and showing interface work."
+  },
+  {
+    "repo": "EbookFoundation/free-programming-books",
+    "branch": "main",
+    "language": "Python",
+    "description": ":books: Freely available programming books"
+  },
+  {
+    "repo": "Momciloo/fun-with-clip-path",
+    "branch": "main",
+    "language": "CSS",
+    "description": ""
+  },
+  {
+    "repo": "YunjueTech/Yunjue-Agent",
+    "branch": "main",
+    "language": "Python",
+    "description": "Yunjue Agent: A Fully Reproducible, Zero-Start In-Situ Self-Evolving Agent System for Open-Ended Tasks"
+  },
+  {
+    "repo": "zarazhangrui/youtube-to-ebook",
+    "branch": "main",
+    "language": "Python",
+    "description": "Claude skill for turning YouTube transcripts from your favorite channels into EPUB ebooks, delivered to your email inbox regularly"
+  },
+  {
+    "repo": "herrbischoff/awesome-macos-command-line",
+    "branch": "master",
+    "language": "Other",
+    "description": "Use your macOS terminal shell to do awesome things."
+  },
+  {
+    "repo": "alecthomas/t",
+    "branch": "master",
+    "language": "Rust",
+    "description": "`t` is a concise language for manipulating text, replacing common usage patterns of Unix utilities like grep, sed, cut, awk, sort, and uniq."
+  },
+  {
+    "repo": "mgks/GitHubTree",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Visualise any GitHub repository folder structure. Available as a web app, CLI tool, and node.js library."
+  },
+  {
+    "repo": "kamranahmedse/developer-roadmap",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers."
+  },
+  {
+    "repo": "vercel/next.js",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "The React Framework"
+  },
+  {
+    "repo": "microsoft/TypeScript",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output."
+  },
+  {
+    "repo": "confluentinc/schema-registry",
+    "branch": "master",
+    "language": "Java",
+    "description": "Confluent Schema Registry for Kafka"
+  },
+  {
+    "repo": "qwikverse/qwik",
+    "branch": "main",
+    "language": "Other",
+    "description": "The HTML-first framework. Instant apps of any size with ~ 1kb JS"
+  },
+  {
+    "repo": "fastai/course-v3",
+    "branch": "master",
+    "language": "Jupyter Notebook",
+    "description": "The 3rd edition of course.fast.ai"
+  },
+  {
+    "repo": "996icu/996.ICU",
+    "branch": "master",
+    "language": "Other",
+    "description": "Repo for counting stars and contributing. Press F to pay respect to glorious developers."
+  },
+  {
+    "repo": "facebookresearch/detectron2",
+    "branch": "main",
+    "language": "Python",
+    "description": "Detectron2 is a platform for object detection, segmentation and other visual recognition tasks."
+  },
+  {
+    "repo": "numpy/numpy",
+    "branch": "main",
+    "language": "Python",
+    "description": "The fundamental package for scientific computing with Python."
+  },
+  {
+    "repo": "qiuzhi2046/Qclaw",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "不用命令行，小白也能轻松玩转 OpenClaw"
+  },
+  {
+    "repo": "fffaraz/awesome-cpp",
+    "branch": "master",
+    "language": "Other",
+    "description": "A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff."
   }
 ]

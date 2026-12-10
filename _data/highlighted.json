@@ -1,8 +1,8 @@
 {
-  "repo": "motease/tibridge-ce",
+  "repo": "byJoey/cfnew-node",
   "branch": "main",
-  "language": "Go",
-  "description": "让数据融入业务，让智能走进应用",
-  "stars": 242,
-  "forks": 8
+  "language": "JavaScript",
+  "description": "用 Node.js 跑的 VLESS 节点，能部署到 Enzonic Deploy 这类免费 PaaS，订阅和优选沿用 CFnew",
+  "stars": 229,
+  "forks": 281
 }
