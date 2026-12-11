@@ -1,8 +1,8 @@
 {
-  "repo": "richardsondx/lean-canadian-law",
+  "repo": "AabyssZG/NemesIIS-CVE-2026-142748",
   "branch": "main",
-  "language": "Lean",
-  "description": "Canadian federal law in Lean 4: every Act and regulation as structural data, cross-references checked by the Lean kernel, in English and French.",
-  "stars": 253,
-  "forks": 33
+  "language": "Python",
+  "description": "NemesIIS-CVE-2026-142748-Exploit",
+  "stars": 274,
+  "forks": 122
 }

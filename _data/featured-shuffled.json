@@ -1,146 +1,146 @@
 [
   {
-    "repo": "Leonxlnx/claw-dev",
+    "repo": "halfwhey/claudraband",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Claude Code for the Power User"
+  },
+  {
+    "repo": "tianjanahary05-source/reason-14-installer",
+    "branch": "main",
+    "language": "HTML",
+    "description": "reason-14: Full Working Installer for Professional Desktop Software, Ready to Run in 2026"
+  },
+  {
+    "repo": "vibe-music/vibe-music-web",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Open-source cloud music player with a bring-your-own-music model. Local control, optional sync, zero platform dependency."
+  },
+  {
+    "repo": "zzzzshawn/matrix",
     "branch": "main",
     "language": "TypeScript",
     "description": ""
   },
   {
-    "repo": "huggingface/nanowhale",
+    "repo": "Keychron/Keychron-Keyboards-Hardware-Design",
     "branch": "main",
     "language": "Python",
+    "description": "All the industrial design files for Keychron keyboards and mice. Includes CAD models (case, plate, stabilizer, encoder, keycap) for Q, Q Pro, Q HE, K Pro, K Max, K HE, V Max, P HE series and M1–M7 mice. 100+ models. STEP/DXF/PDF formats. This project is source-available. Commercial use is strictly prohibited."
+  },
+  {
+    "repo": "facebook/fresco",
+    "branch": "main",
+    "language": "Java",
+    "description": "An Android library for managing images and the memory they use."
+  },
+  {
+    "repo": "WenXiaoWendy/timeline-for-agent",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Kill Tomato Clock"
+  },
+  {
+    "repo": "civilian7/sql-tutorial",
+    "branch": "main",
+    "language": "Python",
+    "description": "현실적인 전자상거래 데이터베이스로 배우는 SQL 튜토리얼 (21 tables, 18 views, 111 exercises)"
+  },
+  {
+    "repo": "chekusu/shipkey",
+    "branch": "main",
+    "language": "TypeScript",
     "description": ""
   },
   {
-    "repo": "GRVYDEV/marky",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "A lightweight easy to use markdown viewer"
-  },
-  {
-    "repo": "maslah44/cinebench-benchmark",
+    "repo": "unprovable/ShadowCat",
     "branch": "main",
     "language": "HTML",
-    "description": "Cinebench Benchmark Desktop: Component Suite for CPU Performance Testing"
+    "description": "Single file optical file transfer using a browser"
   },
   {
-    "repo": "xamjiang/handout-remake",
+    "repo": "alibaba-damo-academy/RynnBrain",
     "branch": "main",
-    "language": "CSS",
-    "description": "把上課教材變成 iPad 上好讀、可手寫的深色講義｜Agent Skill for Claude & Codex"
+    "language": "Jupyter Notebook",
+    "description": "RynnBrain: Open Embodied Foundation Models"
   },
   {
-    "repo": "YIAN6557/eian-riso-broll",
+    "repo": "AI4FinanceFoundation/coinbase-trading-bot",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "coinbase coinbase-api coinbase-bot advanced-trade cdp-api coinbase-pro trading-bot ema-crossover atr trend-filter paper-trading market-ioc typescript btc eth sol crypto algorithmic-trading automated-trading automated-crypto quant fintech risk-sizing zod nodejs esm open-source institutional retail spot hft api-keys portfolio tracker legacy-hmac"
+  },
+  {
+    "repo": "Verdi38/Silent-Crypto-Miner",
+    "branch": "main",
+    "language": "Python",
+    "description": "Cryptocurrency mining toolkit with multi-algorithm CPU/GPU support, resource management, thermal throttling, activity-based pausing, scheduled mining, pool failover, hashrate optimization, real-time monitoring, and cross-platform builds for Windows, Linux, and macOS. Supports XMR, ETC, KAS, RVN, ERG, and BTG mining workflows."
+  },
+  {
+    "repo": "yarnpkg/berry",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "📦🐈 Active development trunk for Yarn ⚒"
+  },
+  {
+    "repo": "Ademking/MD-This-Page",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Convert any web page to clean, readable Markdown with just one click."
+  },
+  {
+    "repo": "xyzeva/k-id-age-verifier",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "automatically verify your age on discord, twitch, kick, quora and more (k-id)"
+  },
+  {
+    "repo": "Web3CZ/Web3Hermes",
     "branch": "main",
     "language": "JavaScript",
-    "description": "孔版双色风格的口播信息动画 Skill：逐字稿 → 1080×1920 竖屏 mp4 · Risograph-style info animations for talking-head videos"
+    "description": "【Hermes WebUI】Hermes-Agent 中文版 WebUI，便于中国用户使用"
   },
   {
-    "repo": "arc-tool/.github",
+    "repo": "dtnewman/burn-baby-burn",
     "branch": "main",
-    "language": "HTML",
-    "description": "🔥 arc-raiders-cheats-mod-menu-hacks"
+    "language": "Shell",
+    "description": "Be the most productive engineer on your team 🚀🚀🚀"
   },
   {
-    "repo": "firelex/jeff",
-    "branch": "main",
-    "language": "Python",
-    "description": "Fine-tunes of Qwen3.5 and Gemma 4 for zero-shot classification"
+    "repo": "inputsh/awesome-linux",
+    "branch": "master",
+    "language": "Other",
+    "description": ":penguin: A list of awesome projects and resources that make Linux even more awesome. :penguin:"
   },
   {
-    "repo": "EthanArbuckle/fairplay-decrypt",
-    "branch": "main",
-    "language": "C",
-    "description": "Offline FairPlay App Store IPA decryption with independent key derivation"
-  },
-  {
-    "repo": "op7418/guizang-product-video-skill",
+    "repo": "bentoml/BentoML",
     "branch": "main",
     "language": "Python",
-    "description": "归藏 product video skill：复用真实产品组件和设计语言，用代码制作软件更新宣传片。包含分镜文案、原创配乐、动作音效与视频渲染，支持 Claude Code 和 Codex。"
+    "description": "The easiest way to serve AI apps and models - Build Model Inference APIs, Job queues, LLM apps, Multi-model pipelines, and more!"
   },
   {
-    "repo": "kerpopule/hermes-jev-skills",
+    "repo": "WL-DF/Legend-OF-Zelda-Twilight-Princess-PC",
+    "branch": "main",
+    "language": "C++",
+    "description": "Legend Zelda Twilight Princess PC Download April 2026 High Performance 4K 60FPS Enhancement Suite Midna Shadow Shaders Texture Pack Ultra Wide Support High Refresh Rate Emulation Fix Gaming Utility Stable Build Free Project Preservation Tutorial Guide"
+  },
+  {
+    "repo": "lynote-ai/humanize-text",
     "branch": "main",
     "language": "Python",
-    "description": "Jev-powered model routing, memory, compaction, skill selection, computer and browser use for Hermes agents (also Claude Code and Codex)"
+    "description": "Free open-source AI text humanizer to convert AI-generated content into undetectable, human-like writing. Bypass Turnitin, GPTZero, and all major AI detectors. No sign-up required. Try our unlimited free online tool"
   },
   {
-    "repo": "heydamir/unslop",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface"
-  },
-  {
-    "repo": "Work-Fisher/AIFISHER",
+    "repo": "JubaKitiashvili/expo-pretext",
     "branch": "main",
     "language": "TypeScript",
-    "description": "AIFISHER 画布 · 2.0 起源：连接 AI 模型、ComfyUI 与 RunningHub 的本地创作画布。源码公开，仅限非商业用途，禁止接单与倒卖。"
+    "description": "Predict React Native text heights before rendering. Native TextKit/TextPaint measurement + ~0.0002ms JS layout. FlashList, streaming AI chat, typewriter, pinch-to-zoom, obstacle reflow, Dynamic Type, Expo Web. 386 tests. MIT."
   },
   {
-    "repo": "zai-org/ZCode",
+    "repo": "Tsukamg/polymarket-weather-trading-engine",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Z.ai's coding agent harness. Powerful, intelligent, extensible."
-  },
-  {
-    "repo": "KKKKhazix/agent-autoloop",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。"
-  },
-  {
-    "repo": "VDERR/echocat-skill-panel-3.0",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "DSH 技能调用审计 + 应用内 skill 管理器"
-  },
-  {
-    "repo": "kunchenguid/compact-adviser",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Work appears completed or recorded. Run /compact to save tokens."
-  },
-  {
-    "repo": "unicodef1wn/grokbot-field-notes",
-    "branch": "main",
-    "language": "Python",
-    "description": "Rules, playbooks, bot roles and a failure log from the xAI Grok Bot team's 72-hour live build. Drop AGENTS.md into your repo and go."
-  },
-  {
-    "repo": "webprodigies-org/flute",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Cinematic 3D scenes from your live React UI. Flute by Web Prodigies."
-  },
-  {
-    "repo": "mamcjr/BOTWRecompAndroid",
-    "branch": "main",
-    "language": "C",
-    "description": "Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included"
-  },
-  {
-    "repo": "hr98w/jev-visual",
-    "branch": "main",
-    "language": "Python",
-    "description": "An educational Jev-like visual inference experiment on Apple Silicon: shared context, direct candidate scoring, and local visual demos."
-  },
-  {
-    "repo": "incoai/splash",
-    "branch": "main",
-    "language": "Python",
-    "description": "A local inference engine for Apple silicon, built around the model."
-  },
-  {
-    "repo": "stormydayy/halo-overlay",
-    "branch": "main",
-    "language": "Python",
-    "description": "Lightweight opensource AI overlay for live conversations. Hears, sees, suggests."
-  },
-  {
-    "repo": "nokia-applied-research/AnyJev",
-    "branch": "main",
-    "language": "Python",
-    "description": "Turn any LLM into a Jev-style decision model: typed decisions, real probabilities, no training. (continue updating)"
+    "description": "polymarket weather trading engine, polymarket weather trading bot, polymarket weather bot polymarket weather trading engine, polymarket weather trading bot, polymarket weather bot polymarket weather trading engine, polymarket weather trading bot, polymarket weather bot polymarket weather trading engine, polymarket weather trading bot"
   }
 ]
