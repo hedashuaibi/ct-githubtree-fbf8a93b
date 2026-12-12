@@ -1,146 +1,146 @@
 [
   {
-    "repo": "halfwhey/claudraband",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "Claude Code for the Power User"
-  },
-  {
-    "repo": "tianjanahary05-source/reason-14-installer",
+    "repo": "VaderChen/YourDesk",
     "branch": "main",
-    "language": "HTML",
-    "description": "reason-14: Full Working Installer for Professional Desktop Software, Ready to Run in 2026"
+    "language": "Go",
+    "description": "YourDesk 跨平台遠端桌面：支援 macOS 與 Windows、硬體加速、多螢幕，以及文字、圖片、檔案與資料夾剪貼簿傳輸。"
   },
   {
-    "repo": "vibe-music/vibe-music-web",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Open-source cloud music player with a bring-your-own-music model. Local control, optional sync, zero platform dependency."
+    "repo": "0xShug0/audio.cpp",
+    "branch": "release-0.1",
+    "language": "C++",
+    "description": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency."
   },
   {
-    "repo": "zzzzshawn/matrix",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "Keychron/Keychron-Keyboards-Hardware-Design",
+    "repo": "jackwener/bilibili-cli",
     "branch": "main",
     "language": "Python",
-    "description": "All the industrial design files for Keychron keyboards and mice. Includes CAD models (case, plate, stabilizer, encoder, keycap) for Q, Q Pro, Q HE, K Pro, K Max, K HE, V Max, P HE series and M1–M7 mice. 100+ models. STEP/DXF/PDF formats. This project is source-available. Commercial use is strictly prohibited."
+    "description": "A CLI for Bilibili — browse videos, users, favorites from the terminal 📺"
   },
   {
-    "repo": "facebook/fresco",
-    "branch": "main",
-    "language": "Java",
-    "description": "An Android library for managing images and the memory they use."
-  },
-  {
-    "repo": "WenXiaoWendy/timeline-for-agent",
-    "branch": "main",
+    "repo": "redux-saga/redux-saga",
+    "branch": "master",
     "language": "JavaScript",
-    "description": "Kill Tomato Clock"
+    "description": "An alternative side effect model for Redux apps"
   },
   {
-    "repo": "civilian7/sql-tutorial",
+    "repo": "adysec/CForum",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "CForum — A modern, serverless forum built on Cloudflare Workers + Pages + D1 + R2, featuring posts, threaded comments, image uploads, 2FA authentication, and a hybrid deployment architecture optimized through smart edge routing."
+  },
+  {
+    "repo": "op7418/Claude-to-IM",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Host-agnostic bridge connecting Claude Code SDK to IM platforms (Telegram, Discord, Feishu)"
+  },
+  {
+    "repo": "jazzband/django-debug-toolbar",
     "branch": "main",
     "language": "Python",
-    "description": "현실적인 전자상거래 데이터베이스로 배우는 SQL 튜토리얼 (21 tables, 18 views, 111 exercises)"
+    "description": "A configurable set of panels that display various debug information about the current request/response."
   },
   {
-    "repo": "chekusu/shipkey",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "unprovable/ShadowCat",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Single file optical file transfer using a browser"
-  },
-  {
-    "repo": "alibaba-damo-academy/RynnBrain",
-    "branch": "main",
-    "language": "Jupyter Notebook",
-    "description": "RynnBrain: Open Embodied Foundation Models"
-  },
-  {
-    "repo": "AI4FinanceFoundation/coinbase-trading-bot",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "coinbase coinbase-api coinbase-bot advanced-trade cdp-api coinbase-pro trading-bot ema-crossover atr trend-filter paper-trading market-ioc typescript btc eth sol crypto algorithmic-trading automated-trading automated-crypto quant fintech risk-sizing zod nodejs esm open-source institutional retail spot hft api-keys portfolio tracker legacy-hmac"
-  },
-  {
-    "repo": "Verdi38/Silent-Crypto-Miner",
-    "branch": "main",
-    "language": "Python",
-    "description": "Cryptocurrency mining toolkit with multi-algorithm CPU/GPU support, resource management, thermal throttling, activity-based pausing, scheduled mining, pool failover, hashrate optimization, real-time monitoring, and cross-platform builds for Windows, Linux, and macOS. Supports XMR, ETC, KAS, RVN, ERG, and BTG mining workflows."
-  },
-  {
-    "repo": "yarnpkg/berry",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "📦🐈 Active development trunk for Yarn ⚒"
-  },
-  {
-    "repo": "Ademking/MD-This-Page",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Convert any web page to clean, readable Markdown with just one click."
-  },
-  {
-    "repo": "xyzeva/k-id-age-verifier",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "automatically verify your age on discord, twitch, kick, quora and more (k-id)"
-  },
-  {
-    "repo": "Web3CZ/Web3Hermes",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "【Hermes WebUI】Hermes-Agent 中文版 WebUI，便于中国用户使用"
-  },
-  {
-    "repo": "dtnewman/burn-baby-burn",
-    "branch": "main",
-    "language": "Shell",
-    "description": "Be the most productive engineer on your team 🚀🚀🚀"
-  },
-  {
-    "repo": "inputsh/awesome-linux",
+    "repo": "ziadoz/awesome-php",
     "branch": "master",
     "language": "Other",
-    "description": ":penguin: A list of awesome projects and resources that make Linux even more awesome. :penguin:"
+    "description": "A curated list of amazingly awesome PHP libraries, resources and shiny things."
   },
   {
-    "repo": "bentoml/BentoML",
+    "repo": "Dinesh-Sowndar/flutter_billing_app",
     "branch": "main",
-    "language": "Python",
-    "description": "The easiest way to serve AI apps and models - Build Model Inference APIs, Job queues, LLM apps, Multi-model pipelines, and more!"
+    "language": "Dart",
+    "description": ""
   },
   {
-    "repo": "WL-DF/Legend-OF-Zelda-Twilight-Princess-PC",
+    "repo": "JetBrains/kotlin",
+    "branch": "master",
+    "language": "Kotlin",
+    "description": "The Kotlin Programming Language."
+  },
+  {
+    "repo": "vixhal-baraiya/microgpt-c",
     "branch": "main",
-    "language": "C++",
-    "description": "Legend Zelda Twilight Princess PC Download April 2026 High Performance 4K 60FPS Enhancement Suite Midna Shadow Shaders Texture Pack Ultra Wide Support High Refresh Rate Emulation Fix Gaming Utility Stable Build Free Project Preservation Tutorial Guide"
+    "language": "C",
+    "description": "The most atomic way to train and inference a GPT in pure, dependency-free C"
   },
   {
-    "repo": "lynote-ai/humanize-text",
+    "repo": "ByteByteGoHq/system-design-101",
     "branch": "main",
-    "language": "Python",
-    "description": "Free open-source AI text humanizer to convert AI-generated content into undetectable, human-like writing. Bypass Turnitin, GPTZero, and all major AI detectors. No sign-up required. Try our unlimited free online tool"
+    "language": "Other",
+    "description": "Explain complex systems using visuals and simple terms. Help you prepare for system design interviews."
   },
   {
-    "repo": "JubaKitiashvili/expo-pretext",
+    "repo": "TraderAlice/OpenAlice",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "File-driven AI trading agent engine for crypto and securities markets"
+  },
+  {
+    "repo": "MistKailorg/polymarket-copytrading-bot-newlogic",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Predict React Native text heights before rendering. Native TextKit/TextPaint measurement + ~0.0002ms JS layout. FlashList, streaming AI chat, typewriter, pinch-to-zoom, obstacle reflow, Dynamic Type, Expo Web. 386 tests. MIT."
+    "description": "polymarket trading bot | polymarket trading bot | polymarket trading bot | polymarket trading bot | polymarket trading bot | polymarket trading bot | polymarket trading bot | polymarket trading bot | polymarket copy trading bot | polymarket copy trading bot | polymarket copy trading bot | polymarket copy trading bot | polymarket copy trading bot |"
   },
   {
-    "repo": "Tsukamg/polymarket-weather-trading-engine",
+    "repo": "Aliothmoon/MAA-Meow",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket weather trading engine, polymarket weather trading bot, polymarket weather bot polymarket weather trading engine, polymarket weather trading bot, polymarket weather bot polymarket weather trading engine, polymarket weather trading bot, polymarket weather bot polymarket weather trading engine, polymarket weather trading bot"
+    "language": "Kotlin",
+    "description": "《明日方舟》小助手Android版，全日常一键长草！| A one-click tool for the daily tasks of Arknights, supporting all clients."
+  },
+  {
+    "repo": "apache/spark",
+    "branch": "master",
+    "language": "Scala",
+    "description": "Apache Spark - A unified analytics engine for large-scale data processing"
+  },
+  {
+    "repo": "jshachm/pi-rs",
+    "branch": "main",
+    "language": "Rust",
+    "description": "基于pi-mono，rust轻量化版本"
+  },
+  {
+    "repo": "karatelabs/karate",
+    "branch": "master",
+    "language": "Java",
+    "description": "Test Automation Made Simple"
+  },
+  {
+    "repo": "test-time-training/ttt-video-dit",
+    "branch": "main",
+    "language": "Python",
+    "description": "Official PyTorch implementation of One-Minute Video Generation with Test-Time Training"
+  },
+  {
+    "repo": "agenticnotetaking/arscontexta",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Claude Code plugin that generates individualized knowledge systems from conversation. You describe how you think and work, have a conversation and get a complete second brain as markdown files you own."
+  },
+  {
+    "repo": "NousResearch/hermes-agent-self-evolution",
+    "branch": "main",
+    "language": "Python",
+    "description": "⚒ Evolutionary self-improvement for Hermes Agent — optimize skills, prompts, and code using DSPy + GEPA"
+  },
+  {
+    "repo": "YougLin-dev/Aha-Loop",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Aha Loop is a fully autonomous AI development system, extended from the core ideas of Ralph. It's not just an execution engine, but a complete AI development framework with planning capabilities, research abilities, and oversight mechanisms."
+  },
+  {
+    "repo": "thesSmartApe/polymarket-copy-trading-bot-rust",
+    "branch": "main",
+    "language": "Rust",
+    "description": "polymarket rust copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot"
+  },
+  {
+    "repo": "r1cA18/screen-commentator",
+    "branch": "main",
+    "language": "Swift",
+    "description": "macOS app that captures your screen and generates scrolling AI comments overlay"
   }
 ]
