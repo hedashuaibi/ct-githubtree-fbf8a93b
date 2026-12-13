@@ -1,8 +1,8 @@
 {
-  "repo": "OrangeOrcaDraws/gemini-chan-antigravity-pet",
+  "repo": "51bodila/jailbreak-ai",
   "branch": "main",
-  "language": "JavaScript",
-  "description": "Gemini-chan native sidebar & desktop pet plugin for Google Antigravity — 29 VP9 WebM animations, live Model Quota & CTX dual rings, EN/中文/日本語, zero prompt tokens.",
-  "stars": 236,
-  "forks": 15
+  "language": "Python",
+  "description": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
+  "stars": 252,
+  "forks": 42
 }

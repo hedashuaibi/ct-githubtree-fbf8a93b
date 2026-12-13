@@ -1,146 +1,146 @@
 [
   {
-    "repo": "NO6KIKO/gorest-2d-animation-spritesheet-generator",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Codex-assisted local 2D animation spritesheet generator and scene compositing workspace."
-  },
-  {
-    "repo": "VDERR/echocat-skill-panel",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "DSH 技能调用审计 + 应用内 skill 管理器"
-  },
-  {
-    "repo": "makermate/clarvis-ai",
+    "repo": "mikiarlo3/awesome-growth-hacking-skills",
     "branch": "main",
     "language": "Shell",
-    "description": "Clarvis - 3D Printing Made Easy"
+    "description": "Find agentic growth hacking skills for Claude, ChatGPT, Manus | by enso.bot"
   },
   {
-    "repo": "shareAI-lab/claw0",
-    "branch": "main",
-    "language": "Python",
-    "description": "0 - 1 learn OpenClaw: sections to build an claw-AI agent from scratch"
-  },
-  {
-    "repo": "google/ExoPlayer",
-    "branch": "release-v2",
-    "language": "Java",
-    "description": "This project is deprecated and stale. The latest ExoPlayer code is available in https://github.com/androidx/media"
-  },
-  {
-    "repo": "redis/redis",
-    "branch": "unstable",
-    "language": "C",
-    "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine."
-  },
-  {
-    "repo": "sebastianvkl/pizero-openclaw",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "dair-ai/ML-Papers-Explained",
-    "branch": "gh-pages",
-    "language": "Other",
-    "description": "Explanation to key concepts in ML"
-  },
-  {
-    "repo": "pallets/werkzeug",
-    "branch": "main",
-    "language": "Python",
-    "description": "The comprehensive WSGI web application library."
-  },
-  {
-    "repo": "HackingDave/nightwire",
-    "branch": "main",
-    "language": "Python",
-    "description": "A secure way to code via Signal. Integrates long-term memory, ralph-style looping for complex specifics, and more all from your phone."
-  },
-  {
-    "repo": "zggf-zggf/openviktor",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Your AI employee for Slack — open source, self-hosted, MIT licensed"
-  },
-  {
-    "repo": "jxnxts/mcp-brasil",
-    "branch": "main",
-    "language": "Python",
-    "description": "MCP Server para 27 APIs públicas brasileiras"
-  },
-  {
-    "repo": "jobrunr/JavaClaw",
-    "branch": "main",
-    "language": "Java",
-    "description": "JavaClaw, a Java version of OpenClaw built on Spring Boot, Spring AI and JobRunr"
-  },
-  {
-    "repo": "Panniantong/Agent-Reach",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "FortAwesome/Font-Awesome",
-    "branch": "6.x",
-    "language": "JavaScript",
-    "description": "The iconic SVG, font, and CSS toolkit"
-  },
-  {
-    "repo": "argoproj/argo-events",
-    "branch": "master",
-    "language": "Go",
-    "description": "Event-driven Automation Framework for Kubernetes"
-  },
-  {
-    "repo": "nullclaw/nullclaw",
-    "branch": "main",
-    "language": "Zig",
-    "description": "Fastest, smallest, and fully autonomous AI assistant infrastructure written in Zig"
-  },
-  {
-    "repo": "samber/cc-skills-golang",
-    "branch": "main",
-    "language": "Go",
-    "description": "🧑‍🎨 A collection of Golang agentic skills that works"
-  },
-  {
-    "repo": "Parcle-AI/parcle-memory",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "AnnaSuSu/TechSpar",
-    "branch": "main",
-    "language": "Python",
-    "description": "AI 驱动的八股文面试备战系统。支持长期记忆和人物画像，系统会记住你每次的表现，追踪薄弱点和掌握度，自动针对短板出题。支持简历模拟面试和专项强化训练，练得越多，题目越精准，一个越来越了解你的 AI 面试教练。"
-  },
-  {
-    "repo": "AI272/speaker",
-    "branch": "main",
-    "language": "Python",
-    "description": "Speaker is a Codex skill project for academic presentations: read real.pptx, combine text extraction, PPTX structure parsing, page-by-page rendering, OCR, and visual review to generate page-by-page speaker notes, and write a clean version of the lecture into the PowerPoint comment area."
-  },
-  {
-    "repo": "WebAssembly/wabt",
+    "repo": "SaikoNadiro13/MOUSE-P.I.-For-Hire-Release-Game-Desktop-Version",
     "branch": "main",
     "language": "C++",
-    "description": "The WebAssembly Binary Toolkit"
+    "description": "MOUSE PI For Hire is a fun hand-drawn point-and-click detective adventure game for PC. Play as a clever mouse private investigator solving funny and challenging cases in a colorful cartoon world. Optimized desktop release with widescreen support, smooth controls, and high-resolution graphics."
   },
   {
-    "repo": "poseljacob/agentic-video-editor",
+    "repo": "openai/triton",
     "branch": "main",
-    "language": "Python",
-    "description": "AI-powered video editor that turns raw footage and a creative brief into a polished ad using an ensemble of AI agents (Google Gemini + FFmpeg)"
+    "language": "MLIR",
+    "description": "Development repository for the Triton language and compiler"
   },
   {
-    "repo": "math-inc/OpenGauss",
+    "repo": "marshmallow-code/marshmallow",
+    "branch": "dev",
+    "language": "Python",
+    "description": "A lightweight library for converting complex objects to and from simple Python datatypes."
+  },
+  {
+    "repo": "hapijs/hapi",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "The Simple, Secure Framework Developers Trust"
+  },
+  {
+    "repo": "cube-js/cube",
+    "branch": "master",
+    "language": "Rust",
+    "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics"
+  },
+  {
+    "repo": "kdenlive/kdenlive",
+    "branch": "master",
+    "language": "Other",
+    "description": "Kdenlive is a free and open source video editor, available for GNU/Linux, Windows and macOS."
+  },
+  {
+    "repo": "mysql/mysql-server",
+    "branch": "8.0",
+    "language": "C++",
+    "description": "MySQL Server, the world's most popular open source database, and MySQL Cluster, a real-time, open source transactional database."
+  },
+  {
+    "repo": "pmndrs/jotai",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "👻 Primitive and flexible state management for React"
+  },
+  {
+    "repo": "rohitg00/pro-workflow",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Battle-tested Claude Code workflows from power users. Self-correcting memory, parallel worktrees, wrap-up rituals, and the 80/20 AI coding ratio."
+  },
+  {
+    "repo": "confluentinc/schema-registry",
+    "branch": "master",
+    "language": "Java",
+    "description": "Confluent Schema Registry for Kafka"
+  },
+  {
+    "repo": "tensorflow/agents",
+    "branch": "master",
+    "language": "Python",
+    "description": "TF-Agents: A reliable, scalable and easy to use TensorFlow library for Contextual Bandits and Reinforcement Learning."
+  },
+  {
+    "repo": "LYL1015/JarvisX-Cowork",
     "branch": "main",
     "language": "Python",
-    "description": ""
+    "description": "JarvisX-Cowork: Your First Personal AI Creative Assistant for Everyone!"
+  },
+  {
+    "repo": "microsoft/Web-Dev-For-Beginners",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer"
+  },
+  {
+    "repo": "nuxt/ui",
+    "branch": "dev",
+    "language": "Vue",
+    "description": "The Intuitive Vue UI Library powered by Reka UI & Tailwind CSS."
+  },
+  {
+    "repo": "Shopify/javy",
+    "branch": "main",
+    "language": "Rust",
+    "description": "JS to WebAssembly toolchain"
+  },
+  {
+    "repo": "uditgoenka/autoresearch",
+    "branch": "master",
+    "language": "Shell",
+    "description": "Claude Autoresearch Skill — Autonomous goal-directed iteration for Claude Code. Inspired by Karpathy's autoresearch. Modify → Verify → Keep/Discard → Repeat forever."
+  },
+  {
+    "repo": "grpc/grpc-java",
+    "branch": "master",
+    "language": "Java",
+    "description": "The Java gRPC implementation. HTTP/2 based RPC"
+  },
+  {
+    "repo": "coredns/coredns",
+    "branch": "master",
+    "language": "Go",
+    "description": "CoreDNS is a DNS server that chains plugins"
+  },
+  {
+    "repo": "stong/gradscii-art",
+    "branch": "master",
+    "language": "Python",
+    "description": "An extremely good ASCII art generator, based on machine learning"
+  },
+  {
+    "repo": "tj/n",
+    "branch": "master",
+    "language": "Shell",
+    "description": "Node version management"
+  },
+  {
+    "repo": "codeany-ai/open-agent-sdk-typescript",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Agent-SDK without CLI dependencies, as an alternative to claude-agent-sdk, completely open source"
+  },
+  {
+    "repo": "CyC2018/CS-Notes",
+    "branch": "master",
+    "language": "Other",
+    "description": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计"
+  },
+  {
+    "repo": "my-claude-utils/clsh",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Access your terminal and your AI agent from any device — phone, tablet, desktop."
   }
 ]
