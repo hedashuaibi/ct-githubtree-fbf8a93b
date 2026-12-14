@@ -1,146 +1,146 @@
 [
   {
-    "repo": "mikiarlo3/awesome-growth-hacking-skills",
+    "repo": "mays69426/oobabooga-webui",
+    "branch": "main",
+    "language": "Python",
+    "description": "Oobabooga — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.4)."
+  },
+  {
+    "repo": "vixhal-baraiya/microgpt-c",
+    "branch": "main",
+    "language": "C",
+    "description": "The most atomic way to train and inference a GPT in pure, dependency-free C"
+  },
+  {
+    "repo": "iamfakeguru/claude-md",
     "branch": "main",
     "language": "Shell",
-    "description": "Find agentic growth hacking skills for Claude, ChatGPT, Manus | by enso.bot"
+    "description": "Production-grade agent directives for Claude Code"
   },
   {
-    "repo": "SaikoNadiro13/MOUSE-P.I.-For-Hire-Release-Game-Desktop-Version",
+    "repo": "Robbyant/lingbot-depth",
     "branch": "main",
-    "language": "C++",
-    "description": "MOUSE PI For Hire is a fun hand-drawn point-and-click detective adventure game for PC. Play as a clever mouse private investigator solving funny and challenging cases in a colorful cartoon world. Optimized desktop release with widescreen support, smooth controls, and high-resolution graphics."
-  },
-  {
-    "repo": "openai/triton",
-    "branch": "main",
-    "language": "MLIR",
-    "description": "Development repository for the Triton language and compiler"
-  },
-  {
-    "repo": "marshmallow-code/marshmallow",
-    "branch": "dev",
     "language": "Python",
-    "description": "A lightweight library for converting complex objects to and from simple Python datatypes."
+    "description": ""
   },
   {
-    "repo": "hapijs/hapi",
+    "repo": "wesm/msgvault",
+    "branch": "main",
+    "language": "Go",
+    "description": "Archive a lifetime of email and chat. Offline search, analytics, and AI query over your full message history. Powered by DuckDB"
+  },
+  {
+    "repo": "harrietteehisqu7759383/kms-pico-latest-april-2026",
+    "branch": "main",
+    "language": "C#",
+    "description": "A secure, educational toolkit for understanding KMS activation, designed for lab environments."
+  },
+  {
+    "repo": "AlexAnys/feishu-openclaw",
     "branch": "main",
     "language": "JavaScript",
-    "description": "The Simple, Secure Framework Developers Trust"
+    "description": "Connect 飞书Feishu/Lark bot to openclaw (formerly Clawdbot) — no public server, no domain, no ngrok needed. 稳定免安装、共需5 分钟"
   },
   {
-    "repo": "cube-js/cube",
-    "branch": "master",
-    "language": "Rust",
-    "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics"
-  },
-  {
-    "repo": "kdenlive/kdenlive",
-    "branch": "master",
-    "language": "Other",
-    "description": "Kdenlive is a free and open source video editor, available for GNU/Linux, Windows and macOS."
-  },
-  {
-    "repo": "mysql/mysql-server",
-    "branch": "8.0",
-    "language": "C++",
-    "description": "MySQL Server, the world's most popular open source database, and MySQL Cluster, a real-time, open source transactional database."
-  },
-  {
-    "repo": "pmndrs/jotai",
+    "repo": "sean-brydon/devl.dev",
     "branch": "main",
     "language": "TypeScript",
-    "description": "👻 Primitive and flexible state management for React"
+    "description": ""
   },
   {
-    "repo": "rohitg00/pro-workflow",
+    "repo": "Specia1z/AWS-BuildID-Auto-For-Ext",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Battle-tested Claude Code workflows from power users. Self-correcting memory, parallel worktrees, wrap-up rituals, and the 80/20 AI coding ratio."
+    "description": "⚡ 一键自动化注册 AWS Builder ID 的浏览器扩展"
   },
   {
-    "repo": "confluentinc/schema-registry",
-    "branch": "master",
-    "language": "Java",
-    "description": "Confluent Schema Registry for Kafka"
+    "repo": "chekusu/mails",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "email for agents. Built for AI agents that need to send, receive, and understand emails programmatically"
   },
   {
-    "repo": "tensorflow/agents",
-    "branch": "master",
-    "language": "Python",
-    "description": "TF-Agents: A reliable, scalable and easy to use TensorFlow library for Contextual Bandits and Reinforcement Learning."
+    "repo": "tritano/ultraviewer",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Teamviewer UltraViewer download free PC windows 11, portable zip, latest version 6.6, getting my ID stuck fix. Port 2112 firewall block, teamviewer commercial use detected bypass, anydesk alternative. Black screen on connection solution, run with windows administrator, change password, file transfer slow."
   },
   {
-    "repo": "LYL1015/JarvisX-Cowork",
+    "repo": "BoundingBoxSoftware/CharacterController",
+    "branch": "main",
+    "language": "C#",
+    "description": "A character controller for Unity that covers many edge cases."
+  },
+  {
+    "repo": "Novaquant-labs/hyperliquid-trading-bot",
     "branch": "main",
     "language": "Python",
-    "description": "JarvisX-Cowork: Your First Personal AI Creative Assistant for Everyone!"
+    "description": "hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot, hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot, hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot, hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot,"
   },
   {
-    "repo": "microsoft/Web-Dev-For-Beginners",
+    "repo": "flowapi-net/flow-llm-router",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer"
+    "language": "Python",
+    "description": "The Ultimate Token Saver"
   },
   {
-    "repo": "nuxt/ui",
-    "branch": "dev",
-    "language": "Vue",
-    "description": "The Intuitive Vue UI Library powered by Reka UI & Tailwind CSS."
+    "repo": "Nightmare-Eclipse/RedSun",
+    "branch": "main",
+    "language": "C++",
+    "description": "The Red Sun vulnerability repository"
   },
   {
-    "repo": "Shopify/javy",
+    "repo": "starkware-libs/cairo",
     "branch": "main",
     "language": "Rust",
-    "description": "JS to WebAssembly toolchain"
+    "description": "Cairo is the first Turing-complete language for creating provable programs for general computation."
   },
   {
-    "repo": "uditgoenka/autoresearch",
-    "branch": "master",
+    "repo": "thongthaibm/Lossless-Scaling-LSFG",
+    "branch": "main",
+    "language": "C#",
+    "description": "Lossless Scaling github steam android: LSFG 3 frame generation steam, uncap FPS low end PC, AMD FSR NIS scaling, cursor lag fix. Double FPS laptop guide, windowed to borderless fullscreen, ghosting artifact solution, capture API DXGI GDI, half refresh rate VSync. Crack free bypass, anime4k setup, steam version latest release, latency reduction"
+  },
+  {
+    "repo": "anthropics/cwc-long-running-agents",
+    "branch": "main",
     "language": "Shell",
-    "description": "Claude Autoresearch Skill — Autonomous goal-directed iteration for Claude Code. Inspired by Karpathy's autoresearch. Modify → Verify → Keep/Discard → Repeat forever."
+    "description": ""
   },
   {
-    "repo": "grpc/grpc-java",
-    "branch": "master",
-    "language": "Java",
-    "description": "The Java gRPC implementation. HTTP/2 based RPC"
-  },
-  {
-    "repo": "coredns/coredns",
+    "repo": "milvus-io/milvus",
     "branch": "master",
     "language": "Go",
-    "description": "CoreDNS is a DNS server that chains plugins"
+    "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search"
   },
   {
-    "repo": "stong/gradscii-art",
+    "repo": "PsiACE/skills",
+    "branch": "main",
+    "language": "HTML",
+    "description": "A small, shared skill library by builders, for builders."
+  },
+  {
+    "repo": "Dataherald/dataherald",
+    "branch": "main",
+    "language": "Python",
+    "description": "Interact with your SQL database, Natural Language to SQL using LLMs"
+  },
+  {
+    "repo": "rohitg00/awesome-claude-code-toolkit",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "The most comprehensive toolkit for Claude Code -- 135 agents, 35 curated skills (+15,000 via SkillKit), 42 commands, 120 plugins, 19 hooks, 15 rules, 7 templates, 6 MCP configs, and more."
+  },
+  {
+    "repo": "trailofbits/algo",
     "branch": "master",
     "language": "Python",
-    "description": "An extremely good ASCII art generator, based on machine learning"
+    "description": "Set up a personal VPN in the cloud"
   },
   {
-    "repo": "tj/n",
-    "branch": "master",
-    "language": "Shell",
-    "description": "Node version management"
-  },
-  {
-    "repo": "codeany-ai/open-agent-sdk-typescript",
+    "repo": "liu-ziting/ThinkFlowAI",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Agent-SDK without CLI dependencies, as an alternative to claude-agent-sdk, completely open source"
-  },
-  {
-    "repo": "CyC2018/CS-Notes",
-    "branch": "master",
-    "language": "Other",
-    "description": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计"
-  },
-  {
-    "repo": "my-claude-utils/clsh",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Access your terminal and your AI agent from any device — phone, tablet, desktop."
+    "language": "Vue",
+    "description": "ThinkFlow AI 是一个轻量级“从想法到结构化图谱”的工作台：输入一个核心想法，应用会把它扩展为可浏览的知识图谱（模块/子模块）。每个节点支持继续追问扩展、深挖详情，以及可选的配图生成。"
   }
 ]
