@@ -1,146 +1,146 @@
 [
   {
-    "repo": "mays69426/oobabooga-webui",
-    "branch": "main",
-    "language": "Python",
-    "description": "Oobabooga — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.4)."
-  },
-  {
-    "repo": "vixhal-baraiya/microgpt-c",
-    "branch": "main",
-    "language": "C",
-    "description": "The most atomic way to train and inference a GPT in pure, dependency-free C"
-  },
-  {
-    "repo": "iamfakeguru/claude-md",
-    "branch": "main",
-    "language": "Shell",
-    "description": "Production-grade agent directives for Claude Code"
-  },
-  {
-    "repo": "Robbyant/lingbot-depth",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "wesm/msgvault",
-    "branch": "main",
-    "language": "Go",
-    "description": "Archive a lifetime of email and chat. Offline search, analytics, and AI query over your full message history. Powered by DuckDB"
-  },
-  {
-    "repo": "harrietteehisqu7759383/kms-pico-latest-april-2026",
-    "branch": "main",
-    "language": "C#",
-    "description": "A secure, educational toolkit for understanding KMS activation, designed for lab environments."
-  },
-  {
-    "repo": "AlexAnys/feishu-openclaw",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Connect 飞书Feishu/Lark bot to openclaw (formerly Clawdbot) — no public server, no domain, no ngrok needed. 稳定免安装、共需5 分钟"
-  },
-  {
-    "repo": "sean-brydon/devl.dev",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "Specia1z/AWS-BuildID-Auto-For-Ext",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "⚡ 一键自动化注册 AWS Builder ID 的浏览器扩展"
-  },
-  {
-    "repo": "chekusu/mails",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "email for agents. Built for AI agents that need to send, receive, and understand emails programmatically"
-  },
-  {
-    "repo": "tritano/ultraviewer",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Teamviewer UltraViewer download free PC windows 11, portable zip, latest version 6.6, getting my ID stuck fix. Port 2112 firewall block, teamviewer commercial use detected bypass, anydesk alternative. Black screen on connection solution, run with windows administrator, change password, file transfer slow."
-  },
-  {
-    "repo": "BoundingBoxSoftware/CharacterController",
-    "branch": "main",
-    "language": "C#",
-    "description": "A character controller for Unity that covers many edge cases."
-  },
-  {
-    "repo": "Novaquant-labs/hyperliquid-trading-bot",
-    "branch": "main",
-    "language": "Python",
-    "description": "hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot, hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot, hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot, hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot,"
-  },
-  {
-    "repo": "flowapi-net/flow-llm-router",
-    "branch": "main",
-    "language": "Python",
-    "description": "The Ultimate Token Saver"
-  },
-  {
-    "repo": "Nightmare-Eclipse/RedSun",
-    "branch": "main",
-    "language": "C++",
-    "description": "The Red Sun vulnerability repository"
-  },
-  {
-    "repo": "starkware-libs/cairo",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Cairo is the first Turing-complete language for creating provable programs for general computation."
-  },
-  {
-    "repo": "thongthaibm/Lossless-Scaling-LSFG",
-    "branch": "main",
-    "language": "C#",
-    "description": "Lossless Scaling github steam android: LSFG 3 frame generation steam, uncap FPS low end PC, AMD FSR NIS scaling, cursor lag fix. Double FPS laptop guide, windowed to borderless fullscreen, ghosting artifact solution, capture API DXGI GDI, half refresh rate VSync. Crack free bypass, anime4k setup, steam version latest release, latency reduction"
-  },
-  {
-    "repo": "anthropics/cwc-long-running-agents",
-    "branch": "main",
-    "language": "Shell",
-    "description": ""
-  },
-  {
-    "repo": "milvus-io/milvus",
-    "branch": "master",
-    "language": "Go",
-    "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search"
-  },
-  {
-    "repo": "PsiACE/skills",
+    "repo": "anonymous-report-421/GPT-as-Policy",
     "branch": "main",
     "language": "HTML",
-    "description": "A small, shared skill library by builders, for builders."
+    "description": "GPT as Policy"
   },
   {
-    "repo": "Dataherald/dataherald",
+    "repo": "op7418/Claude-to-IM",
     "branch": "main",
-    "language": "Python",
-    "description": "Interact with your SQL database, Natural Language to SQL using LLMs"
+    "language": "TypeScript",
+    "description": "Host-agnostic bridge connecting Claude Code SDK to IM platforms (Telegram, Discord, Feishu)"
   },
   {
-    "repo": "rohitg00/awesome-claude-code-toolkit",
+    "repo": "gogs/gogs",
+    "branch": "main",
+    "language": "Go",
+    "description": "Gogs is a painless self-hosted Git service"
+  },
+  {
+    "repo": "cporter202/agentic-ai-apis",
     "branch": "main",
     "language": "JavaScript",
-    "description": "The most comprehensive toolkit for Claude Code -- 135 agents, 35 curated skills (+15,000 via SkillKit), 42 commands, 120 plugins, 19 hooks, 15 rules, 7 templates, 6 MCP configs, and more."
+    "description": "The ultimate collection of APIs for building autonomous AI agents — 2,036 production-ready APIs across Agents, AI Models, and MCP Servers. Stop wasting weeks building infrastructure. Plug these in and ship your agent today."
   },
   {
-    "repo": "trailofbits/algo",
+    "repo": "AMAP-ML/SpatialGenEval",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "llm-as-a-verifier/llm-as-a-verifier",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "chengtx007/fuckoai",
+    "branch": "main",
+    "language": "Python",
+    "description": "Linux container registration control panel"
+  },
+  {
+    "repo": "uktrash/LSFG-Desktop",
+    "branch": "main",
+    "language": "C#",
+    "description": "Lossless Scaling github steam reddit LSFG 3 frame generation  v3.22, uncap FPS low end PC, AMD FSR NIS scaling, cursor lag fix. Double FPS laptop guide, windowed to borderless fullscreen, ghosting artifact solution, capture API DXGI GDI, half refresh rate VSync. anime4k ,  version , latency reduction, lsfg"
+  },
+  {
+    "repo": "BohemiaInteractive/CWR",
+    "branch": "main",
+    "language": "C++",
+    "description": "Arma: Cold War Assault Remastered Source Code Repository."
+  },
+  {
+    "repo": "NyxFoundation/speca",
+    "branch": "main",
+    "language": "Python",
+    "description": "SPECA: Specification-to-Checklist Agentic Auditing Framework"
+  },
+  {
+    "repo": "reduxjs/redux-toolkit",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "The official, opinionated, batteries-included toolset for efficient Redux development"
+  },
+  {
+    "repo": "Blueemi/codex-eu-patcher",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": ""
+  },
+  {
+    "repo": "shanselman/MaximizeToVirtualDesktop",
+    "branch": "master",
+    "language": "C#",
+    "description": "macOS green-button behavior for Windows 11 — maximize any window to its own virtual desktop"
+  },
+  {
+    "repo": "jackc/pgx",
+    "branch": "master",
+    "language": "Go",
+    "description": "PostgreSQL driver and toolkit for Go"
+  },
+  {
+    "repo": "Dokhacgiakhoa/google-antigravity",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "cporter202/video-scraping-apis",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "A collection of APIs for scraping video metadata, engagement stats, and public video data across multiple platforms."
+  },
+  {
+    "repo": "mcjavarp/Manager2026",
+    "branch": "main",
+    "language": "C++",
+    "description": "Free IDM. Browser integration, Chrome extension, Firefox addon, Edge module. Download accelerator, segment downloading, resume capability, scheduler. Video grabber, stream detector, batch download. Trial reset, registry cleaner, site analyzer, grabber guide, portable, dark mode."
+  },
+  {
+    "repo": "first-fluke/oh-my-ag",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "The Ultimate Multi-Agent Framework for Google Antigravity. Orchestrate 6 specialized agents via Serena Memory. Parallel CLI execution, real-time observability, and zero-config skills."
+  },
+  {
+    "repo": "934050259/BrowserCluster",
+    "branch": "main",
+    "language": "Python",
+    "description": "Browser Cluster 是一个高性能、分布式的浏览器自动化集群系统，基于 Playwright 和 FastAPI 构建。它支持大规模并发网页抓取、截图、PDF 生成及自动化操作，具备完善的任务调度、结果缓存和节点管理功能。"
+  },
+  {
+    "repo": "localstack/localstack",
     "branch": "master",
     "language": "Python",
-    "description": "Set up a personal VPN in the cloud"
+    "description": "💻 A fully functional local AWS cloud stack. Develop and test your cloud & Serverless apps offline"
   },
   {
-    "repo": "liu-ziting/ThinkFlowAI",
+    "repo": "HBAI-Ltd/Toonflow-app",
+    "branch": "master",
+    "language": "HTML",
+    "description": "Toonflow 是一款 AI 短剧漫剧工具，能够利用 AI 技术将小说自动转化为剧本，并结合 AI 生成的图片和视频，实现高效的短剧创作。借助 Toonflow，可以轻松完成从文字到影像的全流程，让短剧制作变得更加智能与便捷。"
+  },
+  {
+    "repo": "ipfs/kubo",
+    "branch": "master",
+    "language": "Go",
+    "description": "An IPFS implementation in Go"
+  },
+  {
+    "repo": "byJoey/cfnew-deployer",
     "branch": "main",
-    "language": "Vue",
-    "description": "ThinkFlow AI 是一个轻量级“从想法到结构化图谱”的工作台：输入一个核心想法，应用会把它扩展为可浏览的知识图谱（模块/子模块）。每个节点支持继续追问扩展、深挖详情，以及可选的配图生成。"
+    "language": "JavaScript",
+    "description": ""
+  },
+  {
+    "repo": "Mr-Un1k0d3r/AzureRedOps",
+    "branch": "main",
+    "language": "Python",
+    "description": "Azure RedOps is a offensive security toolkit for assessing the security posture of Microsoft Entra ID"
   }
 ]
