@@ -1,146 +1,146 @@
 [
   {
-    "repo": "kanaworksai-hue/audio-studio-mcp",
-    "branch": "main",
-    "language": "Python",
-    "description": "Local AI BGM and sound effects for Claude Code and any MCP client. Stable Audio 3 on Apple Silicon (MLX) and Windows NVIDIA GPUs (PyTorch). No cloud, no API key."
-  },
-  {
-    "repo": "kristelTech/make_me_a_meme",
-    "branch": "main",
-    "language": "Python",
-    "description": "This repository detects your facial expressions and matches you with a famous meme."
-  },
-  {
-    "repo": "junaid-mahmood/nlsh",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Turn natural language to terminal commands"
-  },
-  {
-    "repo": "animate-css/animate.css",
-    "branch": "main",
-    "language": "CSS",
-    "description": "🍿 A cross-browser library of CSS animations. As easy to use as an easy thing."
-  },
-  {
-    "repo": "mvanhorn/last30days-skill",
-    "branch": "main",
-    "language": "Python",
-    "description": "Claude Code skill that researches any topic across Reddit + X from the last 30 days, then writes copy-paste-ready prompts"
-  },
-  {
-    "repo": "PaddlePaddle/PaddleOCR",
-    "branch": "main",
-    "language": "Python",
-    "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages."
-  },
-  {
-    "repo": "ByteByteGoHq/system-design-101",
-    "branch": "main",
-    "language": "Other",
-    "description": "Explain complex systems using visuals and simple terms. Help you prepare for system design interviews."
-  },
-  {
-    "repo": "actions/checkout",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Action for checking out a repo"
-  },
-  {
-    "repo": "therealaleph/sni-spoofing-rust",
-    "branch": "main",
+    "repo": "graphprotocol/graph-node",
+    "branch": "master",
     "language": "Rust",
-    "description": "SNI spoofing for Windows, Linux and MacOS / works alongside v2ray connections, idea and windows by @patterniha, I just did the linux & rust one"
+    "description": "Graph Node indexes data from blockchains such as Ethereum and serves it over GraphQL"
   },
   {
-    "repo": "509992828/grok-register",
+    "repo": "icebird1998/scientific-illustrator",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Editable scientific figures in PowerPoint and draw.io via Codex/MCP with Designer-Drawer-Reviewer-Corrector quality gates."
+  },
+  {
+    "repo": "Hatari130/map-creator",
     "branch": "main",
     "language": "Python",
-    "description": ""
+    "description": "结合gis+gpt，用自然语言生成可商用城市打卡地图"
   },
   {
-    "repo": "Krypto-Hashers-Community/polymarket-trading-bot",
+    "repo": "Tencent/wepy",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "小程序组件化开发框架"
+  },
+  {
+    "repo": "k3s-io/k3s",
+    "branch": "master",
+    "language": "Go",
+    "description": "Lightweight Kubernetes"
+  },
+  {
+    "repo": "redis/redis",
+    "branch": "unstable",
+    "language": "C",
+    "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine."
+  },
+  {
+    "repo": "mantinedev/mantine",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "A fully featured React components library"
+  },
+  {
+    "repo": "oblador/react-native-vector-icons",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Customizable Icons for React Native with support for image source and full styling."
+  },
+  {
+    "repo": "LedgerHQ/ledger-live",
+    "branch": "develop",
+    "language": "JavaScript",
+    "description": "Mono-repository for packages related to Ledger Live and its JavaScript ecosystem."
+  },
+  {
+    "repo": "microsoft/cascadia-code",
+    "branch": "main",
+    "language": "Python",
+    "description": "This is a fun, new monospaced font that includes programming ligatures and is designed to enhance the modern look and feel of the Windows Terminal."
+  },
+  {
+    "repo": "golang/tools",
+    "branch": "master",
+    "language": "Go",
+    "description": "[mirror] Go Tools"
+  },
+  {
+    "repo": "MeisnerDan/mission-control",
     "branch": "main",
     "language": "TypeScript",
-    "description": "polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot"
+    "description": "Open-source task management for the agentic era. The command center for solo entrepreneurs who delegate work to AI agents."
   },
   {
-    "repo": "theforeveriris/simulated-12306-view",
-    "branch": "main",
-    "language": "HTML",
-    "description": "简易的12306购票模拟器.用于应急应付对方请求看购票截图的无理要求"
-  },
-  {
-    "repo": "Paparusi/legal-ai-agent",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "xiaomi-research/dmail",
+    "repo": "mlflow/mlflow",
     "branch": "master",
     "language": "Python",
+    "description": "The open source developer platform to build AI agents and models with confidence. Enhance your AI applications with end-to-end tracking, observability, and evaluations, all in one integrated platform."
+  },
+  {
+    "repo": "unicodeveloper/globalthreatmap",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Global threat map. Learn wars, conflicts, military bases and history of nations."
+  },
+  {
+    "repo": "cporter202/openclaw-api-list",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "This GitHub repo is a list of APIs you can plug into your OpenClaw bot to make it run like a powerhouse!"
+  },
+  {
+    "repo": "Lethalchip/SpaceChatDB",
+    "branch": "main",
+    "language": "Rust",
     "description": ""
   },
   {
-    "repo": "tmux/tmux",
+    "repo": "starship/starship",
+    "branch": "master",
+    "language": "Rust",
+    "description": "☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!"
+  },
+  {
+    "repo": "marshmallow-code/marshmallow",
+    "branch": "dev",
+    "language": "Python",
+    "description": "A lightweight library for converting complex objects to and from simple Python datatypes."
+  },
+  {
+    "repo": "olucasandrade/youjustneedpostgres",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "microsoft/react-native-code-push",
     "branch": "master",
     "language": "C",
-    "description": "tmux source code"
+    "description": "React Native module for CodePush"
   },
   {
-    "repo": "Infatoshi/OpenSquirrel",
-    "branch": "main",
-    "language": "Rust",
-    "description": "For people who get distracted by agents. A native Rust/GPUI control plane for running Claude Code, Codex, Cursor, and OpenCode side by side — because if you're going to be squirrely, you might as well optimize for it."
+    "repo": "ethereumjs/ethereumjs-monorepo",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Ethereum L1 Protocol Stack and EVM in TypeScript"
   },
   {
-    "repo": "machinefi/trio-retina",
-    "branch": "main",
+    "repo": "airbnb/knowledge-repo",
+    "branch": "master",
     "language": "Python",
-    "description": "Model-agnostic state layer for world models — turn any detector (YOLO · VLM · DINO) into one standard, queryable stream of events + latent state. numpy-only, runs on CPU at the edge."
+    "description": "A next-generation curated knowledge sharing platform for data scientists and other technical professions."
   },
   {
-    "repo": "170-carry/codex-tools",
-    "branch": "main",
-    "language": "Rust",
-    "description": "快捷切换codex 账号以及监控codex用量的工具"
-  },
-  {
-    "repo": "5uNRiSEBr7059Oken/uniswap-arbitrage-bot-2026",
-    "branch": "main",
-    "language": "Solidity",
-    "description": "Uniswap V3 arbitrage bot 2026 – mempool sniper with real profits"
-  },
-  {
-    "repo": "cloudwego/hertz",
-    "branch": "main",
-    "language": "Go",
-    "description": "Go HTTP framework with high-performance and strong-extensibility for building micro-services."
-  },
-  {
-    "repo": "Sunislazi/rbxfpsunlocker-boost-More-240FPS",
+    "repo": "expo/expo",
     "branch": "main",
     "language": "TypeScript",
-    "description": "rbxfpsunlocker Roblox FPS BOOST: Roblox FPS unlocker download free More 240 FPS, uncap 60 FPS limit, axst GitHub source code, high refresh rate monitor, Roblox client lag fix, Byfron Hyperion anti-cheat compatibility, safe to use ban status, settings.ini configuration, rfu.exe not working error, ClientAppSettings json,bloxtstrap fps unlocke"
+    "description": "An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web."
   },
   {
-    "repo": "longhorn/longhorn",
+    "repo": "qdrant/qdrant",
     "branch": "master",
-    "language": "Shell",
-    "description": "Cloud-Native distributed storage built on and for Kubernetes"
-  },
-  {
-    "repo": "ltyzen/KMSAutoTool",
-    "branch": "main",
-    "language": "C++",
-    "description": "System license utility Windows product key manager Office license assistant Volume Licensing tool HWID management system deployment utility desktop OS setup enterprise license emulator digital license helper software repository installer package system verification tool."
-  },
-  {
-    "repo": "kubernetes/client-go",
-    "branch": "master",
-    "language": "Go",
-    "description": "Go client for Kubernetes."
+    "language": "Rust",
+    "description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/"
   }
 ]
