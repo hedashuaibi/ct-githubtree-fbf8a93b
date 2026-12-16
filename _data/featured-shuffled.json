@@ -1,146 +1,146 @@
 [
   {
-    "repo": "anonymous-report-421/GPT-as-Policy",
+    "repo": "kanaworksai-hue/audio-studio-mcp",
+    "branch": "main",
+    "language": "Python",
+    "description": "Local AI BGM and sound effects for Claude Code and any MCP client. Stable Audio 3 on Apple Silicon (MLX) and Windows NVIDIA GPUs (PyTorch). No cloud, no API key."
+  },
+  {
+    "repo": "kristelTech/make_me_a_meme",
+    "branch": "main",
+    "language": "Python",
+    "description": "This repository detects your facial expressions and matches you with a famous meme."
+  },
+  {
+    "repo": "junaid-mahmood/nlsh",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Turn natural language to terminal commands"
+  },
+  {
+    "repo": "animate-css/animate.css",
+    "branch": "main",
+    "language": "CSS",
+    "description": "🍿 A cross-browser library of CSS animations. As easy to use as an easy thing."
+  },
+  {
+    "repo": "mvanhorn/last30days-skill",
+    "branch": "main",
+    "language": "Python",
+    "description": "Claude Code skill that researches any topic across Reddit + X from the last 30 days, then writes copy-paste-ready prompts"
+  },
+  {
+    "repo": "PaddlePaddle/PaddleOCR",
+    "branch": "main",
+    "language": "Python",
+    "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages."
+  },
+  {
+    "repo": "ByteByteGoHq/system-design-101",
+    "branch": "main",
+    "language": "Other",
+    "description": "Explain complex systems using visuals and simple terms. Help you prepare for system design interviews."
+  },
+  {
+    "repo": "actions/checkout",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Action for checking out a repo"
+  },
+  {
+    "repo": "therealaleph/sni-spoofing-rust",
+    "branch": "main",
+    "language": "Rust",
+    "description": "SNI spoofing for Windows, Linux and MacOS / works alongside v2ray connections, idea and windows by @patterniha, I just did the linux & rust one"
+  },
+  {
+    "repo": "509992828/grok-register",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "Krypto-Hashers-Community/polymarket-trading-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot"
+  },
+  {
+    "repo": "theforeveriris/simulated-12306-view",
     "branch": "main",
     "language": "HTML",
-    "description": "GPT as Policy"
+    "description": "简易的12306购票模拟器.用于应急应付对方请求看购票截图的无理要求"
   },
   {
-    "repo": "op7418/Claude-to-IM",
+    "repo": "Paparusi/legal-ai-agent",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Host-agnostic bridge connecting Claude Code SDK to IM platforms (Telegram, Discord, Feishu)"
+    "language": "Python",
+    "description": ""
   },
   {
-    "repo": "gogs/gogs",
+    "repo": "xiaomi-research/dmail",
+    "branch": "master",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "tmux/tmux",
+    "branch": "master",
+    "language": "C",
+    "description": "tmux source code"
+  },
+  {
+    "repo": "Infatoshi/OpenSquirrel",
+    "branch": "main",
+    "language": "Rust",
+    "description": "For people who get distracted by agents. A native Rust/GPUI control plane for running Claude Code, Codex, Cursor, and OpenCode side by side — because if you're going to be squirrely, you might as well optimize for it."
+  },
+  {
+    "repo": "machinefi/trio-retina",
+    "branch": "main",
+    "language": "Python",
+    "description": "Model-agnostic state layer for world models — turn any detector (YOLO · VLM · DINO) into one standard, queryable stream of events + latent state. numpy-only, runs on CPU at the edge."
+  },
+  {
+    "repo": "170-carry/codex-tools",
+    "branch": "main",
+    "language": "Rust",
+    "description": "快捷切换codex 账号以及监控codex用量的工具"
+  },
+  {
+    "repo": "5uNRiSEBr7059Oken/uniswap-arbitrage-bot-2026",
+    "branch": "main",
+    "language": "Solidity",
+    "description": "Uniswap V3 arbitrage bot 2026 – mempool sniper with real profits"
+  },
+  {
+    "repo": "cloudwego/hertz",
     "branch": "main",
     "language": "Go",
-    "description": "Gogs is a painless self-hosted Git service"
+    "description": "Go HTTP framework with high-performance and strong-extensibility for building micro-services."
   },
   {
-    "repo": "cporter202/agentic-ai-apis",
+    "repo": "Sunislazi/rbxfpsunlocker-boost-More-240FPS",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "The ultimate collection of APIs for building autonomous AI agents — 2,036 production-ready APIs across Agents, AI Models, and MCP Servers. Stop wasting weeks building infrastructure. Plug these in and ship your agent today."
+    "language": "TypeScript",
+    "description": "rbxfpsunlocker Roblox FPS BOOST: Roblox FPS unlocker download free More 240 FPS, uncap 60 FPS limit, axst GitHub source code, high refresh rate monitor, Roblox client lag fix, Byfron Hyperion anti-cheat compatibility, safe to use ban status, settings.ini configuration, rfu.exe not working error, ClientAppSettings json,bloxtstrap fps unlocke"
   },
   {
-    "repo": "AMAP-ML/SpatialGenEval",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
+    "repo": "longhorn/longhorn",
+    "branch": "master",
+    "language": "Shell",
+    "description": "Cloud-Native distributed storage built on and for Kubernetes"
   },
   {
-    "repo": "llm-as-a-verifier/llm-as-a-verifier",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "chengtx007/fuckoai",
-    "branch": "main",
-    "language": "Python",
-    "description": "Linux container registration control panel"
-  },
-  {
-    "repo": "uktrash/LSFG-Desktop",
-    "branch": "main",
-    "language": "C#",
-    "description": "Lossless Scaling github steam reddit LSFG 3 frame generation  v3.22, uncap FPS low end PC, AMD FSR NIS scaling, cursor lag fix. Double FPS laptop guide, windowed to borderless fullscreen, ghosting artifact solution, capture API DXGI GDI, half refresh rate VSync. anime4k ,  version , latency reduction, lsfg"
-  },
-  {
-    "repo": "BohemiaInteractive/CWR",
+    "repo": "ltyzen/KMSAutoTool",
     "branch": "main",
     "language": "C++",
-    "description": "Arma: Cold War Assault Remastered Source Code Repository."
+    "description": "System license utility Windows product key manager Office license assistant Volume Licensing tool HWID management system deployment utility desktop OS setup enterprise license emulator digital license helper software repository installer package system verification tool."
   },
   {
-    "repo": "NyxFoundation/speca",
-    "branch": "main",
-    "language": "Python",
-    "description": "SPECA: Specification-to-Checklist Agentic Auditing Framework"
-  },
-  {
-    "repo": "reduxjs/redux-toolkit",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "The official, opinionated, batteries-included toolset for efficient Redux development"
-  },
-  {
-    "repo": "Blueemi/codex-eu-patcher",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": ""
-  },
-  {
-    "repo": "shanselman/MaximizeToVirtualDesktop",
-    "branch": "master",
-    "language": "C#",
-    "description": "macOS green-button behavior for Windows 11 — maximize any window to its own virtual desktop"
-  },
-  {
-    "repo": "jackc/pgx",
+    "repo": "kubernetes/client-go",
     "branch": "master",
     "language": "Go",
-    "description": "PostgreSQL driver and toolkit for Go"
-  },
-  {
-    "repo": "Dokhacgiakhoa/google-antigravity",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "cporter202/video-scraping-apis",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "A collection of APIs for scraping video metadata, engagement stats, and public video data across multiple platforms."
-  },
-  {
-    "repo": "mcjavarp/Manager2026",
-    "branch": "main",
-    "language": "C++",
-    "description": "Free IDM. Browser integration, Chrome extension, Firefox addon, Edge module. Download accelerator, segment downloading, resume capability, scheduler. Video grabber, stream detector, batch download. Trial reset, registry cleaner, site analyzer, grabber guide, portable, dark mode."
-  },
-  {
-    "repo": "first-fluke/oh-my-ag",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "The Ultimate Multi-Agent Framework for Google Antigravity. Orchestrate 6 specialized agents via Serena Memory. Parallel CLI execution, real-time observability, and zero-config skills."
-  },
-  {
-    "repo": "934050259/BrowserCluster",
-    "branch": "main",
-    "language": "Python",
-    "description": "Browser Cluster 是一个高性能、分布式的浏览器自动化集群系统，基于 Playwright 和 FastAPI 构建。它支持大规模并发网页抓取、截图、PDF 生成及自动化操作，具备完善的任务调度、结果缓存和节点管理功能。"
-  },
-  {
-    "repo": "localstack/localstack",
-    "branch": "master",
-    "language": "Python",
-    "description": "💻 A fully functional local AWS cloud stack. Develop and test your cloud & Serverless apps offline"
-  },
-  {
-    "repo": "HBAI-Ltd/Toonflow-app",
-    "branch": "master",
-    "language": "HTML",
-    "description": "Toonflow 是一款 AI 短剧漫剧工具，能够利用 AI 技术将小说自动转化为剧本，并结合 AI 生成的图片和视频，实现高效的短剧创作。借助 Toonflow，可以轻松完成从文字到影像的全流程，让短剧制作变得更加智能与便捷。"
-  },
-  {
-    "repo": "ipfs/kubo",
-    "branch": "master",
-    "language": "Go",
-    "description": "An IPFS implementation in Go"
-  },
-  {
-    "repo": "byJoey/cfnew-deployer",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": ""
-  },
-  {
-    "repo": "Mr-Un1k0d3r/AzureRedOps",
-    "branch": "main",
-    "language": "Python",
-    "description": "Azure RedOps is a offensive security toolkit for assessing the security posture of Microsoft Entra ID"
+    "description": "Go client for Kubernetes."
   }
 ]

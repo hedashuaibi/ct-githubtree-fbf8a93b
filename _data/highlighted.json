@@ -1,8 +1,8 @@
 {
-  "repo": "flowith-ai/awesome-gpt-6.3-astra",
-  "branch": "main",
-  "language": "JavaScript",
-  "description": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
-  "stars": 342,
-  "forks": 25
+  "repo": "icodehq/opensky",
+  "branch": "master",
+  "language": "Go",
+  "description": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
+  "stars": 446,
+  "forks": 14
 }
