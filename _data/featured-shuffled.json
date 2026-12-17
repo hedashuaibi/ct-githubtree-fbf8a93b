@@ -1,146 +1,146 @@
 [
   {
-    "repo": "graphprotocol/graph-node",
-    "branch": "master",
-    "language": "Rust",
-    "description": "Graph Node indexes data from blockchains such as Ethereum and serves it over GraphQL"
-  },
-  {
-    "repo": "icebird1998/scientific-illustrator",
+    "repo": "VallierDev/uu-remote-linux",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "Editable scientific figures in PowerPoint and draw.io via Codex/MCP with Designer-Drawer-Reviewer-Corrector quality gates."
+    "language": "Rust",
+    "description": "非官方 UU 远程 Linux 被控端 · Unofficial Linux host for NetEase UU Remote"
   },
   {
-    "repo": "Hatari130/map-creator",
+    "repo": "XBuilderLAB/cheat-on-content",
     "branch": "main",
     "language": "Python",
-    "description": "结合gis+gpt，用自然语言生成可商用城市打卡地图"
+    "description": "Content is already a cheat-code race—whoever cracks the patterns first wins the traffic. Your auto-evolving ops expert that learns YOUR account, not the global average. The Claude Code workflow behind 1M followers in 1 month."
   },
   {
-    "repo": "Tencent/wepy",
+    "repo": "ossu/computer-science",
     "branch": "master",
-    "language": "JavaScript",
-    "description": "小程序组件化开发框架"
+    "language": "HTML",
+    "description": "🎓 Path to a free self-taught education in Computer Science!"
   },
   {
-    "repo": "k3s-io/k3s",
+    "repo": "owengretzinger/constellagent",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Desktop app for running multiple AI agents in parallel. Each agent gets its own terminal, editor, and git worktree, all in one window."
+  },
+  {
+    "repo": "go-sql-driver/mysql",
     "branch": "master",
     "language": "Go",
-    "description": "Lightweight Kubernetes"
+    "description": "Go MySQL Driver is a MySQL driver for Go's (golang) database/sql package"
   },
   {
-    "repo": "redis/redis",
-    "branch": "unstable",
-    "language": "C",
-    "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine."
-  },
-  {
-    "repo": "mantinedev/mantine",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "A fully featured React components library"
-  },
-  {
-    "repo": "oblador/react-native-vector-icons",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "Customizable Icons for React Native with support for image source and full styling."
-  },
-  {
-    "repo": "LedgerHQ/ledger-live",
-    "branch": "develop",
-    "language": "JavaScript",
-    "description": "Mono-repository for packages related to Ledger Live and its JavaScript ecosystem."
-  },
-  {
-    "repo": "microsoft/cascadia-code",
+    "repo": "pytorch/pytorch",
     "branch": "main",
     "language": "Python",
-    "description": "This is a fun, new monospaced font that includes programming ligatures and is designed to enhance the modern look and feel of the Windows Terminal."
+    "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration"
   },
   {
-    "repo": "golang/tools",
+    "repo": "pyca/cryptography",
+    "branch": "main",
+    "language": "Python",
+    "description": "cryptography is a package designed to expose cryptographic primitives and recipes to Python developers."
+  },
+  {
+    "repo": "ashleymills/Reachability.swift",
     "branch": "master",
+    "language": "Swift",
+    "description": "Replacement for Apple's Reachability re-written in Swift with closures"
+  },
+  {
+    "repo": "actions/virtual-environments",
+    "branch": "main",
+    "language": "PowerShell",
+    "description": "GitHub Actions runner images"
+  },
+  {
+    "repo": "fluxcd/flux2",
+    "branch": "main",
     "language": "Go",
-    "description": "[mirror] Go Tools"
+    "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit."
   },
   {
-    "repo": "MeisnerDan/mission-control",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Open-source task management for the agentic era. The command center for solo entrepreneurs who delegate work to AI agents."
-  },
-  {
-    "repo": "mlflow/mlflow",
+    "repo": "kamranahmedse/developer-roadmap",
     "branch": "master",
-    "language": "Python",
-    "description": "The open source developer platform to build AI agents and models with confidence. Enhance your AI applications with end-to-end tracking, observability, and evaluations, all in one integrated platform."
-  },
-  {
-    "repo": "unicodeveloper/globalthreatmap",
-    "branch": "main",
     "language": "TypeScript",
-    "description": "Global threat map. Learn wars, conflicts, military bases and history of nations."
+    "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers."
   },
   {
-    "repo": "cporter202/openclaw-api-list",
+    "repo": "jamez-bondos/awesome-gpt4o-images",
     "branch": "main",
     "language": "JavaScript",
-    "description": "This GitHub repo is a list of APIs you can plug into your OpenClaw bot to make it run like a powerhouse!"
+    "description": "Awesome curated collection of images and prompts generated by GPT-4o and gpt-image-1. Explore AI generated visuals created with ChatGPT and Sora, showcasing OpenAI’s advanced image generation capabilities."
   },
   {
-    "repo": "Lethalchip/SpaceChatDB",
+    "repo": "github/docs",
     "branch": "main",
-    "language": "Rust",
-    "description": ""
+    "language": "TypeScript",
+    "description": "The open-source repo for docs.github.com"
   },
   {
-    "repo": "starship/starship",
+    "repo": "babel/babel-preset-env",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "PSA: this repo has been moved into babel/babel -->"
+  },
+  {
+    "repo": "fish-shell/fish-shell",
     "branch": "master",
     "language": "Rust",
-    "description": "☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!"
+    "description": "The user-friendly command line shell."
   },
   {
-    "repo": "marshmallow-code/marshmallow",
-    "branch": "dev",
+    "repo": "openai/sora-prompt-engineering-guide",
+    "branch": "main",
+    "language": "Other",
+    "description": "Guide for prompt engineering for video generation with Sora."
+  },
+  {
+    "repo": "actions/setup-python",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Set up your GitHub Actions workflow with a specific version of Python"
+  },
+  {
+    "repo": "PentHertz/LUKSbox",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Store sensitive files in the cloud, or on shared media without trusting the host. LUKSbox is a Rust-based encrypted-container tool with passphrase, FIDO2 (YubiKey, Titan, Nitrokey, Windows Hello), TPM 2.0, and hybrid post-quantum (ML-KEM-768 / 1024) keyslots. Mounts as a real drive on Linux, macOS, and Windows."
+  },
+  {
+    "repo": "louisedesadeleer/clipify",
+    "branch": "main",
     "language": "Python",
-    "description": "A lightweight library for converting complex objects to and from simple Python datatypes."
+    "description": "Claude Code skill: turn long videos into social-ready clips. Auto-find funny moments, cut, reframe to 9:16 with face-tracking, and burn opus-style captions."
   },
   {
-    "repo": "olucasandrade/youjustneedpostgres",
+    "repo": "mudler/parakeet.cpp",
+    "branch": "master",
+    "language": "C++",
+    "description": "Parakeet implementation in C++ with ggml"
+  },
+  {
+    "repo": "ronaldo-avalos/Maya",
     "branch": "main",
-    "language": "TypeScript",
-    "description": ""
+    "language": "Swift",
+    "description": "🖥️ 📱 ▶️ Wrap your iPhone screen recordings in a beautiful device frame, add cinematic zoom moments, and export ready-to-share videos."
   },
   {
-    "repo": "microsoft/react-native-code-push",
-    "branch": "master",
-    "language": "C",
-    "description": "React Native module for CodePush"
-  },
-  {
-    "repo": "ethereumjs/ethereumjs-monorepo",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "Ethereum L1 Protocol Stack and EVM in TypeScript"
-  },
-  {
-    "repo": "airbnb/knowledge-repo",
-    "branch": "master",
+    "repo": "s0912758806p/agentic-sop-to-work",
+    "branch": "main",
     "language": "Python",
-    "description": "A next-generation curated knowledge sharing platform for data scientists and other technical professions."
+    "description": "Turn human SOPs into deterministic, gated agentic workflows — a Claude Code plugin."
   },
   {
-    "repo": "expo/expo",
+    "repo": "avacocloud/XHTTP-Installer",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web."
+    "language": "HTML",
+    "description": "VLESS+XHTTP+TLS Auto-Installer for Ubuntu — Vercel / Netlify relay"
   },
   {
-    "repo": "qdrant/qdrant",
-    "branch": "master",
-    "language": "Rust",
-    "description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/"
+    "repo": "tastyeffectco/sandboxes",
+    "branch": "main",
+    "language": "Go",
+    "description": "Self-hosted dev sandboxes with preview URLs. One command. No Kubernetes, perfect for coding agents and Saas factories"
   }
 ]
