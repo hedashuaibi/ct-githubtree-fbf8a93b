@@ -1,146 +1,146 @@
 [
   {
-    "repo": "realm/SwiftLint",
+    "repo": "mykolaharmash/notelet",
     "branch": "main",
     "language": "Swift",
-    "description": "A tool to enforce Swift style and conventions."
+    "description": "SwiftUI component for displaying rich release notes inside an app"
   },
   {
-    "repo": "sergey-d-dev00e7/ios-ramdisk-mdm-iremoval-pro-windows-client-portable-x64",
-    "branch": "main",
-    "language": "Jupyter Notebook",
-    "description": "iOS Ramdisk & MDM Utility iRemoval Pro Windows Client & DFU Driver Installer: native 64-bit Windows 10/11 portable x64 build with hot-reloadable JSON configuration, low-overhead runtime, and prebuilt portable release."
-  },
-  {
-    "repo": "Kianmhz/GooseRelayVPN",
-    "branch": "main",
-    "language": "Go",
-    "description": "Socks5 VPN that tunnels raw TCP through Google Apps Script to your VPS exit server (AES‑256‑GCM, domain‑fronted)."
-  },
-  {
-    "repo": "shenhao-stu/ohmycaptcha",
+    "repo": "lonr-6/cc-desktop-switch",
     "branch": "main",
     "language": "Python",
-    "description": "⚡ Self-hostable YesCaptcha-compatible captcha solver built with FastAPI, Playwright, and OpenAI-compatible multimodal models."
+    "description": "Windows desktop app for connecting Claude Desktop to Anthropic-compatible providers like DeepSeek, Kimi, Qiniu, Zhipu, SiliconFlow and Bailian."
   },
   {
-    "repo": "Paparusi/legal-ai-agent",
+    "repo": "xaspx/hermes-control-interface",
     "branch": "main",
-    "language": "Python",
+    "language": "JavaScript",
+    "description": "A self-hosted web dashboard for the Hermes AI agent stack. Provides a browser-based terminal, file explorer, session overview, cron management, system metrics, and an agent status panel — all behind a single password gate."
+  },
+  {
+    "repo": "byJoey/cfnew-deployer",
+    "branch": "main",
+    "language": "JavaScript",
     "description": ""
   },
   {
-    "repo": "Pickle-Pixel/ApplyPilot",
+    "repo": "weareaisle/nano-analyzer",
     "branch": "main",
     "language": "Python",
-    "description": "AI agent that applies to jobs for you. Any site. Any form."
+    "description": "A minimal LLM-powered zero-day vulnerability scanner by AISLE."
   },
   {
-    "repo": "Michaelliv/markit",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "🖍️ Convert anything to markdown. Mark it."
-  },
-  {
-    "repo": "DadsMmoLab/dads-mmo-lab",
-    "branch": "main",
-    "language": "Shell",
-    "description": "Offline MMO private servers on Steam Deck. Free guides, Docker scripts & shell installers for classic MMOs. No subscription. No internet. Forever. Visibility:       ✅ Public"
-  },
-  {
-    "repo": "torvalds/ScrollWheel",
-    "branch": "main",
-    "language": "C",
-    "description": "Minimalist RP2350 magnetic sensor scroll wheel toy project"
-  },
-  {
-    "repo": "sbilly/awesome-security",
-    "branch": "master",
-    "language": "Other",
-    "description": "A collection of awesome software, libraries, documents, books, resources and cools stuffs about security."
-  },
-  {
-    "repo": "hubeiqiao/apple-bento-grid",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Agent skill that generates Apple-inspired bento grid presentation cards. For Claude Code, Codex, and any AI coding agent."
-  },
-  {
-    "repo": "sooryathejas/METATRON",
+    "repo": "XYZ-AI-Lab/axrl",
     "branch": "main",
     "language": "Python",
-    "description": "AI-powered penetration testing assistant using local LLM on linux (Parrot OS)"
+    "description": "AxisRL is an agentic RL post-training framework built on SGLang rollout, Megatron training, and real-world agent workflows."
   },
   {
-    "repo": "aave/aave-v3-core",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "This repository contains the core smart contracts of the Aave V3 protocol."
-  },
-  {
-    "repo": "nirholas/claude-code",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands."
-  },
-  {
-    "repo": "konbakuyomu/smartsearch",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "fastlane/supply",
-    "branch": "master",
-    "language": "Other",
-    "description": "Command line tool for updating Android apps and their metadata on the Google Play Store"
-  },
-  {
-    "repo": "eduwass/tmux-palette",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Raycast-style command palette for tmux — fast, scriptable, easy to extend"
-  },
-  {
-    "repo": "chroma-core/chroma",
+    "repo": "hang-in/seCall",
     "branch": "main",
     "language": "Rust",
-    "description": "Open-source search and retrieval database for AI applications."
+    "description": "recall your second brain"
   },
   {
-    "repo": "JudoChinX/rangarr",
+    "repo": "joeseesun/qiaomu-goal-meta-skill",
     "branch": "main",
     "language": "Python",
-    "description": "Rangarr automates and staggers media searches across your Radarr, Sonarr, and Lidarr instances."
+    "description": "Turn vague or complex Codex tasks into strong `/goal` commands with outcome, verification, constraints, boundaries, iteration policy, completion evide"
   },
   {
-    "repo": "mermaid-js/mermaid",
-    "branch": "develop",
-    "language": "TypeScript",
-    "description": "Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown"
-  },
-  {
-    "repo": "FortAwesome/Font-Awesome",
-    "branch": "6.x",
-    "language": "JavaScript",
-    "description": "The iconic SVG, font, and CSS toolkit"
-  },
-  {
-    "repo": "facebook/react",
+    "repo": "432539/gpt2api",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "The library for web and native user interfaces."
+    "language": "Go",
+    "description": "基于 chatgpt.com 逆向的 OpenAI 兼容 SaaS 网关 · IMG2 灰度 · 批量出图 · 多账号池 · 高并发调度 · 积分计费 · 技术交流QQ 群 382446"
   },
   {
-    "repo": "codeaashu/claude-code",
+    "repo": "Ademking/MD-This-Page",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands."
+    "description": "Convert any web page to clean, readable Markdown with just one click."
   },
   {
-    "repo": "apache/flink",
-    "branch": "master",
-    "language": "Java",
-    "description": "Apache Flink"
+    "repo": "Eronred/expo-agent-spinners",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "54 terminal-style agent-like spinners for React Native & Expo. Lightweight, zero native dependencies — just Text. No heavy UI threads"
+  },
+  {
+    "repo": "pood1e/wa-app",
+    "branch": "main",
+    "language": "Go",
+    "description": ""
+  },
+  {
+    "repo": "Octoberfest7/SilentHarvest_BOF",
+    "branch": "main",
+    "language": "C",
+    "description": "A Cobalt Strike BOF implementation of the SilentHarvest registry dumping technique"
+  },
+  {
+    "repo": "lifedever/TaskTick",
+    "branch": "main",
+    "language": "Swift",
+    "description": "A native macOS app for managing scheduled tasks. Built with SwiftUI + SwiftData. Menu bar resident, cron expressions, script execution, and more."
+  },
+  {
+    "repo": "Ademking/SkillPrompts",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "A browser extension to create, organize, and reuse customizable AI prompts across multiple AI chat platforms for faster, more efficient interactions."
+  },
+  {
+    "repo": "LucidAkshay/kavach",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Tactical AI Workspace Monitor & EDR"
+  },
+  {
+    "repo": "skydoves/android-testing-skills",
+    "branch": "main",
+    "language": "Shell",
+    "description": "⚡️ A set of skills for Android testing: Compose UI, AndroidX Test, JVM unit tests, and ADB."
+  },
+  {
+    "repo": "tantara/openbrief",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "chencore/autoresearch-crypto",
+    "branch": "dev-2.0",
+    "language": "Python",
+    "description": "autoresearch-crypto"
+  },
+  {
+    "repo": "griffinmartin/opencode-claude-auth",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "OpenCode plugin that uses your existing Claude Code credentials — no separate login needed"
+  },
+  {
+    "repo": "vercel-labs/mdxg",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Spec for markdown presentation and interaction"
+  },
+  {
+    "repo": "benqi-finance/smartbugs-curated",
+    "branch": "main",
+    "language": "Solidity",
+    "description": "SB Curated is a curated dataset of Solidity smart contracts annotated with tagged vulnerabilities. The dataset was created to evaluate the accuracy of automated analysis tools."
+  },
+  {
+    "repo": "THU-SI/Spatial-TTT",
+    "branch": "main",
+    "language": "Python",
+    "description": "Official Implementation of Spatial-TTT: Streaming Visual-based Spatial Intelligence with Test-Time Training"
+  },
+  {
+    "repo": "waltstephen/ArgusBot",
+    "branch": "publish",
+    "language": "Python",
+    "description": ""
   }
 ]
