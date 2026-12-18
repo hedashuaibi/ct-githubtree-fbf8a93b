@@ -1,146 +1,146 @@
 [
   {
-    "repo": "Louis-CFM/coucou",
+    "repo": "sol1560/Captae",
     "branch": "main",
-    "language": "Swift",
-    "description": "A tiny friend that lives in your notch (macOS) or at the top of your screen (Windows) and keeps an eye on your Claude Code sessions."
+    "language": "Rust",
+    "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
   },
   {
-    "repo": "ShenSeanChen/waku-agent",
-    "branch": "main",
-    "language": "Python",
-    "description": "Waku Waku! Waku agent is your personal AI agent, on your own laptop, in code you can read in an afternoon — harness + loop + memory + eval"
+    "repo": "JuliaLang/julia",
+    "branch": "master",
+    "language": "Julia",
+    "description": "The Julia Programming Language"
   },
   {
-    "repo": "TarunTomar122/better-voice",
+    "repo": "Kindness-Kismet/One-Player",
     "branch": "main",
-    "language": "Swift",
-    "description": "Voice dictation with the screen context you point at."
+    "language": "Kotlin",
+    "description": "增强的 Android 视频播放器"
   },
   {
-    "repo": "Kulaxyz/token-diet",
+    "repo": "NamKhoa-07/Voidstrap",
     "branch": "main",
-    "language": "Shell",
-    "description": "Always-on token-efficiency skill for coding agents (Claude Code, Codex, Cursor, Windsurf, Cline). ~31% lower bill on average, no loss of correctness."
+    "language": "C#",
+    "description": "Voidstrap is a simple yet advanced fork of Bloxstrap, advanced customization and improvements."
   },
   {
-    "repo": "MengTo/kage",
-    "branch": "main",
-    "language": "HTML",
-    "description": "An interactive five-chapter night walk through a Kyoto mountain temple, rendered live in Three.js."
-  },
-  {
-    "repo": "kazdenc/regen-icons",
+    "repo": "Ye-Yu-Mo/FundVal-Live",
     "branch": "main",
     "language": "JavaScript",
-    "description": ""
+    "description": "盘中基金估值，实时估值，基金净值"
   },
   {
-    "repo": "kydlikebtc/awesome-jev",
+    "repo": "Zafer-Liu/Agent_Manager",
     "branch": "main",
-    "language": "Python",
-    "description": "805 verified examples of Jev — TypeSafe AI's System One decision model — indexed by the decision each one makes, not the blog that mentioned it. Every cited call site is re-read by CI each week. Bilingual EN/中文, JSON schema, and a cross-platform compatibility table."
-  },
-  {
-    "repo": "coleam00/ai-software-factory",
-    "branch": "main",
-    "language": "Python",
-    "description": "A repository that ships without anyone reading the diff: GitHub issues in, merged pull requests out, with the gates that make that defensible."
-  },
-  {
-    "repo": "hadiaimran1090/Duplicate_File_Cleaner",
-    "branch": "main",
-    "language": "Python",
-    "description": "Find and remove duplicate files by content, name, or size. Free up disk space efficiently."
-  },
-  {
-    "repo": "jawadashraf772/Windows_System_Optimizer",
-    "branch": "main",
-    "language": "Python",
-    "description": "Clean junk files, optimize registry, and boost performance. Remove temp files, fix registry, manage startup, and free up memory. Speed up your PC."
-  },
-  {
-    "repo": "andry-lebedev/neobank-primitives",
-    "branch": "master",
     "language": "TypeScript",
-    "description": ""
+    "description": "A cross-platform desktop application for managing AI Agents and MCP Servers. 一款用于管理AI智能体与MCP服务器的跨平台桌面应用程序。"
   },
   {
-    "repo": "NextWeb4/official-document-ai-assistant",
+    "repo": "royalbhati/sqltoerdiagram",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "ER diagram generator. Paste CREATE TABLE statements and get a clean, interactive ERD — runs 100% in your browser, nothing uploaded"
+  },
+  {
+    "repo": "labstack/echo",
+    "branch": "master",
+    "language": "Go",
+    "description": "High performance, minimalist Go web framework"
+  },
+  {
+    "repo": "danielmiessler/fabric",
+    "branch": "main",
+    "language": "Go",
+    "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere."
+  },
+  {
+    "repo": "tamnd/ascii-gif",
+    "branch": "main",
+    "language": "Go",
+    "description": "Turn a terminal session into a good-looking animated GIF. A vhs wrapper with an attractive default look."
+  },
+  {
+    "repo": "sass/libsass",
+    "branch": "master",
+    "language": "C++",
+    "description": "A C/C++ implementation of a Sass compiler"
+  },
+  {
+    "repo": "mcjavarp/Manager2026",
+    "branch": "main",
+    "language": "C++",
+    "description": "Free IDM. Browser integration, Chrome extension, Firefox addon, Edge module. Download accelerator, segment downloading, resume capability, scheduler. Video grabber, stream detector, batch download. Trial reset, registry cleaner, site analyzer, grabber guide, portable, dark mode."
+  },
+  {
+    "repo": "boostorg/boost",
+    "branch": "master",
+    "language": "HTML",
+    "description": "Super-project for modularized Boost"
+  },
+  {
+    "repo": "huggingface/datasets",
     "branch": "main",
     "language": "Python",
-    "description": "Local official-document review, formatting repair, and compliant export desktop assistant."
+    "description": "🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools"
   },
   {
-    "repo": "RhuanCruz/swiftui-logo-draw",
+    "repo": "TheGreatAzizi/AzuDL-GC2GD",
     "branch": "main",
     "language": "Python",
-    "description": ""
+    "description": "A powerful Google Colab downloader that saves torrents, YouTube videos, playlists, audio, and direct links straight to Google Drive."
   },
   {
-    "repo": "perglervitek/Blox-Fruits-Dragon-Update-Auto-Farm-Script-2026-Pro",
+    "repo": "TrendTechVista/polymarket-copy-trading-bot",
     "branch": "main",
-    "language": "Python",
-    "description": "Maximize your progress in Blox Fruits with this Pro trainer – auto farm, ESP, raid, and anti‑ban included."
+    "language": "TypeScript",
+    "description": "polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot"
   },
   {
-    "repo": "AdelanSupport/adelan-support",
+    "repo": "Juwluuu/Subnautica-2-Release",
     "branch": "main",
-    "language": "Python",
-    "description": ""
+    "language": "C++",
+    "description": "Subnautica 2: Early Access release, Have Multiplayer 4-player co-op multiplayer, Planet Zazura exploration, DNA BioMod system, Tadpole modular submersible, new Leviathans list, CICADA crash site lore. Xbox Game Pass, Steam preload, base building blueprints, ocean currents, crafting recipes"
   },
   {
-    "repo": "ItsssssJack/SlopMonster",
-    "branch": "main",
-    "language": "Python",
-    "description": "Turn AI-written copy into copy a human would ship. Lint for AI tells, cleanse with a rival model, lint again."
-  },
-  {
-    "repo": "elonbiz/hackoctoberfest",
+    "repo": "Lelemon-studio/compliance-cl",
     "branch": "main",
     "language": "HTML",
-    "description": "Hack October Fest"
+    "description": "🇨🇱 Skill de Claude Code: auditoría y cumplimiento Ley 21.719 (datos) + 21.595 (delitos económicos) — contra el texto oficial, nada inventado."
   },
   {
-    "repo": "WTFox/luna.nvim",
-    "branch": "main",
-    "language": "Lua",
-    "description": "A near-black Neovim colorscheme built on greys, with four accent hues and nothing else."
-  },
-  {
-    "repo": "Stormeye85/robinhood-token-launcher",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "Ultimate Robinhood token launcher"
-  },
-  {
-    "repo": "Zahid275/Clair_Obscur__Expedition_33_Trainer",
+    "repo": "huggingface/peft",
     "branch": "main",
     "language": "Python",
-    "description": "Unlimited health, mana, and resources for Clair Obscur: Expedition 33. God mode, infinite items, and max experience. Dominate the turn-based battles."
+    "description": "🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning."
   },
   {
-    "repo": "martinkoutecky/tine",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "jevispourmoi/Hearts_of_Iron_IV_Unlimited_Resources",
+    "repo": "llmsresearch/paperbanana",
     "branch": "main",
     "language": "Python",
-    "description": "Unlimited resources, instant research, and god mode for Hearts of Iron IV. Never run out of oil, steel, or rubber. Win WWII instantly."
+    "description": "Open source implementation and extension of Google Research’s PaperBanana for automated academic figures, diagrams, and research visuals, expanded to new domains like slide generation."
   },
   {
-    "repo": "Re1nhard-1/deconv-preflight",
+    "repo": "guzzle/guzzle",
+    "branch": "master",
+    "language": "PHP",
+    "description": "Guzzle, an extensible PHP HTTP client"
+  },
+  {
+    "repo": "rasoir0591/Crosshair-X",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "crosshair x steam download custom crosshair free overlay extension torrent valorant cs2 apex pro settings windows"
+  },
+  {
+    "repo": "konbakuyomu/smartsearch",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "elie222/rakazo",
+    "repo": "Jabo1209/CC-Gen-Checker",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Open-source Grok Bot alternative. Choose your own model and sandbox."
+    "language": "C#",
+    "description": "A safe and educational tool for generating and validating credit card number formats."
   }
 ]
