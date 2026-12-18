@@ -1,146 +1,146 @@
 [
   {
-    "repo": "cranebeaker/coop-anything",
+    "repo": "realm/SwiftLint",
+    "branch": "main",
+    "language": "Swift",
+    "description": "A tool to enforce Swift style and conventions."
+  },
+  {
+    "repo": "sergey-d-dev00e7/ios-ramdisk-mdm-iremoval-pro-windows-client-portable-x64",
+    "branch": "main",
+    "language": "Jupyter Notebook",
+    "description": "iOS Ramdisk & MDM Utility iRemoval Pro Windows Client & DFU Driver Installer: native 64-bit Windows 10/11 portable x64 build with hot-reloadable JSON configuration, low-overhead runtime, and prebuilt portable release."
+  },
+  {
+    "repo": "Kianmhz/GooseRelayVPN",
+    "branch": "main",
+    "language": "Go",
+    "description": "Socks5 VPN that tunnels raw TCP through Google Apps Script to your VPS exit server (AES‑256‑GCM, domain‑fronted)."
+  },
+  {
+    "repo": "shenhao-stu/ohmycaptcha",
+    "branch": "main",
+    "language": "Python",
+    "description": "⚡ Self-hostable YesCaptcha-compatible captcha solver built with FastAPI, Playwright, and OpenAI-compatible multimodal models."
+  },
+  {
+    "repo": "Paparusi/legal-ai-agent",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "Pickle-Pixel/ApplyPilot",
+    "branch": "main",
+    "language": "Python",
+    "description": "AI agent that applies to jobs for you. Any site. Any form."
+  },
+  {
+    "repo": "Michaelliv/markit",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "🖍️ Convert anything to markdown. Mark it."
+  },
+  {
+    "repo": "DadsMmoLab/dads-mmo-lab",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Offline MMO private servers on Steam Deck. Free guides, Docker scripts & shell installers for classic MMOs. No subscription. No internet. Forever. Visibility:       ✅ Public"
+  },
+  {
+    "repo": "torvalds/ScrollWheel",
     "branch": "main",
     "language": "C",
-    "description": "Co-op Anything: point your AI agent at any single-player game and play it with friends (online and/or splitscreen!). MCP server and playbook to let you reverse engineer, fix, test, ship and share what it learns."
+    "description": "Minimalist RP2350 magnetic sensor scroll wheel toy project"
   },
   {
-    "repo": "LeonQ8/ComfyUI-ALLinONE-MinimaxH3",
+    "repo": "sbilly/awesome-security",
+    "branch": "master",
+    "language": "Other",
+    "description": "A collection of awesome software, libraries, documents, books, resources and cools stuffs about security."
+  },
+  {
+    "repo": "hubeiqiao/apple-bento-grid",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "All-in-one MiniMax H3 node for ComfyUI - T2V, I2V, R2V, audio drive, keyframes, extend & Motion Context chains in a single node."
+    "language": "HTML",
+    "description": "Agent skill that generates Apple-inspired bento grid presentation cards. For Claude Code, Codex, and any AI coding agent."
   },
   {
-    "repo": "dr3murr/steam2-winfsp",
-    "branch": "main",
-    "language": "C++",
-    "description": "Mount loose Steam2 depot archives through WinFsp with a Qt 6 manager and ephemeral RAM writes"
-  },
-  {
-    "repo": "Nagi-ovo/dsh-visualize",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "在 DSH 对话中生成交互式可视化｜Render model-generated interactive cards inside DSH conversations"
-  },
-  {
-    "repo": "Oldcircle/geo-sleuth",
+    "repo": "sooryathejas/METATRON",
     "branch": "main",
     "language": "Python",
-    "description": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot."
+    "description": "AI-powered penetration testing assistant using local LLM on linux (Parrot OS)"
   },
   {
-    "repo": "AgriciDaniel/youtubepro",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Local-first YouTube research, grounded AI insights, script writing, and thumbnail creation."
-  },
-  {
-    "repo": "elysia395/dsh-wallpaper-engine",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "把本机 Wallpaper Engine 的壁纸变成 DSH 网页界面的背景：Video 动态播放、Web 以 iframe 加载、Scene 壁纸提取主纹理作为静态帧；iOS 液态玻璃设置窗口（配色 / 玻璃颜色 / 透明度）、内容分级与类型过滤、自定义壁纸上传、紧凑 CD 架布局、黑胶唱片展示、隐藏 / 恢复、倍速 / 翻转与自动轮播。感谢 Jerry 维护 macOS 版。"
-  },
-  {
-    "repo": "LB623/no-negative-echo",
-    "branch": "main",
-    "language": "Python",
-    "description": "让 Codex 根据最终结果生成标题、注释、commit 和 PR，减少被否决方案在交付中的残留。"
-  },
-  {
-    "repo": "seesee75-commits/ComfyUI-MiniMaxH3-Director",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "A timeline editor for MiniMax H3 inside ComfyUI - storyboard prompts, first/last keyframes, image/video/audio references, joint audio, live sampling preview, retakes and shot chaining."
-  },
-  {
-    "repo": "thebuggeddev/anatomy",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "An interactive 3D human anatomy explorer built using threejs with GPT 5.6 Sol"
-  },
-  {
-    "repo": "Alice53211/arc-fintech-app",
+    "repo": "aave/aave-v3-core",
     "branch": "master",
     "language": "TypeScript",
-    "description": "fintech app for multi-chain treasury management system"
+    "description": "This repository contains the core smart contracts of the Aave V3 protocol."
   },
   {
-    "repo": "liyue-aigc/seedance-2-5-video-director",
-    "branch": "main",
-    "language": "Python",
-    "description": "Seedance 2.5 视频导演 Skill：提示词、脚本、诊断、人物锁定、续写、编辑、转场与首次使用指导"
-  },
-  {
-    "repo": "Glitch-Cat-Club/graph-memory-starter",
-    "branch": "main",
-    "language": "Python",
-    "description": "Knowledge graph memory for AI assistants: three SQLite tables, one recursive query, one prompt hook."
-  },
-  {
-    "repo": "smontlouis/bible-strong-avatar-lab",
+    "repo": "nirholas/claude-code",
     "branch": "main",
     "language": "TypeScript",
+    "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands."
+  },
+  {
+    "repo": "konbakuyomu/smartsearch",
+    "branch": "main",
+    "language": "Python",
     "description": ""
   },
   {
-    "repo": "Asosa809/File_Recovery_Tool",
-    "branch": "main",
-    "language": "Python",
-    "description": "Recover deleted files from HDD, SSD, and USB drives. Restore accidentally deleted photos, documents, and videos. Easy to use."
+    "repo": "fastlane/supply",
+    "branch": "master",
+    "language": "Other",
+    "description": "Command line tool for updating Android apps and their metadata on the Google Play Store"
   },
   {
-    "repo": "gtlhuyidan-sketch/life-ipo",
+    "repo": "eduwass/tmux-palette",
     "branch": "main",
     "language": "TypeScript",
-    "description": "人生 IPO：统一财务、健康、知识、人脉、AI 决策与团队执行的个人数据操作系统。"
+    "description": "Raycast-style command palette for tmux — fast, scriptable, easy to extend"
   },
   {
-    "repo": "liceses/dsh-gitbash-preset",
+    "repo": "chroma-core/chroma",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Open-source search and retrieval database for AI applications."
+  },
+  {
+    "repo": "JudoChinX/rangarr",
+    "branch": "main",
+    "language": "Python",
+    "description": "Rangarr automates and staggers media searches across your Radarr, Sonarr, and Lidarr instances."
+  },
+  {
+    "repo": "mermaid-js/mermaid",
+    "branch": "develop",
+    "language": "TypeScript",
+    "description": "Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown"
+  },
+  {
+    "repo": "FortAwesome/Font-Awesome",
+    "branch": "6.x",
+    "language": "JavaScript",
+    "description": "The iconic SVG, font, and CSS toolkit"
+  },
+  {
+    "repo": "facebook/react",
     "branch": "main",
     "language": "JavaScript",
-    "description": "DeepSeek Harness 插件：一键安装「极简模式 (Git Bash)」agent preset —— 把 DSH 自带极简模式中的 bash 调用映射到 Git for Windows 的 bash（MSYS），让 Windows 上的极简模式真正可用。"
+    "description": "The library for web and native user interfaces."
   },
   {
-    "repo": "zhaixiansen1023-cpu/QR_Code_Scanner",
+    "repo": "codeaashu/claude-code",
     "branch": "main",
-    "language": "Python",
-    "description": "Scan QR codes and barcodes from images, webcam, or screenshots. Decode instantly and copy to clipboard."
+    "language": "TypeScript",
+    "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands."
   },
   {
-    "repo": "kevin-v-eng97e2/how-to-fish-utility",
-    "branch": "main",
-    "language": "Python",
-    "description": "Enhancement tool for How to Fish — unlock the full potential of your fishing adventure"
-  },
-  {
-    "repo": "worldwonderer/oh-story-dsh",
-    "branch": "main",
-    "language": "Python",
-    "description": "A DSH plugin for novel writing and short-drama production, powered by Oh Story and Drama Skills."
-  },
-  {
-    "repo": "alchaincyf/huashu-excel",
+    "repo": "apache/flink",
     "branch": "master",
-    "language": "Python",
-    "description": "数据分析与 Excel 全流程 skill：体检脏表、清洗、对齐需求、分析、对账、交付。让 AI 算出来的数字经得起追问。跨 agent 通用，依赖仅 openpyxl。"
-  },
-  {
-    "repo": "NikoDemon80/ComfyUI-H3-Motion-Context",
-    "branch": "main",
-    "language": "Python",
-    "description": "Clip chaining for MiniMax H3 in ComfyUI - motion and audio genuinely continue across joins"
-  },
-  {
-    "repo": "downclash/clash",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": ""
-  },
-  {
-    "repo": "waiterve/wai-play",
-    "branch": "main",
-    "language": "Python",
-    "description": "WAI Play - AI web game testing and quality evaluation platform"
+    "language": "Java",
+    "description": "Apache Flink"
   }
 ]

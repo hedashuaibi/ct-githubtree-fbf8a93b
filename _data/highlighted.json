@@ -1,8 +1,8 @@
 {
-  "repo": "Vigil090/obs-studio",
+  "repo": "fishaudio/fish-realtime",
   "branch": "main",
-  "language": "C",
-  "description": "Free open-source Windows software for live streaming, screen capture, video recording and real-time video mixing.",
-  "stars": 212,
-  "forks": 0
+  "language": "Python",
+  "description": "SOTA Open Source S2S",
+  "stars": 224,
+  "forks": 20
 }
