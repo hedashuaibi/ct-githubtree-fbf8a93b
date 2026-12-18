@@ -1,146 +1,146 @@
 [
   {
-    "repo": "sol1560/Captae",
+    "repo": "cranebeaker/coop-anything",
     "branch": "main",
-    "language": "Rust",
-    "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
+    "language": "C",
+    "description": "Co-op Anything: point your AI agent at any single-player game and play it with friends (online and/or splitscreen!). MCP server and playbook to let you reverse engineer, fix, test, ship and share what it learns."
   },
   {
-    "repo": "JuliaLang/julia",
-    "branch": "master",
-    "language": "Julia",
-    "description": "The Julia Programming Language"
-  },
-  {
-    "repo": "Kindness-Kismet/One-Player",
-    "branch": "main",
-    "language": "Kotlin",
-    "description": "增强的 Android 视频播放器"
-  },
-  {
-    "repo": "NamKhoa-07/Voidstrap",
-    "branch": "main",
-    "language": "C#",
-    "description": "Voidstrap is a simple yet advanced fork of Bloxstrap, advanced customization and improvements."
-  },
-  {
-    "repo": "Ye-Yu-Mo/FundVal-Live",
+    "repo": "LeonQ8/ComfyUI-ALLinONE-MinimaxH3",
     "branch": "main",
     "language": "JavaScript",
-    "description": "盘中基金估值，实时估值，基金净值"
+    "description": "All-in-one MiniMax H3 node for ComfyUI - T2V, I2V, R2V, audio drive, keyframes, extend & Motion Context chains in a single node."
   },
   {
-    "repo": "Zafer-Liu/Agent_Manager",
+    "repo": "dr3murr/steam2-winfsp",
+    "branch": "main",
+    "language": "C++",
+    "description": "Mount loose Steam2 depot archives through WinFsp with a Qt 6 manager and ephemeral RAM writes"
+  },
+  {
+    "repo": "Nagi-ovo/dsh-visualize",
     "branch": "main",
     "language": "TypeScript",
-    "description": "A cross-platform desktop application for managing AI Agents and MCP Servers. 一款用于管理AI智能体与MCP服务器的跨平台桌面应用程序。"
+    "description": "在 DSH 对话中生成交互式可视化｜Render model-generated interactive cards inside DSH conversations"
   },
   {
-    "repo": "royalbhati/sqltoerdiagram",
+    "repo": "Oldcircle/geo-sleuth",
+    "branch": "main",
+    "language": "Python",
+    "description": "An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot."
+  },
+  {
+    "repo": "AgriciDaniel/youtubepro",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Local-first YouTube research, grounded AI insights, script writing, and thumbnail creation."
+  },
+  {
+    "repo": "elysia395/dsh-wallpaper-engine",
     "branch": "main",
     "language": "JavaScript",
-    "description": "ER diagram generator. Paste CREATE TABLE statements and get a clean, interactive ERD — runs 100% in your browser, nothing uploaded"
+    "description": "把本机 Wallpaper Engine 的壁纸变成 DSH 网页界面的背景：Video 动态播放、Web 以 iframe 加载、Scene 壁纸提取主纹理作为静态帧；iOS 液态玻璃设置窗口（配色 / 玻璃颜色 / 透明度）、内容分级与类型过滤、自定义壁纸上传、紧凑 CD 架布局、黑胶唱片展示、隐藏 / 恢复、倍速 / 翻转与自动轮播。感谢 Jerry 维护 macOS 版。"
   },
   {
-    "repo": "labstack/echo",
-    "branch": "master",
-    "language": "Go",
-    "description": "High performance, minimalist Go web framework"
-  },
-  {
-    "repo": "danielmiessler/fabric",
-    "branch": "main",
-    "language": "Go",
-    "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere."
-  },
-  {
-    "repo": "tamnd/ascii-gif",
-    "branch": "main",
-    "language": "Go",
-    "description": "Turn a terminal session into a good-looking animated GIF. A vhs wrapper with an attractive default look."
-  },
-  {
-    "repo": "sass/libsass",
-    "branch": "master",
-    "language": "C++",
-    "description": "A C/C++ implementation of a Sass compiler"
-  },
-  {
-    "repo": "mcjavarp/Manager2026",
-    "branch": "main",
-    "language": "C++",
-    "description": "Free IDM. Browser integration, Chrome extension, Firefox addon, Edge module. Download accelerator, segment downloading, resume capability, scheduler. Video grabber, stream detector, batch download. Trial reset, registry cleaner, site analyzer, grabber guide, portable, dark mode."
-  },
-  {
-    "repo": "boostorg/boost",
-    "branch": "master",
-    "language": "HTML",
-    "description": "Super-project for modularized Boost"
-  },
-  {
-    "repo": "huggingface/datasets",
+    "repo": "LB623/no-negative-echo",
     "branch": "main",
     "language": "Python",
-    "description": "🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools"
+    "description": "让 Codex 根据最终结果生成标题、注释、commit 和 PR，减少被否决方案在交付中的残留。"
   },
   {
-    "repo": "TheGreatAzizi/AzuDL-GC2GD",
+    "repo": "seesee75-commits/ComfyUI-MiniMaxH3-Director",
     "branch": "main",
-    "language": "Python",
-    "description": "A powerful Google Colab downloader that saves torrents, YouTube videos, playlists, audio, and direct links straight to Google Drive."
+    "language": "JavaScript",
+    "description": "A timeline editor for MiniMax H3 inside ComfyUI - storyboard prompts, first/last keyframes, image/video/audio references, joint audio, live sampling preview, retakes and shot chaining."
   },
   {
-    "repo": "TrendTechVista/polymarket-copy-trading-bot",
+    "repo": "thebuggeddev/anatomy",
     "branch": "main",
     "language": "TypeScript",
-    "description": "polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot"
+    "description": "An interactive 3D human anatomy explorer built using threejs with GPT 5.6 Sol"
   },
   {
-    "repo": "Juwluuu/Subnautica-2-Release",
-    "branch": "main",
-    "language": "C++",
-    "description": "Subnautica 2: Early Access release, Have Multiplayer 4-player co-op multiplayer, Planet Zazura exploration, DNA BioMod system, Tadpole modular submersible, new Leviathans list, CICADA crash site lore. Xbox Game Pass, Steam preload, base building blueprints, ocean currents, crafting recipes"
-  },
-  {
-    "repo": "Lelemon-studio/compliance-cl",
-    "branch": "main",
-    "language": "HTML",
-    "description": "🇨🇱 Skill de Claude Code: auditoría y cumplimiento Ley 21.719 (datos) + 21.595 (delitos económicos) — contra el texto oficial, nada inventado."
-  },
-  {
-    "repo": "huggingface/peft",
-    "branch": "main",
-    "language": "Python",
-    "description": "🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning."
-  },
-  {
-    "repo": "llmsresearch/paperbanana",
-    "branch": "main",
-    "language": "Python",
-    "description": "Open source implementation and extension of Google Research’s PaperBanana for automated academic figures, diagrams, and research visuals, expanded to new domains like slide generation."
-  },
-  {
-    "repo": "guzzle/guzzle",
+    "repo": "Alice53211/arc-fintech-app",
     "branch": "master",
-    "language": "PHP",
-    "description": "Guzzle, an extensible PHP HTTP client"
+    "language": "TypeScript",
+    "description": "fintech app for multi-chain treasury management system"
   },
   {
-    "repo": "rasoir0591/Crosshair-X",
+    "repo": "liyue-aigc/seedance-2-5-video-director",
+    "branch": "main",
+    "language": "Python",
+    "description": "Seedance 2.5 视频导演 Skill：提示词、脚本、诊断、人物锁定、续写、编辑、转场与首次使用指导"
+  },
+  {
+    "repo": "Glitch-Cat-Club/graph-memory-starter",
+    "branch": "main",
+    "language": "Python",
+    "description": "Knowledge graph memory for AI assistants: three SQLite tables, one recursive query, one prompt hook."
+  },
+  {
+    "repo": "smontlouis/bible-strong-avatar-lab",
     "branch": "main",
     "language": "TypeScript",
-    "description": "crosshair x steam download custom crosshair free overlay extension torrent valorant cs2 apex pro settings windows"
-  },
-  {
-    "repo": "konbakuyomu/smartsearch",
-    "branch": "main",
-    "language": "Python",
     "description": ""
   },
   {
-    "repo": "Jabo1209/CC-Gen-Checker",
+    "repo": "Asosa809/File_Recovery_Tool",
     "branch": "main",
-    "language": "C#",
-    "description": "A safe and educational tool for generating and validating credit card number formats."
+    "language": "Python",
+    "description": "Recover deleted files from HDD, SSD, and USB drives. Restore accidentally deleted photos, documents, and videos. Easy to use."
+  },
+  {
+    "repo": "gtlhuyidan-sketch/life-ipo",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "人生 IPO：统一财务、健康、知识、人脉、AI 决策与团队执行的个人数据操作系统。"
+  },
+  {
+    "repo": "liceses/dsh-gitbash-preset",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "DeepSeek Harness 插件：一键安装「极简模式 (Git Bash)」agent preset —— 把 DSH 自带极简模式中的 bash 调用映射到 Git for Windows 的 bash（MSYS），让 Windows 上的极简模式真正可用。"
+  },
+  {
+    "repo": "zhaixiansen1023-cpu/QR_Code_Scanner",
+    "branch": "main",
+    "language": "Python",
+    "description": "Scan QR codes and barcodes from images, webcam, or screenshots. Decode instantly and copy to clipboard."
+  },
+  {
+    "repo": "kevin-v-eng97e2/how-to-fish-utility",
+    "branch": "main",
+    "language": "Python",
+    "description": "Enhancement tool for How to Fish — unlock the full potential of your fishing adventure"
+  },
+  {
+    "repo": "worldwonderer/oh-story-dsh",
+    "branch": "main",
+    "language": "Python",
+    "description": "A DSH plugin for novel writing and short-drama production, powered by Oh Story and Drama Skills."
+  },
+  {
+    "repo": "alchaincyf/huashu-excel",
+    "branch": "master",
+    "language": "Python",
+    "description": "数据分析与 Excel 全流程 skill：体检脏表、清洗、对齐需求、分析、对账、交付。让 AI 算出来的数字经得起追问。跨 agent 通用，依赖仅 openpyxl。"
+  },
+  {
+    "repo": "NikoDemon80/ComfyUI-H3-Motion-Context",
+    "branch": "main",
+    "language": "Python",
+    "description": "Clip chaining for MiniMax H3 in ComfyUI - motion and audio genuinely continue across joins"
+  },
+  {
+    "repo": "downclash/clash",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": ""
+  },
+  {
+    "repo": "waiterve/wai-play",
+    "branch": "main",
+    "language": "Python",
+    "description": "WAI Play - AI web game testing and quality evaluation platform"
   }
 ]
