@@ -1,146 +1,146 @@
 [
   {
-    "repo": "dnakov/litter",
+    "repo": "agenticnotetaking/arscontexta",
     "branch": "main",
-    "language": "Swift",
+    "language": "Shell",
+    "description": "Claude Code plugin that generates individualized knowledge systems from conversation. You describe how you think and work, have a conversation and get a complete second brain as markdown files you own."
+  },
+  {
+    "repo": "spindlemarble/rvc-v2-voice-changer-webui-x64",
+    "branch": "main",
+    "language": "Python",
+    "description": "RVC v2 Voice Changer — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.0.3)."
+  },
+  {
+    "repo": "RayceAnderson/tomodachi-pc",
+    "branch": "main",
+    "language": "C#",
+    "description": "tomodachi life pc living  the dream windows  free patch notes update ryujinx emulator rom nsp xci mii creator life simulator 60fps mod graphics config save file setup guide fix crash"
+  },
+  {
+    "repo": "web3/web3.js",
+    "branch": "1.x",
+    "language": "TypeScript",
+    "description": "Collection of comprehensive TypeScript libraries for Interaction with the Ethereum JSON RPC API and utility functions."
+  },
+  {
+    "repo": "hmmhmmhm/daiso-mcp",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "내 주변 다이소/올리브영 매장을 찾고, 재고를 확인하는 기능을 AI에게 부여합니다."
+  },
+  {
+    "repo": "helenigtxu/TradingView-Claw",
+    "branch": "main",
+    "language": "Python",
     "description": ""
   },
   {
-    "repo": "5151561/Trackr",
+    "repo": "prettier/eslint-plugin-prettier",
     "branch": "main",
-    "language": "Kotlin",
-    "description": "公交实时到站查询与动态追踪"
+    "language": "JavaScript",
+    "description": "ESLint plugin for Prettier formatting"
   },
   {
-    "repo": "dominikmartn/ProgressiveBlurHeader",
-    "branch": "main",
-    "language": "Swift",
-    "description": "Drop-in SwiftUI component for sticky headers with progressive blur — like Apple Music, Photos, and App Store. Content scrolls underneath with increasing blur, never clipped."
-  },
-  {
-    "repo": "voocel/openclaw-mini",
+    "repo": "benjitaylor/liveline",
     "branch": "main",
     "language": "TypeScript",
-    "description": "OpenClaw 核心架构的极简复现，涵盖 sessionKey 会话域、队列串行、工具化记忆检索、按需上下文加载、可扩展技能与主动心跳唤醒机制"
+    "description": "Real-time animated line chart for React."
   },
   {
-    "repo": "JetBrains/kotlin",
+    "repo": "sqlite/sqlite",
     "branch": "master",
-    "language": "Kotlin",
-    "description": "The Kotlin Programming Language."
+    "language": "C",
+    "description": "Official Git mirror of the SQLite source tree"
   },
   {
-    "repo": "apple/swift-argument-parser",
-    "branch": "main",
-    "language": "Swift",
-    "description": "Straightforward, type-safe argument parsing for Swift"
-  },
-  {
-    "repo": "google/or-tools",
-    "branch": "stable",
+    "repo": "mysql/mysql-server",
+    "branch": "8.0",
     "language": "C++",
-    "description": "Google's Operations Research tools:"
+    "description": "MySQL Server, the world's most popular open source database, and MySQL Cluster, a real-time, open source transactional database."
   },
   {
-    "repo": "graphql/graphql-js",
+    "repo": "daniel3303/ClaudeCodeStatusLine",
+    "branch": "main",
+    "language": "Shell",
+    "description": ""
+  },
+  {
+    "repo": "termux/termux-app",
+    "branch": "master",
+    "language": "Java",
+    "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages."
+  },
+  {
+    "repo": "lopespm/zig-minimal-kernel-x86",
+    "branch": "main",
+    "language": "Zig",
+    "description": "Minimal x86 Kernel - built in Zig"
+  },
+  {
+    "repo": "aikhe/wrapped.nvim",
+    "branch": "master",
+    "language": "Lua",
+    "description": "View your Neovim configuration insights, history, and heatmaps."
+  },
+  {
+    "repo": "nativefier/nativefier",
+    "branch": "development",
+    "language": "TypeScript",
+    "description": "Make any web page a desktop application"
+  },
+  {
+    "repo": "davidhariri/life-system",
+    "branch": "main",
+    "language": "Shell",
+    "description": "A plain-text life operating system powered by Claude Code. Inspired by Carmack's .plan files and Franklin's systematic self-improvement."
+  },
+  {
+    "repo": "vibeforge1111/keep-codex-fast",
+    "branch": "main",
+    "language": "Python",
+    "description": "A backup-first Codex skill for keeping local Codex state fast, clean, and recoverable."
+  },
+  {
+    "repo": "JohnRiceML/clawport-ui",
     "branch": "main",
     "language": "TypeScript",
-    "description": "A reference implementation of GraphQL for JavaScript"
+    "description": "Open-source AI agent command center for Claude Code agent teams. Built on OpenClaw."
   },
   {
-    "repo": "nuxt/ui",
-    "branch": "dev",
-    "language": "Vue",
-    "description": "The Intuitive Vue UI Library powered by Reka UI & Tailwind CSS."
-  },
-  {
-    "repo": "fermyon/spin",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Spin is the open source developer tool for building and running serverless applications powered by WebAssembly."
-  },
-  {
-    "repo": "ory/hydra",
-    "branch": "master",
-    "language": "Go",
-    "description": "Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1 provider that integrates with your user management through headless APIs. Solve OIDC/OAuth2 user cases over night. Consume as a service on Ory Network or self-host. Trusted by OpenAI and many others for scale and security. Written in Go."
-  },
-  {
-    "repo": "humanloop/awesome-chatgpt",
-    "branch": "main",
-    "language": "Other",
-    "description": "Curated list of awesome tools, demos, docs for ChatGPT and GPT-3"
-  },
-  {
-    "repo": "pandas-dev/pandas",
-    "branch": "main",
-    "language": "Python",
-    "description": "Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more"
-  },
-  {
-    "repo": "elastic/elasticsearch",
-    "branch": "main",
-    "language": "Java",
-    "description": "Free and Open Source, Distributed, RESTful Search Engine"
-  },
-  {
-    "repo": "apache/kafka",
-    "branch": "trunk",
-    "language": "Java",
-    "description": "Mirror of Apache Kafka"
-  },
-  {
-    "repo": "ramda/ramda",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": ":ram: Practical functional Javascript"
-  },
-  {
-    "repo": "node-fetch/node-fetch",
+    "repo": "LarsenCundric/port-whisperer",
     "branch": "main",
     "language": "JavaScript",
-    "description": "A light-weight module that brings the Fetch API to Node.js"
+    "description": "A beautiful CLI tool to see what's running on your ports"
   },
   {
-    "repo": "ziglang/zig",
-    "branch": "master",
-    "language": "Zig",
-    "description": "Moved to Codeberg"
-  },
-  {
-    "repo": "Pythagora-io/gpt-pilot",
-    "branch": "main",
-    "language": "Python",
-    "description": "The first real AI developer"
-  },
-  {
-    "repo": "AUTOMATIC1111/stable-diffusion-webui",
+    "repo": "TraderAlice/Auto-Quant",
     "branch": "master",
     "language": "Python",
-    "description": "Stable Diffusion web UI"
+    "description": ""
   },
   {
-    "repo": "Robbyant/lingbot-world",
-    "branch": "main",
+    "repo": "alaeelhariri/iut-db-final-project",
+    "branch": "master",
     "language": "Python",
-    "description": "Advancing Open-source World Models"
+    "description": ""
   },
   {
-    "repo": "qwikverse/qwik",
+    "repo": "hoquanghai/Auto-Create-Video",
     "branch": "main",
-    "language": "Other",
-    "description": "The HTML-first framework. Instant apps of any size with ~ 1kb JS"
+    "language": "TypeScript",
+    "description": ""
   },
   {
-    "repo": "suborbital/sat",
+    "repo": "raspberrypi/firmware",
+    "branch": "master",
+    "language": "Other",
+    "description": "This repository contains pre-compiled binaries of the current Raspberry Pi  kernel and modules, userspace libraries, and bootloader/GPU firmware."
+  },
+  {
+    "repo": "CrewSX/pumpfun-bubblemap-bypass-bundler",
     "branch": "main",
-    "language": "Go",
-    "description": "Tiny & fast WebAssembly edge compute server"
-  },
-  {
-    "repo": "dair-ai/ML-Papers-Explained",
-    "branch": "gh-pages",
-    "language": "Other",
-    "description": "Explanation to key concepts in ML"
+    "language": "TypeScript",
+    "description": "pumpfun bubblemap bypass bundler is Launch tokens on Pump.fun with zero Bubblemap trace. Zero bundle detection. Maximum stealth."
   }
 ]
