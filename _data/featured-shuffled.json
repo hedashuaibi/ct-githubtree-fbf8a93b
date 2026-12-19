@@ -1,146 +1,146 @@
 [
   {
-    "repo": "letorig/video-generator-client",
+    "repo": "xsser/codex-jailbreak-guide",
     "branch": "main",
     "language": "Python",
-    "description": "Async Python wrapper for Seedance, Kling, MiniMax and Wan video generation. Supports CLI and a local web UI"
+    "description": "Codex CLI jailbreak guide — customizing system prompt via model_instructions_file config"
   },
   {
-    "repo": "StartLuxLabs/StartLux-Decision",
+    "repo": "mylea1/phongent",
     "branch": "main",
-    "language": "Python",
-    "description": "Typed decision models from 0.8B to 35B-A3B, over text and images with a 256K-token context. Every question comes back with a probability for each option."
+    "language": "Kotlin",
+    "description": "基于 Mika 的 iOS / Android 多设备 agent 主控与安卓执行端"
   },
   {
-    "repo": "ma7mod7/Honkai_Star_Rail_Auto-Farm",
-    "branch": "main",
-    "language": "Python",
-    "description": "Auto-farm, auto-battle, and relic farming for Honkai Star Rail. Farm materials, level up characters, and complete simulated universe."
-  },
-  {
-    "repo": "V4bel/Januscape",
-    "branch": "main",
-    "language": "C",
-    "description": ""
-  },
-  {
-    "repo": "elder-plinius/T3MP3ST",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "autonomous red teaming platform; multi-agent offensive-security meta-harness"
-  },
-  {
-    "repo": "rak7777/mythic-mcp-proxy",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Mythos Router 2026: Zero-Drift Local Reasoning Protocol with Adaptive Claude Opus 4.8"
-  },
-  {
-    "repo": "70478581-max/bamboohr-desktop-integration-hub",
-    "branch": "main",
-    "language": "HTML",
-    "description": "BambooHR Desktop App 2026 for Windows HR Management"
-  },
-  {
-    "repo": "williamchristian273/Reason-Studio-Rack-Toolkit",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Top Reason Studios Rack DAW Plugins & Workflow Tools 2026"
-  },
-  {
-    "repo": "robinhood-ape/robinhood-noxa-bundler",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "NOXA Fun multi-wallet launch bundler for Robinhood Chain - launch via NOXA factory then buy from many wallets on Uniswap V3 before public snipers"
-  },
-  {
-    "repo": "majidmanzarpour/threejs-procedural-dungeon",
+    "repo": "zouyuxuan122/dsh-our-free-model",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Real-time procedural dungeon generator in Three.js - deterministic seeds, Delaunay/MST graph layouts, room semantics, five themes, and a custom bloom/tilt-shift pipeline."
+    "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 Muse Spark 1.3、MiMo V2.6 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, Muse Spark 1.3 and MiMo V2.6 among them. Completely free, with no usage cap."
   },
   {
-    "repo": "StephanoEscobarLoayza/Spotify_Playlist_Booster",
+    "repo": "zaidoonkamil/TikTok_Follower_Farm",
     "branch": "main",
     "language": "Python",
-    "description": "Increase followers, playlist streams, and auto-like songs. Play songs on loop, get fake followers, like all songs, and create playlists automatically. Grow your Spotify presence."
+    "description": "Auto-view, like, follow, and comment for TikTok. Get followers, increase views, add likes, and auto-comment. Grow your TikTok presence rapidly."
   },
   {
-    "repo": "yuhuangerdi/InduSecAgent",
+    "repo": "lyngocphat2031-png/Anime-Nexus-Library",
     "branch": "main",
-    "language": "Vue",
-    "description": ""
+    "language": "HTML",
+    "description": "Ultimate Anime Downloader & Manager Tool 2026 — No Ads, No Limits"
   },
   {
-    "repo": "Prasadkolte07/Blade_Ball_-_Auto-Parry___Aimbot",
+    "repo": "tamesenseiangular/blooketauto-soft",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "BEST MENU FOR BLOOKET IN 2026 | WORKING | UNDETECTED"
+  },
+  {
+    "repo": "timethrough/xiaohei-Chrome",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "谷歌多开"
+  },
+  {
+    "repo": "yokel1121/muyang-flat-animation",
     "branch": "main",
     "language": "Python",
-    "description": "Auto-parry and aimbot for Blade Ball, the competitive ball game. Perfectly parry every ball, aim at opponents, and win every round."
+    "description": "将中文观点转成纸上钢笔线稿与彩铅风格的知识讲解动画素材"
   },
   {
-    "repo": "Anionex/agent-vision-toolkit",
+    "repo": "hubeiqiao/apple-bento-grid",
     "branch": "main",
-    "language": "Python",
-    "description": "给纯文本 LLM agent 装上眼睛：图片问答、OCR、截图分析、视觉定位等一套视觉工具箱 + skill，并可无缝接入 Codex、Claude Code、OpenCode、Pi ｜ Give text-only LLM agents vision: image Q&A, OCR, screenshot understanding, visual grounding, image-to-SVG - a vision toolkit & skill, with drop-in integration for Codex, Claude Code, OpenCode, Pi"
+    "language": "HTML",
+    "description": "Agent skill that generates Apple-inspired bento grid presentation cards. For Claude Code, Codex, and any AI coding agent."
   },
   {
-    "repo": "PromptPartner/agentsmith",
+    "repo": "dinosn/fastjson-jsontype-rce-lab",
     "branch": "master",
-    "language": "Shell",
-    "description": "Universal, model-agnostic operating harness for AI agents (Claude, Codex, Gemini, …) — a lean core + work-type profiles assembled by one setup script."
+    "language": "Python",
+    "description": "Docker lab + one-payload exploit + defensive scanner for the fastjson 1.2.66-1.2.83 @JSONType remote-class-load RCE (SSRF->defineClass under Spring Boot LaunchedURLClassLoader; autoType OFF; parseObject binding is not a mitigation)"
   },
   {
-    "repo": "ZimengXiong/tinyTouch",
-    "branch": "main",
-    "language": "C",
-    "description": "authenticate, sudo, login with your fingerprint wire(less)ly without having to spend $149 at the cost of some security"
-  },
-  {
-    "repo": "moylajuwoonrs1971-crypto/manga-vault-stream",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Top Manga & Webcomic Reader App for Windows & Mac 2026"
-  },
-  {
-    "repo": "deepika-builds/liquid-glass",
+    "repo": "Specia1z/AWS-BuildID-Auto-For-Ext",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Apple-style liquid glass for the web — real refraction via SVG displacement, one file, zero dependencies"
+    "description": "⚡ 一键自动化注册 AWS Builder ID 的浏览器扩展"
   },
   {
-    "repo": "wassgha/rescript",
+    "repo": "frankchiu-dev/claude-codex-usage-dashboard",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "🎬 Open source, transcript-based video/audio editor that lives in the browser."
+    "language": "JavaScript",
+    "description": "A local Windows dashboard for Claude Code and Codex usage limits."
   },
   {
-    "repo": "peridotfoundation/MT5-Directional-Flow-Dashboard",
-    "branch": "main",
-    "language": "HTML",
-    "description": "MT5 Live Trend Direction Signal Hub 2026 – Real-Time Forex & CFD Alerts"
-  },
-  {
-    "repo": "shibco/ableton-linux",
-    "branch": "main",
-    "language": "C",
-    "description": "Run Ableton 12 and Push on Linux"
-  },
-  {
-    "repo": "Poulomijana/Genshin_Impact_Auto-Farm___Primogem_Collector",
+    "repo": "DepthFirstDisclosures/Nginx-Rift",
     "branch": "main",
     "language": "Python",
-    "description": "Auto-farm, auto-quest, and primogem collector for Genshin Impact. Farm mobs, chests, and complete daily commissions automatically."
+    "description": "exploit for CVE-2026-42945"
   },
   {
-    "repo": "LanceZPF/awesome-papers-awesome",
+    "repo": "An0nUD4Y/Offensive-COM",
     "branch": "main",
     "language": "Python",
-    "description": "The unified gateway to high-quality Awesome XXX Paper repositories."
+    "description": "Research notes on Windows Component Object Model (COM) attack surface for offensive security and vulnerability research. Covers COM hijacking, elevation of privilege, DCOM lateral movement, and persistence primitives with exploitation steps.  Notes were generated by Kimi K3 Swarm may contain inaccuracies."
   },
   {
-    "repo": "Asosa809/File_Recovery_Tool",
+    "repo": "select2/select2",
+    "branch": "develop",
+    "language": "JavaScript",
+    "description": "Select2 is a jQuery based replacement for select boxes. It supports searching, remote data sets, and infinite scrolling of results."
+  },
+  {
+    "repo": "v-modal/vmodal_sdk_flutter",
+    "branch": "main",
+    "language": "Dart",
+    "description": "V- Modal AI: Search anything anywhere SDK Flutter"
+  },
+  {
+    "repo": "JuliusBrussee/caveman",
     "branch": "main",
     "language": "Python",
-    "description": "Recover deleted files from HDD, SSD, and USB drives. Restore accidentally deleted photos, documents, and videos. Easy to use."
+    "description": "🪨 why use many token when few token do trick — Claude Code skill that cuts 75% of tokens by talking like caveman"
+  },
+  {
+    "repo": "Plingvivin/Ableton-Live-12-Windows",
+    "branch": "main",
+    "language": "C++",
+    "description": "Ableton Live Free 12 Windows 2026 – Professional Digital Audio Workstation (DAW) for music production, live performance and sound design. Includes powerful MIDI & Audio tools, Session View, Arrangement View, Max for Live, new AI features, advanced warping and mixing tools. Full unlocked Suite edition with all plugins and sound packs."
+  },
+  {
+    "repo": "itz-rynx/Disk_Space_Visualizer",
+    "branch": "main",
+    "language": "Python",
+    "description": "Visualize disk space usage with interactive charts and maps. Quickly identify space hogs."
+  },
+  {
+    "repo": "MME-Benchmarks/Video-MME-v2",
+    "branch": "main",
+    "language": "Python",
+    "description": "Video-MME-v2: Towards the Next Stage in Benchmarks for Comprehensive Video Understanding"
+  },
+  {
+    "repo": "go-sql-driver/mysql",
+    "branch": "master",
+    "language": "Go",
+    "description": "Go MySQL Driver is a MySQL driver for Go's (golang) database/sql package"
+  },
+  {
+    "repo": "microsoft/Web-Dev-For-Beginners",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer"
+  },
+  {
+    "repo": "Whit1985/Binance-Futures-Signal-Bot",
+    "branch": "main",
+    "language": "Python",
+    "description": "Professional automated trading bot for Binance and Bybit Futures markets with multi-strategy engine and real-time P&L dashboard."
+  },
+  {
+    "repo": "synacktiv/DCOMIllusionist",
+    "branch": "main",
+    "language": "C#",
+    "description": "DCOM in memory and fileless lateral movement techniques through .Net deserilization"
   }
 ]
