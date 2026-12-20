@@ -1,111 +1,75 @@
 [
   {
-    "repo": "kdn251/interviews",
-    "branch": "master",
-    "language": "Java",
-    "description": "Everything you need to know to get the job."
-  },
-  {
-    "repo": "tastyeffectco/sandboxd",
-    "branch": "main",
-    "language": "Go",
-    "description": "Self-hosted dev sandboxes with preview URLs. One command. No Kubernetes, perfect for coding agents and Saas factories"
-  },
-  {
-    "repo": "Leutenegger/coldcard-airgap",
+    "repo": "nateherkai/token-dashboard",
     "branch": "main",
     "language": "Python",
-    "description": "Offline utilities for Coldcard hardware wallet users: PSBT inspection, BIP39/dice entropy, Seed XOR split/combine, BBQr encode/decode, output descriptors, and firmware verification guidance. Companion to official Coldcard firmware. Not affiliated with Coinkite."
+    "description": "See where Claude Code is burning tokens - turn raw JSONL transcripts into local cost analytics, hotspot views, and session-level usage insight."
   },
   {
-    "repo": "redmine/redmine",
-    "branch": "master",
-    "language": "Ruby",
-    "description": "Mirror of redmine code source - Official Subversion repository is at https://svn.redmine.org/redmine - contact: @vividtone or maeda (at) farend (dot) jp"
-  },
-  {
-    "repo": "RyensX/OpenCodex",
+    "repo": "GuyWithTwoCats/TheGallery",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "OpenCodex是一个轻量级Codex运行环境，可以让你的任意设备通过Web使用你的电脑上的Codex。/ OpenCodex is a lightweight Codex runtime environment that allows any of your devices to use the Codex on your computer via the Web."
+    "language": "CSS",
+    "description": "Fifty Fable-generated websites that you can use as style examples for your vibe-coded website designs."
   },
   {
-    "repo": "basketikun/chatgpt2api",
+    "repo": "goharbor/community",
     "branch": "main",
-    "language": "TypeScript",
+    "language": "Other",
+    "description": "Harbor community-related material"
+  },
+  {
+    "repo": "ollama/ollama",
+    "branch": "main",
+    "language": "Go",
+    "description": "Get up and running with OpenAI GLM-4.7, DeepSeek, gpt-oss, Qwen, Gemma and other models."
+  },
+  {
+    "repo": "AMAP-ML/SpatialGenEval",
+    "branch": "main",
+    "language": "Python",
     "description": ""
   },
   {
-    "repo": "0xABCD01/CVE-2026-41089",
+    "repo": "privacyguides/privacyguides.org",
     "branch": "main",
-    "language": "Python",
-    "description": "CVE-2026-41089 PoC — Netlogon CLDAP stack buffer overflow (CVSS 9.8 CRITICAL)"
+    "language": "Markdown",
+    "description": "Protect your data against global mass surveillance programs."
   },
   {
-    "repo": "directus/directus",
+    "repo": "md0070/polymarket-trading-bot",
     "branch": "main",
     "language": "TypeScript",
-    "description": "The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more."
+    "description": "polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot"
   },
   {
-    "repo": "BoundingBoxSoftware/CharacterController",
+    "repo": "samvallad33/vestige",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Cognitive memory MCP server for Claude - FSRS-6, spreading activation, synaptic tagging, and 130 years of memory research"
+  },
+  {
+    "repo": "wailsapp/wails",
+    "branch": "master",
+    "language": "Go",
+    "description": "Create beautiful applications using Go"
+  },
+  {
+    "repo": "LimHyungTae/Awesome-PhD-CV",
+    "branch": "main",
+    "language": "TeX",
+    "description": "Curated academic CV templates and guidelines for PhD students, researchers, and faculty job applicants."
+  },
+  {
+    "repo": "Jadoox3/Mina-The-Hollower-Release",
     "branch": "main",
     "language": "C#",
-    "description": "A character controller for Unity that covers many edge cases."
+    "description": "mina the hollower release date download steam pc nintendo switch switch 2 ps5 xbox yacht club games crack free gameplay walkthrough torrent 2026"
   },
   {
-    "repo": "PolyEdgeLab/Web3-casino-game",
+    "repo": "Paidax01/math-curve-loaders",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "This is casino game tool."
-  },
-  {
-    "repo": "earthly/earthly",
-    "branch": "main",
-    "language": "Go",
-    "description": "Super simple build framework with fast, repeatable builds and an instantly familiar syntax – like Dockerfile and Makefile had a baby."
-  },
-  {
-    "repo": "Tsukamg/polymarket-weather-trading-engine",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket weather trading engine, polymarket weather trading bot, polymarket weather bot polymarket weather trading engine, polymarket weather trading bot, polymarket weather bot polymarket weather trading engine, polymarket weather trading bot, polymarket weather bot polymarket weather trading engine, polymarket weather trading bot"
-  },
-  {
-    "repo": "clockworklabs/SpacetimeDB",
-    "branch": "master",
-    "language": "Rust",
-    "description": "Multiplayer at the speed of light"
-  },
-  {
-    "repo": "golang-migrate/migrate",
-    "branch": "master",
-    "language": "Go",
-    "description": "Database migrations. CLI and Golang library."
-  },
-  {
-    "repo": "amirshaker000/netlify-relay",
-    "branch": "master",
     "language": "JavaScript",
-    "description": ""
-  },
-  {
-    "repo": "actions/virtual-environments",
-    "branch": "main",
-    "language": "PowerShell",
-    "description": "GitHub Actions runner images"
-  },
-  {
-    "repo": "muxprotocol/kalshi-trading-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "kalshi trading bot on prediction market autonomous kalshi trading bot that connects to the kalshi api via kalshi rest and kalshi websocket, runs a five-agent ai ensemble to analyze kalshi prediction markets, sizes positions with fractional kelly criterion against your kalshi balance, and executes kalshi orders in paper or live mode with hard daily"
-  },
-  {
-    "repo": "alexandercodes4/AirTrain",
-    "branch": "master",
-    "language": "Python",
-    "description": "Distributed ML training across Apple Silicon Macs"
+    "description": "A lightweight gallery of mathematical curve based loading animations with modal previews, formulas, and copyable code snippets."
   },
   {
     "repo": "LineageOS/android",
@@ -114,33 +78,69 @@
     "description": "Placeholder repository for LineageOS"
   },
   {
-    "repo": "anchore/grype",
-    "branch": "main",
-    "language": "Go",
-    "description": "A vulnerability scanner for container images and filesystems"
-  },
-  {
-    "repo": "Mr-Un1k0d3r/AzureRedOps",
-    "branch": "main",
-    "language": "Python",
-    "description": "Azure RedOps is a offensive security toolkit for assessing the security posture of Microsoft Entra ID"
-  },
-  {
-    "repo": "signalapp/Signal-Android",
-    "branch": "main",
-    "language": "Kotlin",
-    "description": "A private messenger for Android."
-  },
-  {
-    "repo": "dagger/dagger",
-    "branch": "main",
-    "language": "Go",
-    "description": "Automation engine to build, test and ship any codebase. Runs locally, in CI, or directly in the cloud"
-  },
-  {
     "repo": "hakimel/reveal.js",
     "branch": "master",
     "language": "JavaScript",
     "description": "The HTML Presentation Framework"
+  },
+  {
+    "repo": "danking6/veltoc",
+    "branch": "main",
+    "language": "C++",
+    "description": "Veltoc Model 01 is a ESP32 powered, retro-inspired environmental monitor with an E-Ink display. It can monitor temperature, humidity and air pressure. Connect to wifi to also display the current time."
+  },
+  {
+    "repo": "Pika-Labs/Pika-Skills",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "argentlabs/argent-contracts",
+    "branch": "develop",
+    "language": "Solidity",
+    "description": "Smart Contracts for Argent Wallet"
+  },
+  {
+    "repo": "Krypto-Hashers-Community/polymarket-copytrading-bot-rust-sport-crypto",
+    "branch": "main",
+    "language": "Rust",
+    "description": "The ultimate Polymarket CopyTrading Bot in Rust. AI-powered Polymarket CopyTrading Bot for smarter trades. Self-hosted Polymarket CopyTrading Bot with dashboard. Real-time Polymarket CopyTrading Bot for top traders. Reliable Polymarket CopyTrading Bot for prediction markets. Fast Polymarket CopyTrading Bot. Try Polymarket CopyTrading Bot now."
+  },
+  {
+    "repo": "liuup/claude-code-analysis",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "The analysis of Claude Code"
+  },
+  {
+    "repo": "melonjs/melonJS",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "a fresh, modern & lightweight HTML5 game engine"
+  },
+  {
+    "repo": "kdn251/interviews",
+    "branch": "master",
+    "language": "Java",
+    "description": "Everything you need to know to get the job."
+  },
+  {
+    "repo": "ryancameron555/DBD-AutoGrind-Trainer-2026",
+    "branch": "main",
+    "language": "Python",
+    "description": "Ultimate Dead by Daylight auto-grind trainer with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
+  },
+  {
+    "repo": "termux/termux-packages",
+    "branch": "master",
+    "language": "Shell",
+    "description": "A package build system for Termux."
+  },
+  {
+    "repo": "langchain-ai/langchainjs",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "🦜🔗 Build context-aware reasoning applications"
   }
 ]
