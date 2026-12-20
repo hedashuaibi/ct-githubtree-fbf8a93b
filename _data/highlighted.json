@@ -1,8 +1,8 @@
 {
-  "repo": "Saurabhdesign6/ardour-8",
+  "repo": "qford1991/reason-studios-friktion",
   "branch": "main",
   "language": "Rust",
-  "description": "Edits and mixes professional multitrack audio with flexible routing and plugin support in the Windows desktop DAW Ardour 8.",
-  "stars": 396,
+  "description": "Reason Studios Friktion models bowed string physical behavior for Windows composers, with per-string excitation control and a resonance body editor for realistic string ensemble tones.",
+  "stars": 397,
   "forks": 0
 }

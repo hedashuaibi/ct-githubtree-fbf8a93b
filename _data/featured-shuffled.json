@@ -1,146 +1,146 @@
 [
   {
-    "repo": "nateherkai/token-dashboard",
+    "repo": "matteyeux/coruna",
     "branch": "main",
     "language": "Python",
-    "description": "See where Claude Code is burning tokens - turn raw JSONL transcripts into local cost analytics, hotspot views, and session-level usage insight."
+    "description": "deobfuscated JS and blobs from https://b27[.]icu, first attempt at using claude"
   },
   {
-    "repo": "GuyWithTwoCats/TheGallery",
+    "repo": "Tejashmakwana/astra-chatgpt-hyperframes",
     "branch": "main",
-    "language": "CSS",
-    "description": "Fifty Fable-generated websites that you can use as style examples for your vibe-coded website designs."
+    "language": "JavaScript",
+    "description": "Reproducible Hyperframes source for a ChatGPT adaptation of Rajmoni’s motion-design reference, with raw assets and verified render."
   },
   {
-    "repo": "goharbor/community",
-    "branch": "main",
-    "language": "Other",
-    "description": "Harbor community-related material"
-  },
-  {
-    "repo": "ollama/ollama",
-    "branch": "main",
-    "language": "Go",
-    "description": "Get up and running with OpenAI GLM-4.7, DeepSeek, gpt-oss, Qwen, Gemma and other models."
-  },
-  {
-    "repo": "AMAP-ML/SpatialGenEval",
+    "repo": "tukuaiai/fatecat",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "privacyguides/privacyguides.org",
-    "branch": "main",
-    "language": "Markdown",
-    "description": "Protect your data against global mass surveillance programs."
-  },
-  {
-    "repo": "md0070/polymarket-trading-bot",
+    "repo": "jasonkneen/agent-simulator",
     "branch": "main",
     "language": "TypeScript",
-    "description": "polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot"
+    "description": "An iOS simulator in a browser you can inspect"
   },
   {
-    "repo": "samvallad33/vestige",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Cognitive memory MCP server for Claude - FSRS-6, spreading activation, synaptic tagging, and 130 years of memory research"
-  },
-  {
-    "repo": "wailsapp/wails",
+    "repo": "ant-design/ant-design-pro",
     "branch": "master",
-    "language": "Go",
-    "description": "Create beautiful applications using Go"
+    "language": "TypeScript",
+    "description": "👨🏻‍💻👩🏻‍💻 Use Ant Design like a Pro!"
   },
   {
-    "repo": "LimHyungTae/Awesome-PhD-CV",
-    "branch": "main",
-    "language": "TeX",
-    "description": "Curated academic CV templates and guidelines for PhD students, researchers, and faculty job applicants."
-  },
-  {
-    "repo": "Jadoox3/Mina-The-Hollower-Release",
+    "repo": "tor-browsers/tor-browser",
     "branch": "main",
     "language": "C#",
-    "description": "mina the hollower release date download steam pc nintendo switch switch 2 ps5 xbox yacht club games crack free gameplay walkthrough torrent 2026"
+    "description": "tor browser download official onion dark web privacy security anonymous vpn unblock windows 11 android apk latest version 2026 free setup guide fix"
   },
   {
-    "repo": "Paidax01/math-curve-loaders",
+    "repo": "deusyu/translate-book",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "A lightweight gallery of mathematical curve based loading animations with modal previews, formulas, and copyable code snippets."
+    "language": "Python",
+    "description": "Claude Code skill that translates entire books (PDF/DOCX/EPUB) into any language using parallel subagents"
   },
   {
-    "repo": "LineageOS/android",
-    "branch": "lineage-21.0",
-    "language": "Other",
-    "description": "Placeholder repository for LineageOS"
-  },
-  {
-    "repo": "hakimel/reveal.js",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "The HTML Presentation Framework"
-  },
-  {
-    "repo": "danking6/veltoc",
+    "repo": "levy-street/world-of-claudecraft",
     "branch": "main",
-    "language": "C++",
-    "description": "Veltoc Model 01 is a ESP32 powered, retro-inspired environmental monitor with an E-Ink display. It can monitor temperature, humidity and air pressure. Connect to wifi to also display the current time."
+    "language": "TypeScript",
+    "description": ""
   },
   {
-    "repo": "Pika-Labs/Pika-Skills",
+    "repo": "Krypto-Hashers-Community/polymarket-trading-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot"
+  },
+  {
+    "repo": "primitive-bench/benchpublic",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "argentlabs/argent-contracts",
-    "branch": "develop",
-    "language": "Solidity",
-    "description": "Smart Contracts for Argent Wallet"
-  },
-  {
-    "repo": "Krypto-Hashers-Community/polymarket-copytrading-bot-rust-sport-crypto",
-    "branch": "main",
-    "language": "Rust",
-    "description": "The ultimate Polymarket CopyTrading Bot in Rust. AI-powered Polymarket CopyTrading Bot for smarter trades. Self-hosted Polymarket CopyTrading Bot with dashboard. Real-time Polymarket CopyTrading Bot for top traders. Reliable Polymarket CopyTrading Bot for prediction markets. Fast Polymarket CopyTrading Bot. Try Polymarket CopyTrading Bot now."
-  },
-  {
-    "repo": "liuup/claude-code-analysis",
+    "repo": "figure-markets/polymarket-copy-trading-bot",
     "branch": "main",
     "language": "TypeScript",
-    "description": "The analysis of Claude Code"
+    "description": "polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot"
   },
   {
-    "repo": "melonjs/melonJS",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "a fresh, modern & lightweight HTML5 game engine"
-  },
-  {
-    "repo": "kdn251/interviews",
-    "branch": "master",
-    "language": "Java",
-    "description": "Everything you need to know to get the job."
-  },
-  {
-    "repo": "ryancameron555/DBD-AutoGrind-Trainer-2026",
+    "repo": "gabagool222/15min-btc-polymarket-trading-bot",
     "branch": "main",
     "language": "Python",
-    "description": "Ultimate Dead by Daylight auto-grind trainer with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
+    "description": "15min btc polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot"
   },
   {
-    "repo": "termux/termux-packages",
-    "branch": "master",
-    "language": "Shell",
-    "description": "A package build system for Termux."
-  },
-  {
-    "repo": "langchain-ai/langchainjs",
+    "repo": "DenisSergeevitch/pole-chudes-2",
     "branch": "main",
     "language": "TypeScript",
-    "description": "🦜🔗 Build context-aware reasoning applications"
+    "description": "Поле Чудес 2 (1993) — faithful TypeScript browser port of the DOS classic. Zero binaries: sprites are editable WebP, every asset rebuilds the original byte-for-byte."
+  },
+  {
+    "repo": "ivorpad/mercadona-cli",
+    "branch": "main",
+    "language": "Go",
+    "description": ""
+  },
+  {
+    "repo": "josephmisiti/awesome-machine-learning",
+    "branch": "master",
+    "language": "Python",
+    "description": "A curated list of awesome Machine Learning frameworks, libraries and software."
+  },
+  {
+    "repo": "haowang02/codex-candy-eval",
+    "branch": "main",
+    "language": "Python",
+    "description": "Codex 降智测试"
+  },
+  {
+    "repo": "ethereum-optimism/optimism",
+    "branch": "develop",
+    "language": "Go",
+    "description": "Optimism is Ethereum, scaled."
+  },
+  {
+    "repo": "deepcon3/Binance-Claw",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Binance-Claw Lightning-fast Binance price sniper, real-time monitor & OpenClaw skill — written in Rust"
+  },
+  {
+    "repo": "patterniha/SNI-Spoofing",
+    "branch": "main",
+    "language": "Python",
+    "description": "Bypass DPI with IP/TCP-Header manipulation"
+  },
+  {
+    "repo": "ethanweber/posterskill",
+    "branch": "main",
+    "language": "HTML",
+    "description": "AI-assisted academic posters."
+  },
+  {
+    "repo": "larksuite/cli",
+    "branch": "main",
+    "language": "Go",
+    "description": "A command-line tool for Lark/Feishu Open Platform — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 19 AI Agent Skills."
+  },
+  {
+    "repo": "mfornos/awesome-microservices",
+    "branch": "master",
+    "language": "Other",
+    "description": "A curated list of Microservice Architecture related principles and technologies."
+  },
+  {
+    "repo": "babar-mpire/polymarket-trading-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot"
+  },
+  {
+    "repo": "infraform/polymarket-arbitrage-trading-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "polymarket arbitrage bot, polymarket arbitrage bot, polymarket arbitrage bot, polymarket arbitrage bot, polymarket arbitrage bot, polymarket arbitrage bot, polymarket arbitrage bot, polymarket arbitrage bot, polymarket arbitrage bot, polymarket arbitrage bot, polymarket arbitrage bot, polymarket arbitrage bot, polymarket arbitrage bot"
   }
 ]
