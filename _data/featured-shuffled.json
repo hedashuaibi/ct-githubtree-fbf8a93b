@@ -1,146 +1,146 @@
 [
   {
-    "repo": "JustAResearcher/gpu-unlock-ada",
-    "branch": "main",
-    "language": "C",
-    "description": "GPU tensor unlock source for RTX 4090 and experimental RTX 4070 Ti SUPER; firmware generated locally"
-  },
-  {
-    "repo": "overflowy/make-look-scanned",
-    "branch": "main",
-    "language": "Go",
-    "description": "Makes PDFs look scanned (CLI or in the browser via WASM)"
-  },
-  {
-    "repo": "redis/hiredis",
+    "repo": "ruc-datalab/EvoOntology",
     "branch": "master",
-    "language": "C",
-    "description": "Minimalistic C client for Redis >= 1.2"
+    "language": "Python",
+    "description": "EvoOntology: A Self-Evolving Ontology Layer for Data Agents ⚙️ EvoOntology插件为Claude Code/Codex 建立&进化本体层"
   },
   {
-    "repo": "olucasandrade/youjustneedpostgres",
+    "repo": "GammaLabTechnologies/harmonist",
+    "branch": "main",
+    "language": "Python",
+    "description": "Portable AI agent orchestration with mechanical protocol enforcement. 186 agents, zero runtime dependencies."
+  },
+  {
+    "repo": "outsourc-e/hermes-workspace",
     "branch": "main",
     "language": "TypeScript",
+    "description": "Native web workspace for Hermes Agent — chat, terminal, memory, skills, inspector. Built for the Nous Research hackathon."
+  },
+  {
+    "repo": "jdevalk/specification.website",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Website specification — HTML, accessibility, security, SEO, agent-readiness. Platform-agnostic, sourced, MIT."
+  },
+  {
+    "repo": "badlogic/jot",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Minimal self-hosted markdown editor with inline comment threads"
+  },
+  {
+    "repo": "yetone/voice-input-dist",
+    "branch": "main",
+    "language": "Swift",
     "description": ""
   },
   {
-    "repo": "Y-Peng-Dev/Watchdog",
+    "repo": "ziqihe10-droid/xuefeng-agent",
     "branch": "master",
+    "language": "Python",
+    "description": "AI 高考志愿顾问 — 会追问、会分析、敢说真话"
+  },
+  {
+    "repo": "DoomVoss/BASpark",
+    "branch": "main",
     "language": "C#",
-    "description": "Watchdog for Grasshopper Prevent Rhino & Grasshopper from freezing due to accidental massive computations or cascading calculation chains."
+    "description": "基于 HTML5/Canvas 深度复刻《蔚蓝档案》UI 风格动效的 Windows 鼠标特效工具 || A Windows mouse effect tool reconstructing Blue Archive UI style using HTML5/Canvas"
   },
   {
-    "repo": "rivet-dev/sandbox-agent",
+    "repo": "GalaxyGeneralRobotics/Humanoid-GPT",
     "branch": "main",
+    "language": "Python",
+    "description": "[CVPR 2026] Humanoid-GPT: Scaling Data and Structure for Zero-Shot Motion Tracking"
+  },
+  {
+    "repo": "LarsenCundric/port-whisperer",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "A beautiful CLI tool to see what's running on your ports"
+  },
+  {
+    "repo": "LiteLLM-Labs/litellm-rust",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "A minimal Rust gateway built for coding agents (LiteLLM-Compatible)"
+  },
+  {
+    "repo": "VILA-Lab/FigMirror",
+    "branch": "main",
+    "language": "Python",
+    "description": "An Automated AI Agent Tool for Plotting Your Data in Any Paper's Figure Style."
+  },
+  {
+    "repo": "afumu/openteam",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "A Chrome extension for orchestrating local AI-agent team workflows across web AI services."
+  },
+  {
+    "repo": "winsznx/theeleven",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Eleven autonomous AI agents open live football prop markets on X Layer — custom Uniswap v4 hook, gasless USDT0 staking."
+  },
+  {
+    "repo": "34306/FilzaJailedDS",
+    "branch": "main",
+    "language": "Objective-C",
+    "description": "Filza Jailed Darksword, support iOS 17.0-26.0.1. This repo open source the tweak inject into the Filza iPA (4.0.0 and back, 4.0.2 seems crash something)"
+  },
+  {
+    "repo": "Satomoit/LCE-Emerald-Launcher",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "lce emerald launcher minecraft legacy console edition pc download custom skins mods tauri neolegacy revelations 360 revived multiplayer windows 11"
+  },
+  {
+    "repo": "binghe1980/AI-Canvas",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Codex-integrated infinite canvas for AI image generation, annotation, and iterative editing."
+  },
+  {
+    "repo": "Gustavo1900/bevy-tokio-tasks",
+    "branch": "master",
     "language": "Rust",
-    "description": "Universal API for automatic coding agents in sandboxes. Supports Claude Code, Codex, OpenCode, and Amp."
-  },
-  {
-    "repo": "shallowdream204/BitDance",
-    "branch": "main",
-    "language": "Python",
-    "description": "BitDance: Open-source autoregressive model with binary visual tokens. A research project for building powerful multimodal autoregressive model."
-  },
-  {
-    "repo": "andyhuo520/openclaw-assistant-mvp",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "OpenClaw Desktop Assistant MVP - Electron-based AI voice assistant with Live2D character animations, real-time speech recognition, and text-to-speech"
-  },
-  {
-    "repo": "avihaymenahem/velo",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Open source desktop email client for Gmail"
-  },
-  {
-    "repo": "craigsc/cmux",
-    "branch": "main",
-    "language": "Shell",
-    "description": "cmux: tmux for Claude Code"
-  },
-  {
-    "repo": "BquantFinance/licitaciones-espana",
-    "branch": "main",
-    "language": "Python",
     "description": ""
   },
   {
-    "repo": "mverschu/adwsdomaindump",
+    "repo": "Sendmux/sendmux-sdk",
     "branch": "main",
-    "language": "Python",
-    "description": "Active Directory information dumper via ADWS for evasion purposes."
-  },
-  {
-    "repo": "wesm/msgvault",
-    "branch": "main",
-    "language": "Go",
-    "description": "Archive a lifetime of email and chat. Offline search, analytics, and AI query over your full message history. Powered by DuckDB"
-  },
-  {
-    "repo": "DingTalk-Real-AI/dingtalk-moltbot-connector",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "将钉钉机器人连接到 Moltbot Gateway 的轻量级 Python和TS 双版本连接器，支持 AI Card 流式响应"
-  },
-  {
-    "repo": "binhnguyennus/awesome-scalability",
-    "branch": "master",
-    "language": "Other",
-    "description": "The Patterns of Scalable, Reliable, and Performant Large-Scale Systems"
-  },
-  {
-    "repo": "SamNet-dev/conduit-manager",
-    "branch": "main",
-    "language": "Shell",
-    "description": "A powerful, one-click management tool for Psiphon Conduit nodes. Simplifies deployment, automation, and real-time monitoring on any Linux distribution"
-  },
-  {
-    "repo": "aeromomo/claw-compactor",
-    "branch": "main",
-    "language": "Python",
-    "description": "🦞 Claw Compactor — The 98% Crusher. Cut your AI agent token spend in half with 5 layered compression techniques."
-  },
-  {
-    "repo": "AMAP-ML/RL3DEdit",
-    "branch": "main",
-    "language": "HTML",
+    "language": "PHP",
     "description": ""
   },
   {
-    "repo": "rebane2001/xikipedia",
-    "branch": "mane",
-    "language": "HTML",
-    "description": "Wikipedia as a social media feed"
-  },
-  {
-    "repo": "elder-plinius/GLOSSOPETRAE",
+    "repo": "frtghyujkiolsas-lab/ai-sdd",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "LINGUISTIC ENGINE FOR AI"
+    "language": "TypeScript",
+    "description": "AI-SDD spec-driven MVP demo: from idea, PRD and prototype to frontend-backend integration, testing and delivery."
   },
   {
-    "repo": "keras-team/keras-nlp",
-    "branch": "master",
-    "language": "Python",
-    "description": "Pretrained model hub for Keras 3."
-  },
-  {
-    "repo": "randallscott25-star/epstein-forensic-finance",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Epstein Financial Forensics Automated forensic financial reconstruction from 1.48 million DOJ EFTA documents + 503K cataloged media items"
-  },
-  {
-    "repo": "imbue-bit/OpenClaw-PwnKit",
+    "repo": "jd-opensource/JoyAI-Image",
     "branch": "main",
     "language": "Python",
-    "description": "Get shell to almost any OpenClaw host machine."
+    "description": "JoyAI-Image is the unified multimodal foundation model for image understanding, text-to-image generation, and instruction-guided image editing."
   },
   {
-    "repo": "zubair-trabzada/ai-marketing-claude",
+    "repo": "cdppcorp/KESE-KIT",
     "branch": "main",
     "language": "Python",
-    "description": "AI Marketing Suite for Claude Code. 15 marketing skills with parallel subagents — audit any website, generate copy, email sequences, ad campaigns, content calendars, competitive intelligence, and client-ready PDF reports."
+    "description": "KISA 주요정보통신기반시설 기술적 취약점 분석 평가방법 상세가이드 기반 Skills"
+  },
+  {
+    "repo": "romus204/tree-sitter-manager.nvim",
+    "branch": "main",
+    "language": "Tree-sitter Query",
+    "description": "A lightweight Tree-sitter parser manager for Neovim."
+  },
+  {
+    "repo": "m1heng/claude-plugin-weixin",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
   }
 ]

@@ -1,8 +1,8 @@
 {
-  "repo": "soci-art/3uFPSync-iOS",
+  "repo": "izulin/thinmatmul",
   "branch": "main",
-  "language": "Swift",
-  "description": "移植上游3uFPSync项目，可以在iOS上永久性安装LocalDevVPN，内置回环，安装的时候需要WIFI，连接内置回环 Ported from the upstream 3uFPSync project: permanently install LocalDevVPN on iOS with a built-in loopback; Wi-Fi is required during installation, then connect the built-in loopback.",
-  "stars": 791,
-  "forks": 87
+  "language": "Lean",
+  "description": "Repo for the paper on thin matrix multiplication.",
+  "stars": 574,
+  "forks": 5
 }
