@@ -1,146 +1,146 @@
 [
   {
-    "repo": "zhbozkurt/toon-boom-harmony-24-advanced",
+    "repo": "get-Lucid/Lucid",
     "branch": "main",
-    "language": "Rust",
-    "description": "Toon Boom Animation's Harmony 24 Advanced provides 2D rigging and frame-by-frame animation for studios, with deformation rigs and bitmap drawing tools, licensed for Windows workstations."
+    "language": "TypeScript",
+    "description": "An intelligence layer grounding autonomous agents in verified, real-time knowledge at scale."
   },
   {
-    "repo": "google-deepmind/graphcast",
-    "branch": "main",
-    "language": "Python",
-    "description": "Deep learning weather model from Google DeepMind."
+    "repo": "yappologistic/CUI",
+    "branch": "master",
+    "language": "C",
+    "description": "Native UI components for C: about 150 of them, with spring motion and full keyboard support. Windows, macOS and Linux, no dependencies."
   },
   {
-    "repo": "krispuckett/SwiftUIShaders",
+    "repo": "react-native-image-picker/react-native-image-picker",
     "branch": "main",
-    "language": "Metal",
-    "description": "41 hand-curated drop-in SwiftUI Metal shader effects — holographic foil, kaleidoscope, magnetic fields, glitch, neon edges and more. Typed View modifiers, agent-friendly docs."
+    "language": "Java",
+    "description": ":sunrise_over_mountains: A React Native module that allows you to use native UI to select media from the device library or directly from the camera."
   },
   {
-    "repo": "curvefi/curve-contract",
+    "repo": "hiteshchoudhary/gitbackup",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "It was personal script but now it is a complete desktop application to take backup of your github account"
+  },
+  {
+    "repo": "mkdocs/mkdocs",
     "branch": "master",
     "language": "Python",
-    "description": "Vyper contracts used in Curve.fi exchange pools."
+    "description": "Project documentation with Markdown."
   },
   {
-    "repo": "vercel-labs/deepsec",
+    "repo": "Shudesu/line-harness-oss",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Deepsec is a security harness for finding vulnerabilities in your codebase powered by coding agents"
+    "description": "Open-source LINE Official Account CRM — free alternative to paid tools. Step delivery, broadcasts, forms, rich menus, scoring, automation, and more."
   },
   {
-    "repo": "figure-markets/polymarket-copy-trading-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot"
+    "repo": "microsoft/winget-pkgs",
+    "branch": "master",
+    "language": "PowerShell",
+    "description": "The Microsoft community Windows Package Manager manifest repository"
   },
   {
-    "repo": "liangdabiao/Fashion-AI",
-    "branch": "main",
-    "language": "Python",
-    "description": "电商 AI 生图爆款流水线 — 输入新品平铺图，自动检索相似爆款、分析风格，生成专业宣传图。  ## 项目简介  跨境电商场景中，商家每出一款新品都需要制作宣传图（模特穿着商品的照片）。传统方式需要请模特、搭场景、拍摄修图，成本高、周期长。  本项目实现了一套全自动的 AI 生图流水线"
-  },
-  {
-    "repo": "MrMilenko/Theseus",
+    "repo": "VoctorX/All-the-Mods-11-Minecraft",
     "branch": "main",
     "language": "C++",
-    "description": "Reverse-engineered reconstruction of the original Xbox 5960 dashboard. Runs on Xbox hardware and on desktop (macOS, Linux, Windows) via SDL2/OpenGL."
+    "description": "All the Mods 11 Download Minecraft 1.21 Release ATM11 GregTech Modern Questing Server Pack Performance Optimization Productive Bees Ad Astra Allthemodium Guide Multiplayer Gameplay Tutorial CurseForge Modrinth Latest Update Stable Build"
   },
   {
-    "repo": "facebook/stylex",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "StyleX is the styling system for ambitious user interfaces."
-  },
-  {
-    "repo": "TQ-trade/polymarket-arbitrage",
+    "repo": "facebook/jest",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Polymarket trading bot that detects dump-and-hedge opportunities across 15-minute BTC, ETH, SOL, and XRP markets  polymarket arbitrage bot, polymarket arbitrage trading bot, polymarket bot, polymarket arbitrage bot, polymarket arbitrage trading bot, polymarket bot, polymarket arbitrage bot, polymarket arbitrage trading bot, polymarket bot polymarke"
+    "description": "Delightful JavaScript Testing."
   },
   {
-    "repo": "axios/axios",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Promise based HTTP client for the browser and node.js"
-  },
-  {
-    "repo": "432539/plus_gopay_gptp-plus",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "plus+gopay开通GPTPLUS会员,已经比较稳定,部分技术支持QQ1114639355"
-  },
-  {
-    "repo": "bubblesslayyer-cmd/Awesome-GPT-Image-2-OpenAi",
+    "repo": "EvanZhouDev/openai-oauth",
     "branch": "main",
     "language": "TypeScript",
-    "description": "The Definitive GPT Image 2 Prompt Vault — Master OpenAI's next-gen model with curated prompts for pixel-perfect text, consistent characters, and professional-grade assets. Optimized for creators and developers."
+    "description": "Free OpenAI API access with your ChatGPT account."
   },
   {
-    "repo": "denoland/deno",
+    "repo": "google/leveldb",
     "branch": "main",
-    "language": "Rust",
-    "description": "A modern runtime for JavaScript and TypeScript."
+    "language": "C++",
+    "description": "LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values."
   },
   {
-    "repo": "cockroachdb/cockroach",
-    "branch": "master",
-    "language": "Go",
-    "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement."
-  },
-  {
-    "repo": "GainSec/AutoProber",
-    "branch": "main",
-    "language": "Python",
-    "description": "Hardware hacker’s flying probe automation stack for agent-driven   target discovery, microscope mapping, safety-monitored CNC motion, probe review, and   controlled pin probing."
-  },
-  {
-    "repo": "basketikun/chatgpt2api",
+    "repo": "Dhravya/webpull",
     "branch": "main",
     "language": "TypeScript",
     "description": ""
   },
   {
-    "repo": "cosmic-market/polymarket-copy-trading-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket copy trading Bot polymarket copy trading Bot polymarket copy trading Bot polymarket copy trading Bot polymarket copy trading Bot polymarket copy trading Bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrade"
+    "repo": "Alamofire/Alamofire",
+    "branch": "master",
+    "language": "Swift",
+    "description": "Elegant HTTP Networking in Swift"
   },
   {
-    "repo": "mnemox-ai/idea-reality-mcp",
+    "repo": "okturro/asr-rescore-bench",
     "branch": "main",
     "language": "Python",
-    "description": "MCP server that reality-checks your AI project idea against GitHub, Hacker News, npm, PyPI & Product Hunt. Returns a 0-100 reality signal."
+    "description": "Benchmark for LLM-based ASR n-best rescoring (ngram, neural-LM, MLM-PLL, LLM-prompt strategies)."
   },
   {
-    "repo": "zoontek/react-native-bootsplash",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "🚀 Show a splash screen during app startup. Hide it when you are ready."
-  },
-  {
-    "repo": "rachartier/tiny-cmdline.nvim",
+    "repo": "deltabarbershopofficial-cloud/Rocket_League_Auto-Aim___Speed_Hack",
     "branch": "main",
-    "language": "Lua",
-    "description": "A Neovim plugin that repositions the cmdline as a centered floating window, powered by Neovim's native ui2 system."
-  },
-  {
-    "repo": "L1v1ng0ffTh3L4N/EdgeSavedPasswordsDumper",
-    "branch": "main",
-    "language": "C#",
-    "description": "Security related proof of concepts"
-  },
-  {
-    "repo": "psf/requests-html",
-    "branch": "master",
     "language": "Python",
-    "description": "Pythonic HTML Parsing for Humans™"
+    "description": "Auto-aim, speed hack, and unlimited boost for Rocket League. Perfect shots, faster cars, and infinite boost. Dominate every match."
   },
   {
-    "repo": "sandeco/reversa",
+    "repo": "github/docs",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "The open-source repo for docs.github.com"
+  },
+  {
+    "repo": "buildpacks/pack",
+    "branch": "main",
+    "language": "Go",
+    "description": "CLI for building apps using Cloud Native Buildpacks"
+  },
+  {
+    "repo": "electron/electron",
+    "branch": "main",
+    "language": "C++",
+    "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS"
+  },
+  {
+    "repo": "gothic-remake/Gothic-1-Remake-Release",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "gothic 1 remake release date free download windows global launch times thq nordic alkimia interactive unreal engine 5 steam pc ps5 xbox series x s gameplay system requirements trailer pre order collectors edition official launch 2026"
+  },
+  {
+    "repo": "knative/eventing",
+    "branch": "main",
+    "language": "Go",
+    "description": "Event-driven application platform for Kubernetes"
+  },
+  {
+    "repo": "gohugoio/hugo",
+    "branch": "master",
+    "language": "Go",
+    "description": "The world’s fastest framework for building websites."
+  },
+  {
+    "repo": "PaddlePaddle/PaddleDetection",
+    "branch": "develop",
+    "language": "Python",
+    "description": "Object Detection toolkit based on PaddlePaddle. It supports object detection, instance segmentation, multiple object tracking and real-time multi-person keypoint detection."
+  },
+  {
+    "repo": "mgks/GitHubTree",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Transform legacy systems into executable specifications for AI coding agents"
+    "description": "Visualise any GitHub repository folder structure. Available as a web app, CLI tool, and node.js library."
+  },
+  {
+    "repo": "colinhacks/zod",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "TypeScript-first schema validation with static type inference"
   }
 ]
