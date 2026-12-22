@@ -1,146 +1,146 @@
 [
   {
-    "repo": "0xnyn/airship",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Figma like visual editor built for Claude Code, Codex and OpenCode"
+    "repo": "solana-labs/solana-program-library",
+    "branch": "master",
+    "language": "Rust",
+    "description": "A collection of Solana programs maintained by Solana Labs"
   },
   {
-    "repo": "LawmakerTreasure/deepseek-openclaw",
+    "repo": "gulelmatthews/Polymarket-Perpetual-Bot",
+    "branch": "main",
+    "language": "Python",
+    "description": "Polymarket trading bot for prediction markets — browse CLOB markets, watch the order book in the terminal, run edge detection, liquidity provision and cross-market arbitrage strategies with paper trading and risk limits. Educational open-source toolkit — not financial advice. Unofficial community project, not affiliated with Polymarket."
+  },
+  {
+    "repo": "OWASP/Amass",
+    "branch": "master",
+    "language": "Go",
+    "description": "In-depth attack surface mapping and asset discovery"
+  },
+  {
+    "repo": "matplotlib/matplotlib",
+    "branch": "main",
+    "language": "Python",
+    "description": "matplotlib: plotting with Python"
+  },
+  {
+    "repo": "bitwarden/clients",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Bitwarden client apps (web, browser extension, desktop, and cli)."
+  },
+  {
+    "repo": "Aidenybai/React-Scan",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Scan for React performance issues and eliminate slow renders in your app"
+  },
+  {
+    "repo": "ChainSafe/lodestar",
+    "branch": "stable",
+    "language": "TypeScript",
+    "description": "🌟 Ethereum Consensus client for the Zig and TypeScript ecosystem"
+  },
+  {
+    "repo": "k2-fsa/OmniVoice",
+    "branch": "master",
+    "language": "Python",
+    "description": "High-Quality Voice Cloning TTS for 600+ Languages"
+  },
+  {
+    "repo": "plausible/analytics",
+    "branch": "master",
+    "language": "Elixir",
+    "description": "Simple, open source, lightweight and privacy-friendly web analytics alternative to Google Analytics."
+  },
+  {
+    "repo": "nextui-org/nextui",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "🚀 Beautiful, fast and modern React UI library. (Previously NextUI)"
+  },
+  {
+    "repo": "traefik/traefik",
+    "branch": "master",
+    "language": "Go",
+    "description": "The Cloud Native Application Proxy"
+  },
+  {
+    "repo": "lukehinds/nono",
+    "branch": "main",
+    "language": "Rust",
+    "description": "OS-Level Isolation for AI Agents."
+  },
+  {
+    "repo": "Infatoshi/OpenSquirrel",
+    "branch": "main",
+    "language": "Rust",
+    "description": "For people who get distracted by agents. A native Rust/GPUI control plane for running Claude Code, Codex, Cursor, and OpenCode side by side — because if you're going to be squirrely, you might as well optimize for it."
+  },
+  {
+    "repo": "go-gitea/gitea",
+    "branch": "main",
+    "language": "Go",
+    "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD"
+  },
+  {
+    "repo": "golang-migrate/migrate",
+    "branch": "master",
+    "language": "Go",
+    "description": "Database migrations. CLI and Golang library."
+  },
+  {
+    "repo": "ZimoLiao/scholaraio",
+    "branch": "main",
+    "language": "Python",
+    "description": "Scholar All-In-One: AI agent-powered research terminal"
+  },
+  {
+    "repo": "standardnotes/app",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Think fearlessly with end-to-end encrypted notes and files. For issues, visit https://standardnotes.com/forum or https://standardnotes.com/help."
+  },
+  {
+    "repo": "depreciating/DoodleCloud",
+    "branch": "main",
+    "language": "Python",
+    "description": "Cloud Storage using Instagram."
+  },
+  {
+    "repo": "hxu296/tariff",
+    "branch": "main",
+    "language": "Python",
+    "description": "The official repository for tariff"
+  },
+  {
+    "repo": "tikv/tikv",
+    "branch": "master",
+    "language": "Rust",
+    "description": "Distributed transactional key-value database, originally created to complement TiDB"
+  },
+  {
+    "repo": "PsiACE/skills",
     "branch": "main",
     "language": "HTML",
-    "description": "OpenClaw for DeepSeek — a lightweight starter app for connecting DeepSeek models through OpenClaw with a clean UI and simple setup."
+    "description": "A small, shared skill library by builders, for builders."
   },
   {
-    "repo": "Iwanian/Iwana-Proxy",
-    "branch": "main",
-    "language": "Kotlin",
-    "description": "for telegram"
-  },
-  {
-    "repo": "MhmRdd/google-rkp-sw",
+    "repo": "juanceresa/sift-kg",
     "branch": "main",
     "language": "Python",
-    "description": ""
+    "description": "Turn any collection of documents into a knowledge graph. Domain-configurable entity extraction, human-in-the-loop dedup, and narrative generation — all from the CLI."
   },
   {
-    "repo": "777genius/claude-code-source-code-full",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Full source repository for Claude Code source code"
-  },
-  {
-    "repo": "hypnguyen1209/offensive-claude",
-    "branch": "main",
-    "language": "Shell",
-    "description": "Offensive security toolkit for Claude Code covering red team, exploit dev, AD attacks, EDR bypass, mobile pentest"
-  },
-  {
-    "repo": "TrueGunsmithFence/Hentaihunter",
-    "branch": "main",
-    "language": "Python",
-    "description": "Hentaihunter - How to steal your Doujinshi easily"
-  },
-  {
-    "repo": "large-performance-model/large-performance-model.github.io",
-    "branch": "main",
-    "language": "HTML",
-    "description": "LPM 1.0: Video-based Character Performance Model"
-  },
-  {
-    "repo": "ladybug-me/caelestia-dots-kde",
-    "branch": "main",
-    "language": "QML",
-    "description": "caelestia-dots ported to KDE plasma 6"
-  },
-  {
-    "repo": "hoquanghai/Auto-Create-Video",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "modelscope/Awesome-Vibe-Research",
-    "branch": "main",
-    "language": "Python",
-    "description": "An open, collaboratively-built repository for AI-assisted scientific research — collecting and curating agents, skills, workflows, tools, and best practices across the full research lifecycle. 面向 AI 辅助科研的开放共建仓库 收集和沉淀科研全流程中的 agents、skills、workflows、tools 与最佳实践"
-  },
-  {
-    "repo": "FieldofStrawberries/claude-code-fable-5-free-app",
-    "branch": "main",
+    "repo": "shanselman/openclaw-windows-hub",
+    "branch": "master",
     "language": "C#",
-    "description": "claude fable 5 free api ai chatbot anthropic model chat online web api github download desktop client  access premium account login trial alternative prompt generative text ui version beta assistant"
+    "description": "Windows companion suite for Moltbot - System Tray app, Shared library, and PowerToys Command Palette extension"
   },
   {
-    "repo": "PolyMomentum/polymarket-momentum-mispricing-bot",
+    "repo": "AmmarkoV/SAM3DBody-cpp",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Polymarket trading bot, Binance momentum bot, prediction market arbitrage, BTC fast market bot, Polymarket trading bot, Binance momentum bot, prediction market arbitrage, BTC fast market bot, Polymarket trading bot, Binance momentum bot, prediction market arbitrage, BTC fast market bot, Polymarket trading bot, Binance momentum bot"
-  },
-  {
-    "repo": "privatenumber/mac-ocr",
-    "branch": "develop",
-    "language": "Swift",
-    "description": "macOS CLI for OCR and searchable PDFs using Apple's Vision framework."
-  },
-  {
-    "repo": "alefinvest/polymarket-arbitrage-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket trading bot polymarket arbitrage bot polymarket arbitrage trading bot polymarket trading bot polymarket arbitrage bot polymarket arbitrage trading bot polymarket trading bot polymarket arbitrage bot polymarket arbitrage trading bot polymarket trading bot polymarket arbitrage bot polymarket arbitrage trading bot polymarket trading bot"
-  },
-  {
-    "repo": "wxtsky/byob",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Bring Your Own Browser — let your AI agent use the Chrome you already have open"
-  },
-  {
-    "repo": "gaspar-ds/Tomodachi-Living-The-Dream-PC",
-    "branch": "main",
-    "language": "C++",
-    "description": "Tomodachi Life Living The Dream PC Mii island life-sim social logic relationships behavior personality apartments dreams marriage concerts food clothing"
-  },
-  {
-    "repo": "omnigent-ai/omnigent",
-    "branch": "main",
-    "language": "Python",
-    "description": "A meta-harness for all your AI agents.  Omnigent provides a common layer over Claude Code, Codex, Pi, and the agents you write yourself: swap or combine harnesses without rewriting, keep them in check with policies and sandboxing, and collaborate in real time on the same live session, from any device."
-  },
-  {
-    "repo": "devdriveLLM/polymarket-copy-trading-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket copy trading bot v2 polymarket copy trading bot v2 polymarket copy trading bot v2 polymarket copy trading bot v2 polymarket copy trading bot v2 polymarket copy trading bot v2 polymarket copy trading bot v2 polymarket copy trading bot v2 polymarket copy trading bot v2"
-  },
-  {
-    "repo": "Vanquishervohonor25/Zapret-4.0",
-    "branch": "main",
-    "language": "Python",
-    "description": "Обход блокировок YouTube, Discord, Telegram и других сервисов на уровне сети - без VPN, без сторонних серверов, без потери скорости."
-  },
-  {
-    "repo": "scheidydude/codeindex",
-    "branch": "main",
-    "language": "Python",
-    "description": "Repo dependency analyzer with **blast-radius impact scoring** for AI-assisted development."
-  },
-  {
-    "repo": "NanoFlow-io/engram",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "🧠 Hybrid long-term memory plugin for OpenClaw agents — SQLite+FTS5 for structured facts, LanceDB for semantic recall"
-  },
-  {
-    "repo": "md0070/polymarket-trading-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot"
-  },
-  {
-    "repo": "TheTom/vllm-swift",
-    "branch": "main",
-    "language": "Python",
-    "description": "vLLM Metal plugin powered by mlx-swift — high-performance LLM inference on Apple Silicon"
+    "language": "C",
+    "description": "Real-time 3D full-body reconstruction from a single camera, Multiperson BVH output, Pure C++ runtime, ONNX + ggml, 70-joint skeleton with hands."
   }
 ]
