@@ -1,146 +1,146 @@
 [
   {
-    "repo": "ruc-datalab/EvoOntology",
-    "branch": "master",
-    "language": "Python",
-    "description": "EvoOntology: A Self-Evolving Ontology Layer for Data Agents ⚙️ EvoOntology插件为Claude Code/Codex 建立&进化本体层"
-  },
-  {
-    "repo": "GammaLabTechnologies/harmonist",
-    "branch": "main",
-    "language": "Python",
-    "description": "Portable AI agent orchestration with mechanical protocol enforcement. 186 agents, zero runtime dependencies."
-  },
-  {
-    "repo": "outsourc-e/hermes-workspace",
+    "repo": "0xnyn/airship",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Native web workspace for Hermes Agent — chat, terminal, memory, skills, inspector. Built for the Nous Research hackathon."
+    "description": "Figma like visual editor built for Claude Code, Codex and OpenCode"
   },
   {
-    "repo": "jdevalk/specification.website",
+    "repo": "LawmakerTreasure/deepseek-openclaw",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Website specification — HTML, accessibility, security, SEO, agent-readiness. Platform-agnostic, sourced, MIT."
+    "language": "HTML",
+    "description": "OpenClaw for DeepSeek — a lightweight starter app for connecting DeepSeek models through OpenClaw with a clean UI and simple setup."
   },
   {
-    "repo": "badlogic/jot",
+    "repo": "Iwanian/Iwana-Proxy",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "Minimal self-hosted markdown editor with inline comment threads"
+    "language": "Kotlin",
+    "description": "for telegram"
   },
   {
-    "repo": "yetone/voice-input-dist",
+    "repo": "MhmRdd/google-rkp-sw",
     "branch": "main",
-    "language": "Swift",
+    "language": "Python",
     "description": ""
   },
   {
-    "repo": "ziqihe10-droid/xuefeng-agent",
-    "branch": "master",
-    "language": "Python",
-    "description": "AI 高考志愿顾问 — 会追问、会分析、敢说真话"
+    "repo": "777genius/claude-code-source-code-full",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Full source repository for Claude Code source code"
   },
   {
-    "repo": "DoomVoss/BASpark",
+    "repo": "hypnguyen1209/offensive-claude",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Offensive security toolkit for Claude Code covering red team, exploit dev, AD attacks, EDR bypass, mobile pentest"
+  },
+  {
+    "repo": "TrueGunsmithFence/Hentaihunter",
+    "branch": "main",
+    "language": "Python",
+    "description": "Hentaihunter - How to steal your Doujinshi easily"
+  },
+  {
+    "repo": "large-performance-model/large-performance-model.github.io",
+    "branch": "main",
+    "language": "HTML",
+    "description": "LPM 1.0: Video-based Character Performance Model"
+  },
+  {
+    "repo": "ladybug-me/caelestia-dots-kde",
+    "branch": "main",
+    "language": "QML",
+    "description": "caelestia-dots ported to KDE plasma 6"
+  },
+  {
+    "repo": "hoquanghai/Auto-Create-Video",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "modelscope/Awesome-Vibe-Research",
+    "branch": "main",
+    "language": "Python",
+    "description": "An open, collaboratively-built repository for AI-assisted scientific research — collecting and curating agents, skills, workflows, tools, and best practices across the full research lifecycle. 面向 AI 辅助科研的开放共建仓库 收集和沉淀科研全流程中的 agents、skills、workflows、tools 与最佳实践"
+  },
+  {
+    "repo": "FieldofStrawberries/claude-code-fable-5-free-app",
     "branch": "main",
     "language": "C#",
-    "description": "基于 HTML5/Canvas 深度复刻《蔚蓝档案》UI 风格动效的 Windows 鼠标特效工具 || A Windows mouse effect tool reconstructing Blue Archive UI style using HTML5/Canvas"
+    "description": "claude fable 5 free api ai chatbot anthropic model chat online web api github download desktop client  access premium account login trial alternative prompt generative text ui version beta assistant"
   },
   {
-    "repo": "GalaxyGeneralRobotics/Humanoid-GPT",
+    "repo": "PolyMomentum/polymarket-momentum-mispricing-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Polymarket trading bot, Binance momentum bot, prediction market arbitrage, BTC fast market bot, Polymarket trading bot, Binance momentum bot, prediction market arbitrage, BTC fast market bot, Polymarket trading bot, Binance momentum bot, prediction market arbitrage, BTC fast market bot, Polymarket trading bot, Binance momentum bot"
+  },
+  {
+    "repo": "privatenumber/mac-ocr",
+    "branch": "develop",
+    "language": "Swift",
+    "description": "macOS CLI for OCR and searchable PDFs using Apple's Vision framework."
+  },
+  {
+    "repo": "alefinvest/polymarket-arbitrage-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "polymarket trading bot polymarket arbitrage bot polymarket arbitrage trading bot polymarket trading bot polymarket arbitrage bot polymarket arbitrage trading bot polymarket trading bot polymarket arbitrage bot polymarket arbitrage trading bot polymarket trading bot polymarket arbitrage bot polymarket arbitrage trading bot polymarket trading bot"
+  },
+  {
+    "repo": "wxtsky/byob",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Bring Your Own Browser — let your AI agent use the Chrome you already have open"
+  },
+  {
+    "repo": "gaspar-ds/Tomodachi-Living-The-Dream-PC",
+    "branch": "main",
+    "language": "C++",
+    "description": "Tomodachi Life Living The Dream PC Mii island life-sim social logic relationships behavior personality apartments dreams marriage concerts food clothing"
+  },
+  {
+    "repo": "omnigent-ai/omnigent",
     "branch": "main",
     "language": "Python",
-    "description": "[CVPR 2026] Humanoid-GPT: Scaling Data and Structure for Zero-Shot Motion Tracking"
+    "description": "A meta-harness for all your AI agents.  Omnigent provides a common layer over Claude Code, Codex, Pi, and the agents you write yourself: swap or combine harnesses without rewriting, keep them in check with policies and sandboxing, and collaborate in real time on the same live session, from any device."
   },
   {
-    "repo": "LarsenCundric/port-whisperer",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "A beautiful CLI tool to see what's running on your ports"
-  },
-  {
-    "repo": "LiteLLM-Labs/litellm-rust",
+    "repo": "devdriveLLM/polymarket-copy-trading-bot",
     "branch": "main",
     "language": "TypeScript",
-    "description": "A minimal Rust gateway built for coding agents (LiteLLM-Compatible)"
+    "description": "polymarket copy trading bot v2 polymarket copy trading bot v2 polymarket copy trading bot v2 polymarket copy trading bot v2 polymarket copy trading bot v2 polymarket copy trading bot v2 polymarket copy trading bot v2 polymarket copy trading bot v2 polymarket copy trading bot v2"
   },
   {
-    "repo": "VILA-Lab/FigMirror",
+    "repo": "Vanquishervohonor25/Zapret-4.0",
     "branch": "main",
     "language": "Python",
-    "description": "An Automated AI Agent Tool for Plotting Your Data in Any Paper's Figure Style."
+    "description": "Обход блокировок YouTube, Discord, Telegram и других сервисов на уровне сети - без VPN, без сторонних серверов, без потери скорости."
   },
   {
-    "repo": "afumu/openteam",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "A Chrome extension for orchestrating local AI-agent team workflows across web AI services."
-  },
-  {
-    "repo": "winsznx/theeleven",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Eleven autonomous AI agents open live football prop markets on X Layer — custom Uniswap v4 hook, gasless USDT0 staking."
-  },
-  {
-    "repo": "34306/FilzaJailedDS",
-    "branch": "main",
-    "language": "Objective-C",
-    "description": "Filza Jailed Darksword, support iOS 17.0-26.0.1. This repo open source the tweak inject into the Filza iPA (4.0.0 and back, 4.0.2 seems crash something)"
-  },
-  {
-    "repo": "Satomoit/LCE-Emerald-Launcher",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "lce emerald launcher minecraft legacy console edition pc download custom skins mods tauri neolegacy revelations 360 revived multiplayer windows 11"
-  },
-  {
-    "repo": "binghe1980/AI-Canvas",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Codex-integrated infinite canvas for AI image generation, annotation, and iterative editing."
-  },
-  {
-    "repo": "Gustavo1900/bevy-tokio-tasks",
-    "branch": "master",
-    "language": "Rust",
-    "description": ""
-  },
-  {
-    "repo": "Sendmux/sendmux-sdk",
-    "branch": "main",
-    "language": "PHP",
-    "description": ""
-  },
-  {
-    "repo": "frtghyujkiolsas-lab/ai-sdd",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "AI-SDD spec-driven MVP demo: from idea, PRD and prototype to frontend-backend integration, testing and delivery."
-  },
-  {
-    "repo": "jd-opensource/JoyAI-Image",
+    "repo": "scheidydude/codeindex",
     "branch": "main",
     "language": "Python",
-    "description": "JoyAI-Image is the unified multimodal foundation model for image understanding, text-to-image generation, and instruction-guided image editing."
+    "description": "Repo dependency analyzer with **blast-radius impact scoring** for AI-assisted development."
   },
   {
-    "repo": "cdppcorp/KESE-KIT",
-    "branch": "main",
-    "language": "Python",
-    "description": "KISA 주요정보통신기반시설 기술적 취약점 분석 평가방법 상세가이드 기반 Skills"
-  },
-  {
-    "repo": "romus204/tree-sitter-manager.nvim",
-    "branch": "main",
-    "language": "Tree-sitter Query",
-    "description": "A lightweight Tree-sitter parser manager for Neovim."
-  },
-  {
-    "repo": "m1heng/claude-plugin-weixin",
+    "repo": "NanoFlow-io/engram",
     "branch": "main",
     "language": "TypeScript",
-    "description": ""
+    "description": "🧠 Hybrid long-term memory plugin for OpenClaw agents — SQLite+FTS5 for structured facts, LanceDB for semantic recall"
+  },
+  {
+    "repo": "md0070/polymarket-trading-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot"
+  },
+  {
+    "repo": "TheTom/vllm-swift",
+    "branch": "main",
+    "language": "Python",
+    "description": "vLLM Metal plugin powered by mlx-swift — high-performance LLM inference on Apple Silicon"
   }
 ]
