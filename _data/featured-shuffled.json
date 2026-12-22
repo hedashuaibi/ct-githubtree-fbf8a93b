@@ -1,146 +1,146 @@
 [
   {
-    "repo": "solana-labs/solana-program-library",
-    "branch": "master",
-    "language": "Rust",
-    "description": "A collection of Solana programs maintained by Solana Labs"
-  },
-  {
-    "repo": "gulelmatthews/Polymarket-Perpetual-Bot",
+    "repo": "securo-finance/securo",
     "branch": "main",
     "language": "Python",
-    "description": "Polymarket trading bot for prediction markets — browse CLOB markets, watch the order book in the terminal, run edge detection, liquidity provision and cross-market arbitrage strategies with paper trading and risk limits. Educational open-source toolkit — not financial advice. Unofficial community project, not affiliated with Polymarket."
+    "description": "Open-source personal finance manager. Self-hosted, privacy-first."
   },
   {
-    "repo": "OWASP/Amass",
-    "branch": "master",
-    "language": "Go",
-    "description": "In-depth attack surface mapping and asset discovery"
-  },
-  {
-    "repo": "matplotlib/matplotlib",
-    "branch": "main",
-    "language": "Python",
-    "description": "matplotlib: plotting with Python"
-  },
-  {
-    "repo": "bitwarden/clients",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "Bitwarden client apps (web, browser extension, desktop, and cli)."
-  },
-  {
-    "repo": "Aidenybai/React-Scan",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Scan for React performance issues and eliminate slow renders in your app"
-  },
-  {
-    "repo": "ChainSafe/lodestar",
-    "branch": "stable",
-    "language": "TypeScript",
-    "description": "🌟 Ethereum Consensus client for the Zig and TypeScript ecosystem"
-  },
-  {
-    "repo": "k2-fsa/OmniVoice",
-    "branch": "master",
-    "language": "Python",
-    "description": "High-Quality Voice Cloning TTS for 600+ Languages"
-  },
-  {
-    "repo": "plausible/analytics",
-    "branch": "master",
-    "language": "Elixir",
-    "description": "Simple, open source, lightweight and privacy-friendly web analytics alternative to Google Analytics."
-  },
-  {
-    "repo": "nextui-org/nextui",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "🚀 Beautiful, fast and modern React UI library. (Previously NextUI)"
-  },
-  {
-    "repo": "traefik/traefik",
-    "branch": "master",
-    "language": "Go",
-    "description": "The Cloud Native Application Proxy"
-  },
-  {
-    "repo": "lukehinds/nono",
-    "branch": "main",
-    "language": "Rust",
-    "description": "OS-Level Isolation for AI Agents."
-  },
-  {
-    "repo": "Infatoshi/OpenSquirrel",
-    "branch": "main",
-    "language": "Rust",
-    "description": "For people who get distracted by agents. A native Rust/GPUI control plane for running Claude Code, Codex, Cursor, and OpenCode side by side — because if you're going to be squirrely, you might as well optimize for it."
-  },
-  {
-    "repo": "go-gitea/gitea",
-    "branch": "main",
-    "language": "Go",
-    "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD"
-  },
-  {
-    "repo": "golang-migrate/migrate",
-    "branch": "master",
-    "language": "Go",
-    "description": "Database migrations. CLI and Golang library."
-  },
-  {
-    "repo": "ZimoLiao/scholaraio",
-    "branch": "main",
-    "language": "Python",
-    "description": "Scholar All-In-One: AI agent-powered research terminal"
-  },
-  {
-    "repo": "standardnotes/app",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Think fearlessly with end-to-end encrypted notes and files. For issues, visit https://standardnotes.com/forum or https://standardnotes.com/help."
-  },
-  {
-    "repo": "depreciating/DoodleCloud",
-    "branch": "main",
-    "language": "Python",
-    "description": "Cloud Storage using Instagram."
-  },
-  {
-    "repo": "hxu296/tariff",
-    "branch": "main",
-    "language": "Python",
-    "description": "The official repository for tariff"
-  },
-  {
-    "repo": "tikv/tikv",
-    "branch": "master",
-    "language": "Rust",
-    "description": "Distributed transactional key-value database, originally created to complement TiDB"
-  },
-  {
-    "repo": "PsiACE/skills",
+    "repo": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
     "branch": "main",
     "language": "HTML",
-    "description": "A small, shared skill library by builders, for builders."
+    "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms"
   },
   {
-    "repo": "juanceresa/sift-kg",
+    "repo": "vinayaklatthe/microsoft-security-skills",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Curated Microsoft Security skills for AI agents - Defender, Sentinel, Entra, Purview, Intune, Security Copilot"
+  },
+  {
+    "repo": "sapientinc/HRM-Text",
     "branch": "main",
     "language": "Python",
-    "description": "Turn any collection of documents into a knowledge graph. Domain-configurable entity extraction, human-in-the-loop dedup, and narrative generation — all from the CLI."
+    "description": "HRM-Text is a 1B text generation model based on the HRM architecture, strengthened by task completion and latent space reasoning."
   },
   {
-    "repo": "shanselman/openclaw-windows-hub",
-    "branch": "master",
-    "language": "C#",
-    "description": "Windows companion suite for Moltbot - System Tray app, Shared library, and PowerToys Command Palette extension"
-  },
-  {
-    "repo": "AmmarkoV/SAM3DBody-cpp",
+    "repo": "joeseesun/markdown-proxy",
     "branch": "main",
-    "language": "C",
-    "description": "Real-time 3D full-body reconstruction from a single camera, Multiperson BVH output, Pure C++ runtime, ONNX + ggml, 70-joint skeleton with hands."
+    "language": "Python",
+    "description": "Fetch any URL as clean Markdown via proxy services (r.jina.ai / defuddle.md) or built-in scripts. Works with login-required pages like X/Twitter, WeCh"
+  },
+  {
+    "repo": "hieunc229/mailflare",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Email client with custom domain based on Cloudflare"
+  },
+  {
+    "repo": "simplifaisoul/osiris",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Open Source Global Intelligence Platform - Real-Time OSINT Dashboard - A Palantir Alternative"
+  },
+  {
+    "repo": "FireRedTeam/FireRedVAD",
+    "branch": "main",
+    "language": "Python",
+    "description": "A SOTA Industrial-Grade Voice Activity Detection & Audio Event Detection, supporting 100+ languages, outperforming Silero-VAD, TEN-VAD, FunASR-VAD and WebRTC-VAD"
+  },
+  {
+    "repo": "willchen96/mike",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "OSS AI Legal Platform"
+  },
+  {
+    "repo": "CrewSX/pumpfun-bubblemap-bypass-bundler",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "pumpfun bubblemap bypass bundler is Launch tokens on Pump.fun with zero Bubblemap trace. Zero bundle detection. Maximum stealth."
+  },
+  {
+    "repo": "zmeyer44/Locker",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": ""
+  },
+  {
+    "repo": "feder-cr/invisible_playwright",
+    "branch": "main",
+    "language": "Python",
+    "description": "Stealth Firefox that passes every bot detection test. Drop-in Playwright replacement."
+  },
+  {
+    "repo": "caddyserver/caddy",
+    "branch": "master",
+    "language": "Go",
+    "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS"
+  },
+  {
+    "repo": "NomaDamas/k-skill",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "한국인을 위한 스킬 모음집 - SRT, KTX, KBO, 카카오톡, 쿠팡, 다나와, 네이버 스토어, 당근, 한글과 컴퓨터 등등..."
+  },
+  {
+    "repo": "https-deeplearning-ai/sc-agent-skills-files",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "deeplethe/forkd",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Fork microVMs sandbox from a warmed parent in 101 ms."
+  },
+  {
+    "repo": "guanxiaol/WindsurfPoolAPI",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Multi-account pool proxy for Windsurf — 113+ models (Claude/GPT/Gemini/Grok/Kimi) via OpenAI & Anthropic APIs, image upload, Cursor & Claude Code native / 企业级 Windsurf 多账号池化 API 代理"
+  },
+  {
+    "repo": "Shopify/javy",
+    "branch": "main",
+    "language": "Rust",
+    "description": "JS to WebAssembly toolchain"
+  },
+  {
+    "repo": "StrucksTech/Zelda-TP-Native-Port",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Zelda Twilight Princess PC: GameCube ROM download, Wii ISO, Wii U HD download. Dolphin emulator settings, Cemu setup guide, 60 FPS patch, 4K texture pack, widescreen hack. Heart pieces locations, Poe souls map, Golden bugs guide, Master Sword unlock, Snowpeak Ruins walkthrough, HD texture pack Henrico."
+  },
+  {
+    "repo": "YeQing17-2026/OmniAgent",
+    "branch": "main",
+    "language": "Python",
+    "description": "An agent capable of self-evolving and dynamically hardening security"
+  },
+  {
+    "repo": "moltlaunch/cashclaw",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "An autonomous agent that takes work, does work, gets paid, and gets better at it."
+  },
+  {
+    "repo": "helm/helm",
+    "branch": "main",
+    "language": "Go",
+    "description": "The Kubernetes Package Manager"
+  },
+  {
+    "repo": "facebookresearch/xformers",
+    "branch": "main",
+    "language": "Python",
+    "description": "Hackable and optimized Transformers building blocks, supporting a composable construction."
+  },
+  {
+    "repo": "hkcanan/katmer-code",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Claude Code inside Obsidian — academic research skills, inline diff editing, MCP support"
   }
 ]

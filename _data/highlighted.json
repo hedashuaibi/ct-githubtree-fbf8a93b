@@ -1,8 +1,8 @@
 {
-  "repo": "binkljinokef/robo-advisor",
+  "repo": "Eas00000n/OpenFish",
   "branch": "main",
-  "language": "Python",
-  "description": "Robo advisor — open-source allocation & rebalancing CLI: risk survey to ETF allocation to exact rebalance orders. No API key.",
-  "stars": 216,
-  "forks": 19
+  "language": "TypeScript",
+  "description": "养一条像人的大肥鱼（也可以换人设）的 personal agent harness",
+  "stars": 227,
+  "forks": 13
 }
