@@ -1,8 +1,8 @@
 {
-  "repo": "GloriousEggroll/openbnet",
-  "branch": "main",
-  "language": "Rust",
-  "description": "Open source battle.net client for Linux. Not affiliated with Blizzard Ent.",
-  "stars": 236,
-  "forks": 14
+  "repo": "vharness/veriDSH",
+  "branch": "veriDSH",
+  "language": "TypeScript",
+  "description": "Formally Verified DeepSeek Harness",
+  "stars": 267,
+  "forks": 1
 }

@@ -1,146 +1,146 @@
 [
   {
-    "repo": "wquguru/shisei",
+    "repo": "realcodebear/saltline-fable-5.2",
     "branch": "main",
-    "language": "Python",
-    "description": "💃 Free CC0 mannequin pose reference library for AI image tools (Nano Banana, ChatGPT, ComfyUI, Midjourney) — 250+ poses × 5 angles in line art, names in ja/zh/en/ko"
-  },
-  {
-    "repo": "HaidarJbeily7/cargo-frisk",
-    "branch": "main",
-    "language": "Rust",
+    "language": "HTML",
     "description": ""
   },
   {
-    "repo": "xmarre/ComfyUI-Spectrum-MiniMax-H3",
+    "repo": "BuilderIO/mitosis",
     "branch": "main",
-    "language": "Python",
-    "description": "Spectrum-based acceleration for ComfyUI’s native MiniMax H3 audio-video model. Forecasts post-transformer features with Chebyshev ridge regression to skip selected transformer evaluations, with adaptive scheduling, sampler-aware safeguards, CPU/VRAM history storage, and native fallbacks."
+    "language": "TypeScript",
+    "description": "Write components once, run everywhere. Compiles to React, Vue, Qwik, Solid, Angular, Svelte, and more."
   },
   {
-    "repo": "wzchav/tokentab",
-    "branch": "main",
-    "language": "Python",
-    "description": "A CLI that reads Claude Code, Codex, and Gemini CLI session logs and works out how much they cost, by model, project, and day."
-  },
-  {
-    "repo": "GOROman/vibewatch",
+    "repo": "Juwluuu/Subnautica-2-Release",
     "branch": "main",
     "language": "C++",
-    "description": "A tactile M5Stack StopWatch controller for AI-assisted Vibe Coding"
+    "description": "Subnautica 2: Early Access release, Have Multiplayer 4-player co-op multiplayer, Planet Zazura exploration, DNA BioMod system, Tadpole modular submersible, new Leviathans list, CICADA crash site lore. Xbox Game Pass, Steam preload, base building blueprints, ocean currents, crafting recipes"
   },
   {
-    "repo": "yang13926151198-ai/AI-Photographer-Agent-ROCm",
-    "branch": "main",
-    "language": "Python",
-    "description": "Private local AI Photographer Agent on AMD Radeon and ROCm"
-  },
-  {
-    "repo": "blakeshao/p5-playground",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "A repository for p5-playground"
-  },
-  {
-    "repo": "charlie-chann/ai-agent-langgraph-main",
+    "repo": "diesel-rs/diesel",
     "branch": "master",
-    "language": "Python",
+    "language": "Rust",
+    "description": "A safe, extensible ORM and Query Builder for Rust"
+  },
+  {
+    "repo": "YGYOOO/WorldX",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "One sentence creates an AI-driven world — generate maps, characters, and watch stories emerge on their own. 一句话生成一个AI自主驱动的世界."
+  },
+  {
+    "repo": "get-Lucid/Lucid",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "An intelligence layer grounding autonomous agents in verified, real-time knowledge at scale."
+  },
+  {
+    "repo": "luolangaga/tubatool",
+    "branch": "master",
+    "language": "C#",
     "description": ""
   },
   {
-    "repo": "lanicer/cve-2026-41940-PoC",
-    "branch": "main",
-    "language": "Python",
-    "description": "A cPanel and WHM authentication bypassing tool"
-  },
-  {
-    "repo": "alexgreensh/anidoodle",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Hand-drawn art and animation, written as code. Illustrations, loops, stickers and scored films in nine styles, identical on every render."
-  },
-  {
-    "repo": "0xnyn/airship",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Figma like visual editor built for Claude Code, Codex and OpenCode"
-  },
-  {
-    "repo": "harrietbrooke/NEdge",
-    "branch": "main",
-    "language": "Python",
-    "description": "Edge-orchestrated, real-time NFTMesh platform enables decentralized, immutable, and dynamic digital asset management Suite."
-  },
-  {
-    "repo": "standardagents/ssh-clipboard",
+    "repo": "zed-industries/zed",
     "branch": "main",
     "language": "Rust",
-    "description": "Native encrypted clipboard sync over SSH for macOS and Linux"
+    "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter."
   },
   {
-    "repo": "rushiranpise/Shizuku-Next",
-    "branch": "master",
-    "language": "Kotlin",
-    "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process."
-  },
-  {
-    "repo": "FBddcz/embodied-jev",
+    "repo": "adithya-s-k/manim_skill",
     "branch": "main",
     "language": "Python",
-    "description": "EmbodiedJev: MuJoCo robot decision workbench with MiniCPM5-2B, Jev and compatible model APIs"
+    "description": "Agent skills for Manim to create 3Blue1Brown style animations."
   },
   {
-    "repo": "Inkloom-art/inkloom",
+    "repo": "acedef/SynthAPT",
+    "branch": "master",
+    "language": "Rust",
+    "description": "Generate malware with AI"
+  },
+  {
+    "repo": "vaneenige/monochrome-ui",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Accessible UI component library. Best performance out of the box. HTML first, React supported."
+  },
+  {
+    "repo": "perglervitek/Blox-Fruits-Dragon-Update-Auto-Farm-Script-2026-Elite",
+    "branch": "main",
+    "language": "Python",
+    "description": "Auto farm, ESP, and raid script for Blox Fruits Dragon Update 2026 – Elite edition. Level up, farm bosses, and dominate PvP with this undetected trainer."
+  },
+  {
+    "repo": "RasaHQ/rasa",
+    "branch": "main",
+    "language": "Python",
+    "description": "💬   Open source machine learning framework to automate text- and voice-based conversations: NLU, dialogue management, connect to Slack, Facebook, and more - Create chatbots and voice assistants"
+  },
+  {
+    "repo": "radix-ui/primitives",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos."
+  },
+  {
+    "repo": "tanaer/WindowsClear",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Windows C盘清理工具/C盘瘦身工具，还你Appdata的大量硬盘空间 | Windows System disk cleanup, returning a large amount of hard drive space from your Appdata"
+  },
+  {
+    "repo": "Market-Execution-Engine/Solana-Meteora-Bundler",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler"
+  },
+  {
+    "repo": "fimbox/html-in-canvas",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "HTML in Canvas — arrival.space"
+  },
+  {
+    "repo": "skydoves/android-testing-skills",
+    "branch": "main",
+    "language": "Shell",
+    "description": "⚡️ A set of skills for Android testing: Compose UI, AndroidX Test, JVM unit tests, and ADB."
+  },
+  {
+    "repo": "reduxjs/redux-toolkit",
     "branch": "master",
     "language": "TypeScript",
-    "description": "Specialised AI models for logo design — a brand-analysis model turns a business into constraints, typography and symbol models construct the mark, and a composition engine produces real lockups and clear-space rules. Early access open."
+    "description": "The official, opinionated, batteries-included toolset for efficient Redux development"
   },
   {
-    "repo": "flaqai/backlink_skills",
+    "repo": "tolibear/goalbuddy",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Supercharge Codex Goals"
+  },
+  {
+    "repo": "Dokhacgiakhoa/google-antigravity",
     "branch": "main",
     "language": "Python",
-    "description": "Awesome skills for submitting url to free websites. Get more backlinks for your website to get more traffic."
-  },
-  {
-    "repo": "canivibecodeit/canivibecodeit",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Find out which subscriptions are one prompt away from free. caniuse.com, but for replacing SaaS with one AI prompt."
-  },
-  {
-    "repo": "achrefelouafi/LinearAbiltyCastingThreeJS",
-    "branch": "main",
-    "language": "JavaScript",
     "description": ""
   },
   {
-    "repo": "fl25freedaw/FL-25.2.5",
-    "branch": "main",
-    "language": "C++",
-    "description": "FL 25.2.5 free download full DAW for Windows 10 and 11. Piano roll, Edison, Maximus, VST and VST3 support for beat making, mixing and mastering. FL 25 free all plugins edition, FL 25 vs 24, FL  themes,  fix, latest version download. Best music production software 2026. Download FL 25.2.5 setup free."
-  },
-  {
-    "repo": "alexan0618/zkky",
-    "branch": "main",
-    "language": "Python",
-    "description": "直卡开源"
-  },
-  {
-    "repo": "Chuloo/mural",
-    "branch": "main",
-    "language": "Swift",
-    "description": "The language app you eventually delete. A native iPhone companion for learning through conversation."
-  },
-  {
-    "repo": "BoardUI/boardui",
+    "repo": "Manavarya09/public-apis-live",
     "branch": "main",
     "language": "TypeScript",
-    "description": "React design system for agentic interfaces. Every free BoardUI component as source, with a working AI chat app on your own model key as the homepage."
+    "description": "Every public API in one place — aggregated, deduped, and auto-checked for reachability. Refreshed daily. npm + Claude plugin + live search."
   },
   {
-    "repo": "harrietbrooke/AgentFlow",
+    "repo": "olucasandrade/youjustneedpostgres",
     "branch": "main",
-    "language": "PHP",
-    "description": "Edge-optimized, containerized machine-learning-integrated workflows converge in a self-healing, autonomous AgentFlow core engine."
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "Zouuup/landrun",
+    "branch": "main",
+    "language": "Go",
+    "description": "Run any Linux process in a secure, unprivileged sandbox using Landlock. Think firejail, but lightweight, user-friendly, and baked into the kernel."
   }
 ]
