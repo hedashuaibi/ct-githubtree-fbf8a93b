@@ -1,8 +1,8 @@
 {
-  "repo": "Eas00000n/OpenFish",
+  "repo": "GloriousEggroll/openbnet",
   "branch": "main",
-  "language": "TypeScript",
-  "description": "养一条像人的大肥鱼（也可以换人设）的 personal agent harness",
-  "stars": 227,
-  "forks": 13
+  "language": "Rust",
+  "description": "Open source battle.net client for Linux. Not affiliated with Blizzard Ent.",
+  "stars": 236,
+  "forks": 14
 }

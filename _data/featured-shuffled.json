@@ -1,146 +1,146 @@
 [
   {
-    "repo": "securo-finance/securo",
+    "repo": "wquguru/shisei",
     "branch": "main",
     "language": "Python",
-    "description": "Open-source personal finance manager. Self-hosted, privacy-first."
+    "description": "💃 Free CC0 mannequin pose reference library for AI image tools (Nano Banana, ChatGPT, ComfyUI, Midjourney) — 250+ poses × 5 angles in line art, names in ja/zh/en/ko"
   },
   {
-    "repo": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+    "repo": "HaidarJbeily7/cargo-frisk",
     "branch": "main",
-    "language": "HTML",
-    "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms"
+    "language": "Rust",
+    "description": ""
   },
   {
-    "repo": "vinayaklatthe/microsoft-security-skills",
+    "repo": "xmarre/ComfyUI-Spectrum-MiniMax-H3",
+    "branch": "main",
+    "language": "Python",
+    "description": "Spectrum-based acceleration for ComfyUI’s native MiniMax H3 audio-video model. Forecasts post-transformer features with Chebyshev ridge regression to skip selected transformer evaluations, with adaptive scheduling, sampler-aware safeguards, CPU/VRAM history storage, and native fallbacks."
+  },
+  {
+    "repo": "wzchav/tokentab",
+    "branch": "main",
+    "language": "Python",
+    "description": "A CLI that reads Claude Code, Codex, and Gemini CLI session logs and works out how much they cost, by model, project, and day."
+  },
+  {
+    "repo": "GOROman/vibewatch",
+    "branch": "main",
+    "language": "C++",
+    "description": "A tactile M5Stack StopWatch controller for AI-assisted Vibe Coding"
+  },
+  {
+    "repo": "yang13926151198-ai/AI-Photographer-Agent-ROCm",
+    "branch": "main",
+    "language": "Python",
+    "description": "Private local AI Photographer Agent on AMD Radeon and ROCm"
+  },
+  {
+    "repo": "blakeshao/p5-playground",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Curated Microsoft Security skills for AI agents - Defender, Sentinel, Entra, Purview, Intune, Security Copilot"
+    "description": "A repository for p5-playground"
   },
   {
-    "repo": "sapientinc/HRM-Text",
+    "repo": "charlie-chann/ai-agent-langgraph-main",
+    "branch": "master",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "lanicer/cve-2026-41940-PoC",
     "branch": "main",
     "language": "Python",
-    "description": "HRM-Text is a 1B text generation model based on the HRM architecture, strengthened by task completion and latent space reasoning."
+    "description": "A cPanel and WHM authentication bypassing tool"
   },
   {
-    "repo": "joeseesun/markdown-proxy",
-    "branch": "main",
-    "language": "Python",
-    "description": "Fetch any URL as clean Markdown via proxy services (r.jina.ai / defuddle.md) or built-in scripts. Works with login-required pages like X/Twitter, WeCh"
-  },
-  {
-    "repo": "hieunc229/mailflare",
+    "repo": "alexgreensh/anidoodle",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Email client with custom domain based on Cloudflare"
+    "description": "Hand-drawn art and animation, written as code. Illustrations, loops, stickers and scored films in nine styles, identical on every render."
   },
   {
-    "repo": "simplifaisoul/osiris",
+    "repo": "0xnyn/airship",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Figma like visual editor built for Claude Code, Codex and OpenCode"
+  },
+  {
+    "repo": "harrietbrooke/NEdge",
+    "branch": "main",
+    "language": "Python",
+    "description": "Edge-orchestrated, real-time NFTMesh platform enables decentralized, immutable, and dynamic digital asset management Suite."
+  },
+  {
+    "repo": "standardagents/ssh-clipboard",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Native encrypted clipboard sync over SSH for macOS and Linux"
+  },
+  {
+    "repo": "rushiranpise/Shizuku-Next",
+    "branch": "master",
+    "language": "Kotlin",
+    "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process."
+  },
+  {
+    "repo": "FBddcz/embodied-jev",
+    "branch": "main",
+    "language": "Python",
+    "description": "EmbodiedJev: MuJoCo robot decision workbench with MiniCPM5-2B, Jev and compatible model APIs"
+  },
+  {
+    "repo": "Inkloom-art/inkloom",
     "branch": "master",
     "language": "TypeScript",
-    "description": "Open Source Global Intelligence Platform - Real-Time OSINT Dashboard - A Palantir Alternative"
+    "description": "Specialised AI models for logo design — a brand-analysis model turns a business into constraints, typography and symbol models construct the mark, and a composition engine produces real lockups and clear-space rules. Early access open."
   },
   {
-    "repo": "FireRedTeam/FireRedVAD",
+    "repo": "flaqai/backlink_skills",
     "branch": "main",
     "language": "Python",
-    "description": "A SOTA Industrial-Grade Voice Activity Detection & Audio Event Detection, supporting 100+ languages, outperforming Silero-VAD, TEN-VAD, FunASR-VAD and WebRTC-VAD"
+    "description": "Awesome skills for submitting url to free websites. Get more backlinks for your website to get more traffic."
   },
   {
-    "repo": "willchen96/mike",
+    "repo": "canivibecodeit/canivibecodeit",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "OSS AI Legal Platform"
+    "language": "JavaScript",
+    "description": "Find out which subscriptions are one prompt away from free. caniuse.com, but for replacing SaaS with one AI prompt."
   },
   {
-    "repo": "CrewSX/pumpfun-bubblemap-bypass-bundler",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "pumpfun bubblemap bypass bundler is Launch tokens on Pump.fun with zero Bubblemap trace. Zero bundle detection. Maximum stealth."
-  },
-  {
-    "repo": "zmeyer44/Locker",
+    "repo": "achrefelouafi/LinearAbiltyCastingThreeJS",
     "branch": "main",
     "language": "JavaScript",
     "description": ""
   },
   {
-    "repo": "feder-cr/invisible_playwright",
+    "repo": "fl25freedaw/FL-25.2.5",
+    "branch": "main",
+    "language": "C++",
+    "description": "FL 25.2.5 free download full DAW for Windows 10 and 11. Piano roll, Edison, Maximus, VST and VST3 support for beat making, mixing and mastering. FL 25 free all plugins edition, FL 25 vs 24, FL  themes,  fix, latest version download. Best music production software 2026. Download FL 25.2.5 setup free."
+  },
+  {
+    "repo": "alexan0618/zkky",
     "branch": "main",
     "language": "Python",
-    "description": "Stealth Firefox that passes every bot detection test. Drop-in Playwright replacement."
+    "description": "直卡开源"
   },
   {
-    "repo": "caddyserver/caddy",
-    "branch": "master",
-    "language": "Go",
-    "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS"
-  },
-  {
-    "repo": "NomaDamas/k-skill",
+    "repo": "Chuloo/mural",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "한국인을 위한 스킬 모음집 - SRT, KTX, KBO, 카카오톡, 쿠팡, 다나와, 네이버 스토어, 당근, 한글과 컴퓨터 등등..."
+    "language": "Swift",
+    "description": "The language app you eventually delete. A native iPhone companion for learning through conversation."
   },
   {
-    "repo": "https-deeplearning-ai/sc-agent-skills-files",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "deeplethe/forkd",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Fork microVMs sandbox from a warmed parent in 101 ms."
-  },
-  {
-    "repo": "guanxiaol/WindsurfPoolAPI",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Multi-account pool proxy for Windsurf — 113+ models (Claude/GPT/Gemini/Grok/Kimi) via OpenAI & Anthropic APIs, image upload, Cursor & Claude Code native / 企业级 Windsurf 多账号池化 API 代理"
-  },
-  {
-    "repo": "Shopify/javy",
-    "branch": "main",
-    "language": "Rust",
-    "description": "JS to WebAssembly toolchain"
-  },
-  {
-    "repo": "StrucksTech/Zelda-TP-Native-Port",
+    "repo": "BoardUI/boardui",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Zelda Twilight Princess PC: GameCube ROM download, Wii ISO, Wii U HD download. Dolphin emulator settings, Cemu setup guide, 60 FPS patch, 4K texture pack, widescreen hack. Heart pieces locations, Poe souls map, Golden bugs guide, Master Sword unlock, Snowpeak Ruins walkthrough, HD texture pack Henrico."
+    "description": "React design system for agentic interfaces. Every free BoardUI component as source, with a working AI chat app on your own model key as the homepage."
   },
   {
-    "repo": "YeQing17-2026/OmniAgent",
+    "repo": "harrietbrooke/AgentFlow",
     "branch": "main",
-    "language": "Python",
-    "description": "An agent capable of self-evolving and dynamically hardening security"
-  },
-  {
-    "repo": "moltlaunch/cashclaw",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "An autonomous agent that takes work, does work, gets paid, and gets better at it."
-  },
-  {
-    "repo": "helm/helm",
-    "branch": "main",
-    "language": "Go",
-    "description": "The Kubernetes Package Manager"
-  },
-  {
-    "repo": "facebookresearch/xformers",
-    "branch": "main",
-    "language": "Python",
-    "description": "Hackable and optimized Transformers building blocks, supporting a composable construction."
-  },
-  {
-    "repo": "hkcanan/katmer-code",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Claude Code inside Obsidian — academic research skills, inline diff editing, MCP support"
+    "language": "PHP",
+    "description": "Edge-optimized, containerized machine-learning-integrated workflows converge in a self-healing, autonomous AgentFlow core engine."
   }
 ]
