@@ -1,146 +1,146 @@
 [
   {
-    "repo": "realcodebear/saltline-fable-5.2",
+    "repo": "sii-research/tau-0-vla",
+    "branch": "main",
+    "language": "Python",
+    "description": "This repo is the official implementation of  τ0-VLA: a Hierarchical Robot Foundation Model with World-Model-Guided Test-Time Computation."
+  },
+  {
+    "repo": "openai/spinningup",
+    "branch": "master",
+    "language": "Python",
+    "description": "An educational resource to help anyone learn deep reinforcement learning."
+  },
+  {
+    "repo": "Ta0ing/claude-code_evil",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "cc完整版，含手册，编译等"
+  },
+  {
+    "repo": "wireshark/wireshark",
+    "branch": "master",
+    "language": "C",
+    "description": "Read-only mirror of Wireshark's Git repository at https://gitlab.com/wireshark/wireshark. ⚠️ GitHub won't let us disable pull requests. ⚠️ THEY WILL BE IGNORED HERE ⚠️ Upload them at GitLab instead."
+  },
+  {
+    "repo": "Krypto-Hashers-Community/polymarket-copytrading-bot-rust-sport-crypto",
+    "branch": "main",
+    "language": "Rust",
+    "description": "The ultimate Polymarket CopyTrading Bot in Rust. AI-powered Polymarket CopyTrading Bot for smarter trades. Self-hosted Polymarket CopyTrading Bot with dashboard. Real-time Polymarket CopyTrading Bot for top traders. Reliable Polymarket CopyTrading Bot for prediction markets. Fast Polymarket CopyTrading Bot. Try Polymarket CopyTrading Bot now."
+  },
+  {
+    "repo": "Guovin/IPTV-API",
+    "branch": "main",
+    "language": "Python",
+    "description": "⚡️IPTV直播源自动更新平台『🤖全自动采集、筛选、测速、生成🚀』：自定义获取频道；IPv4/IPv6；接口验效；推流；多平台支持；工作流、Docker、命令行、GUI多端部署 | IPTV live streaming source automatic update platform"
+  },
+  {
+    "repo": "nodemailer/nodemailer",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "✉️ Send e-mails with Node.JS – easy as cake!"
+  },
+  {
+    "repo": "UnrealXu/UnrealEngine5-Skills",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "glommer/codemogger",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Codemogger is a code indexing library and MCP server for AI coding agents"
+  },
+  {
+    "repo": "microsoft/TypeScript",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output."
+  },
+  {
+    "repo": "django/django",
+    "branch": "main",
+    "language": "Python",
+    "description": "The Web framework for perfectionists with deadlines."
+  },
+  {
+    "repo": "DegenSugarBoo/OpenBook",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Real-time Crypto Futures depth heatmap in Rust (egui/eframe) with live order flow and trade tape."
+  },
+  {
+    "repo": "owncloud/core",
+    "branch": "master",
+    "language": "PHP",
+    "description": ":cloud: ownCloud web server core (Files, DAV, etc.)"
+  },
+  {
+    "repo": "cft0808/edict",
     "branch": "main",
     "language": "HTML",
-    "description": ""
+    "description": "🏛️ 三省六部制 · OpenClaw Multi-Agent Orchestration System — 9 specialized AI agents with real-time dashboard, model config, and full audit trails"
   },
   {
-    "repo": "BuilderIO/mitosis",
+    "repo": "ImageMagick/ImageMagick",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Write components once, run everywhere. Compiles to React, Vue, Qwik, Solid, Angular, Svelte, and more."
+    "language": "C",
+    "description": "ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integration across platforms."
   },
   {
-    "repo": "Juwluuu/Subnautica-2-Release",
-    "branch": "main",
-    "language": "C++",
-    "description": "Subnautica 2: Early Access release, Have Multiplayer 4-player co-op multiplayer, Planet Zazura exploration, DNA BioMod system, Tadpole modular submersible, new Leviathans list, CICADA crash site lore. Xbox Game Pass, Steam preload, base building blueprints, ocean currents, crafting recipes"
-  },
-  {
-    "repo": "diesel-rs/diesel",
-    "branch": "master",
-    "language": "Rust",
-    "description": "A safe, extensible ORM and Query Builder for Rust"
-  },
-  {
-    "repo": "YGYOOO/WorldX",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "One sentence creates an AI-driven world — generate maps, characters, and watch stories emerge on their own. 一句话生成一个AI自主驱动的世界."
-  },
-  {
-    "repo": "get-Lucid/Lucid",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "An intelligence layer grounding autonomous agents in verified, real-time knowledge at scale."
-  },
-  {
-    "repo": "luolangaga/tubatool",
-    "branch": "master",
-    "language": "C#",
-    "description": ""
-  },
-  {
-    "repo": "zed-industries/zed",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter."
-  },
-  {
-    "repo": "adithya-s-k/manim_skill",
+    "repo": "EbookFoundation/free-programming-books",
     "branch": "main",
     "language": "Python",
-    "description": "Agent skills for Manim to create 3Blue1Brown style animations."
+    "description": ":books: Freely available programming books"
   },
   {
-    "repo": "acedef/SynthAPT",
-    "branch": "master",
-    "language": "Rust",
-    "description": "Generate malware with AI"
-  },
-  {
-    "repo": "vaneenige/monochrome-ui",
+    "repo": "microsoft/vscode",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Accessible UI component library. Best performance out of the box. HTML first, React supported."
+    "description": "Visual Studio Code"
   },
   {
-    "repo": "perglervitek/Blox-Fruits-Dragon-Update-Auto-Farm-Script-2026-Elite",
-    "branch": "main",
-    "language": "Python",
-    "description": "Auto farm, ESP, and raid script for Blox Fruits Dragon Update 2026 – Elite edition. Level up, farm bosses, and dominate PvP with this undetected trainer."
-  },
-  {
-    "repo": "RasaHQ/rasa",
-    "branch": "main",
-    "language": "Python",
-    "description": "💬   Open source machine learning framework to automate text- and voice-based conversations: NLU, dialogue management, connect to Slack, Facebook, and more - Create chatbots and voice assistants"
-  },
-  {
-    "repo": "radix-ui/primitives",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos."
-  },
-  {
-    "repo": "tanaer/WindowsClear",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Windows C盘清理工具/C盘瘦身工具，还你Appdata的大量硬盘空间 | Windows System disk cleanup, returning a large amount of hard drive space from your Appdata"
-  },
-  {
-    "repo": "Market-Execution-Engine/Solana-Meteora-Bundler",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler Meteora Bundler"
-  },
-  {
-    "repo": "fimbox/html-in-canvas",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "HTML in Canvas — arrival.space"
-  },
-  {
-    "repo": "skydoves/android-testing-skills",
+    "repo": "adamveld12/ghost",
     "branch": "main",
     "language": "Shell",
-    "description": "⚡️ A set of skills for Android testing: Compose UI, AndroidX Test, JVM unit tests, and ADB."
+    "description": "Git is the coding agent"
   },
   {
-    "repo": "reduxjs/redux-toolkit",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "The official, opinionated, batteries-included toolset for efficient Redux development"
-  },
-  {
-    "repo": "tolibear/goalbuddy",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Supercharge Codex Goals"
-  },
-  {
-    "repo": "Dokhacgiakhoa/google-antigravity",
+    "repo": "Jiangzy520/DreamleStockRadar",
     "branch": "main",
     "language": "Python",
-    "description": ""
+    "description": "A VNPY-based quant desktop platform with an AllTick-powered A-share realtime scanner and web dashboard"
   },
   {
-    "repo": "Manavarya09/public-apis-live",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Every public API in one place — aggregated, deduped, and auto-checked for reachability. Refreshed daily. npm + Claude plugin + live search."
+    "repo": "akitaonrails/FrankSherlock",
+    "branch": "master",
+    "language": "Rust",
+    "description": "Intelligent File Searcher that can search for descriptions in media files like photos, for example receipt from market of $42.00 using AI based classification"
   },
   {
-    "repo": "olucasandrade/youjustneedpostgres",
+    "repo": "axios/axios",
     "branch": "main",
-    "language": "TypeScript",
-    "description": ""
+    "language": "JavaScript",
+    "description": "Promise based HTTP client for the browser and node.js"
   },
   {
-    "repo": "Zouuup/landrun",
+    "repo": "cporter202/video-scraping-apis",
     "branch": "main",
-    "language": "Go",
-    "description": "Run any Linux process in a secure, unprivileged sandbox using Landlock. Think firejail, but lightweight, user-friendly, and baked into the kernel."
+    "language": "JavaScript",
+    "description": "A collection of APIs for scraping video metadata, engagement stats, and public video data across multiple platforms."
+  },
+  {
+    "repo": "krajekisbtc/PolymarketBTC15mAssistant",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Real-time Polymarket BTC 15m trading assistant for every trader! created by @krajekisbtc"
+  },
+  {
+    "repo": "google-deepmind/alphageometry",
+    "branch": "main",
+    "language": "Python",
+    "description": "Solving olympiad geometry without human demonstrations."
   }
 ]

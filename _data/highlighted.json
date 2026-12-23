@@ -1,8 +1,8 @@
 {
-  "repo": "vharness/veriDSH",
-  "branch": "veriDSH",
-  "language": "TypeScript",
-  "description": "Formally Verified DeepSeek Harness",
-  "stars": 267,
-  "forks": 1
+  "repo": "ShuaixinHuang/sculta-rattle",
+  "branch": "main",
+  "language": "Python",
+  "description": "Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts, edit models, and check mechanical assemblies for interference.",
+  "stars": 262,
+  "forks": 21
 }
