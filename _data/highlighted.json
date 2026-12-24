@@ -1,8 +1,8 @@
 {
-  "repo": "Bndrwe/andrewframes",
+  "repo": "casoukmilert/ponytail",
   "branch": "main",
-  "language": "Shell",
-  "description": "HyperFrames rewritten in 100% Rattle. Motion graphics from a text file, rendered by one small binary: Up to 77% faster than HyperFrames, no Chrome, no Node.",
-  "stars": 226,
-  "forks": 19
+  "language": "Python",
+  "description": "ponytail is an agent prompt and drop-in JavaScript skill that makes your AI agent think like the laziest senior dev in the room. Works with Claude Code and Codex.",
+  "stars": 221,
+  "forks": 8
 }
