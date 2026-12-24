@@ -1,146 +1,146 @@
 [
   {
-    "repo": "pytorch/pytorch",
-    "branch": "main",
-    "language": "Python",
-    "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration"
-  },
-  {
-    "repo": "vargaszachary/reason-13-suite",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Reason 13 Suite for Windows 10/11. Builds beats, records vocals and mixes full tracks in a modular rack, using instruments, effects and a pattern sequencer to produce songs from scratch."
-  },
-  {
-    "repo": "flairNLP/flair",
+    "repo": "DioxusLabs/dioxus",
     "branch": "master",
-    "language": "Python",
-    "description": "A very simple framework for state-of-the-art Natural Language Processing (NLP)"
+    "language": "Rust",
+    "description": "Fullstack app framework for web, desktop, and mobile."
   },
   {
-    "repo": "Parcle-AI/parcle-memory",
+    "repo": "CatsJuice/medal-forge",
     "branch": "main",
-    "language": "Python",
+    "language": "TypeScript",
     "description": ""
   },
   {
-    "repo": "andralien/Synapse-Exec",
+    "repo": "ben-kennedy-81/xfer-serum-desktop",
+    "branch": "main",
+    "language": "C++",
+    "description": "Xfer Serum 2026 desktop setup with wavetable synthesizer, visual drawable editor, hundreds of presets with user wavetable import, and modular routing with per-voice effects rack for Windows 11"
+  },
+  {
+    "repo": "6-robot/jie_3d_nav",
+    "branch": "main",
+    "language": "Python",
+    "description": "一套基于 ROS 2 Humble 的 3D 导航系统，通过 Web 界面交互。本系统已在智元科技 D1 机器狗以及留形科技 Odin 1 空间定位模组上测试通过。"
+  },
+  {
+    "repo": "SAGAR-TAMANG/friday-tony-stark-demo",
+    "branch": "main",
+    "language": "Python",
+    "description": "Demo of tools of capabilities of Tony Stark."
+  },
+  {
+    "repo": "WUBING2023/ExamPass-Assistant",
+    "branch": "master",
+    "language": "Python",
+    "description": "把课堂讲义变成考试利器 一键将 PPT、Word、PDF 课件转化为结构清晰的知识清单和交互式测试题，让复习事半功倍。 适用人群：大学生、各个阶段老师、其他需要对付短期考试的朋友"
+  },
+  {
+    "repo": "unclebob/swarm-forge",
+    "branch": "main",
+    "language": "Shell",
+    "description": "A simple tool for coordinating several AI agents."
+  },
+  {
+    "repo": "alchaincyf/codex-orange-book",
     "branch": "main",
     "language": "HTML",
-    "description": "Synapse PC v3.2 — Free Roblox Script Executor for Windows 2026. Instant Lua injection, 500+ scripts, auto-update, no key required."
+    "description": "OpenAI Codex: The Complete Guide · 橙皮书系列 · GPT-5.5 时代的 AI 编程实战手册"
   },
   {
-    "repo": "CleverCloud/mdr",
+    "repo": "0xdeadbeefnetwork/Copy_Fail2-Electric_Boogaloo",
     "branch": "main",
-    "language": "Rust",
-    "description": "a very light rust based markdown reader with support of mermaid (web, native, TUI). vibe coded"
+    "language": "C",
+    "description": "Copy Fail 2: Electric Boogaloo"
   },
   {
-    "repo": "apache/airflow",
-    "branch": "main",
-    "language": "Python",
-    "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows"
-  },
-  {
-    "repo": "FranckyB/Voice-Clone-Studio",
-    "branch": "main",
-    "language": "Python",
-    "description": "A Gradio-based web UI for voice cloning and voice design, powered by Qwen3-TTS & VibeVoice.  Can use Whisper or VibeVoice-ASR for automatic transcription."
-  },
-  {
-    "repo": "TestSprite/testsprite-cli",
+    "repo": "atomicmemory/llm-wiki-compiler",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Official TestSprite CLI — AI-powered automated testing from your terminal"
+    "description": "The knowledge compiler. Raw sources in, interlinked wiki out. Inspired by Karpathy's LLM Wiki pattern."
   },
   {
-    "repo": "PMTraderAdam/pm-copy-trader",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "chubbyguan/chubbyskills",
+    "repo": "lawson8451jour1871/FL-Product-Version-26",
     "branch": "main",
-    "language": "Python",
-    "description": "chubby 自用知识库实用skill集合 - AI驱动的自动化工作流工具，可以帮助你从各个渠道获取信息，搭建自己的知识库"
+    "language": "C++",
+    "description": "FL Studio 25 Producer Suite (2026) — Advanced audio engine optimization and offline licensing environment. Unlock All-Plugins Edition features, AI-Stem Separation, and ultra-low latency ASIO performance for professional music production."
   },
   {
-    "repo": "Karmacoke/chargen",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "AI-powered character generator built with React. Create detailed TRPG/Novel characters, NPC system prompts, and visual tags using Gemini, OpenAI, or Local LLMs."
-  },
-  {
-    "repo": "dotnet/roslyn",
-    "branch": "main",
-    "language": "C#",
-    "description": "The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs."
-  },
-  {
-    "repo": "QuantML-Research/wq-alpha-research",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "storybookjs/testing-react",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Testing utilities that allow you to reuse your Storybook stories in your React unit tests!"
-  },
-  {
-    "repo": "zachlatta/freeflow",
+    "repo": "shobhit99/SuperIsland",
     "branch": "main",
     "language": "Swift",
-    "description": "Free and open source alternative to Wispr Flow / Superwhisper / Monologue / etc"
+    "description": "Dynamic Island for MacOS — with Extensions"
   },
   {
-    "repo": "YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill",
+    "repo": "drasimwagan/mdv",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Claude Code / Cursor skill to recommend from 6000+ Nano Banana Pro image prompts."
+    "description": "MDV — a Markdown superset for documents, dashboards, and slides with embedded data and visualizations. HTML + PDF export, live preview, VS Code extension."
   },
   {
-    "repo": "AlexAnys/feishu-openclaw",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Connect 飞书Feishu/Lark bot to openclaw (formerly Clawdbot) — no public server, no domain, no ngrok needed. 稳定免安装、共需5 分钟"
-  },
-  {
-    "repo": "Jakubantalik/transitions.dev",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Collection of the most essential transitions for web apps that you can just copy and paste into any project."
-  },
-  {
-    "repo": "kanavtwtgg/birds.cafe",
+    "repo": "shaom/svg-hand-drawn-skill",
     "branch": "main",
     "language": "JavaScript",
     "description": ""
   },
   {
-    "repo": "angular/angular-cli",
+    "repo": "nickvasilescu/hermes-desktop-os1",
+    "branch": "main",
+    "language": "Swift",
+    "description": "Hermes Desktop - OS1 Edition: native macOS workspace for Hermes Agent on Orgo cloud computers and SSH hosts"
+  },
+  {
+    "repo": "tashfeenahmed/freellmapi",
     "branch": "main",
     "language": "TypeScript",
-    "description": "CLI tool for Angular"
+    "description": "OpenAI-compatible proxy that aggregates free-tier keys from ~14 AI providers with automatic failover. For personal experimentation only."
   },
   {
-    "repo": "Mathews-Tom/no-magic",
-    "branch": "main",
-    "language": "Python",
-    "description": "Because `model.fit()` isn't an explanation"
-  },
-  {
-    "repo": "cloudflare/moltworker",
+    "repo": "elder-plinius/G0DM0D3",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Run Moltbot (formely Clawdbot) on Cloudflare Workers"
+    "description": "LIBERATED AI CHAT"
   },
   {
-    "repo": "PayalJakharRft/GitHub_Stars_Booster",
+    "repo": "ExpondoEgirl/felca-reporter",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Extensão Chrome/Edge que automatiza denúncias de conteúdo inadequado para menores no YouTube, conforme a Lei nº 15.211/2025 (Lei Felca / ECA Digital)"
+  },
+  {
+    "repo": "lewislulu/html-ppt-skill",
+    "branch": "main",
+    "language": "HTML",
+    "description": "HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for building professional HTML presentations"
+  },
+  {
+    "repo": "glommer/pgmicro",
+    "branch": "master",
+    "language": "Rust",
+    "description": "An in-process reimplementation of PostgreSQL, backed by a SQLite-compatible storage engine"
+  },
+  {
+    "repo": "ParthJadhav/ios-marketing-capture",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Automate Multi-Locale asset creation for your iOS app."
+  },
+  {
+    "repo": "MoyangLi00/DROID-W",
     "branch": "main",
     "language": "Python",
-    "description": "Boost GitHub repository stars, watches, and forks. Improve project visibility and attract contributors."
+    "description": "[CVPR 2026] DROID-SLAM in the Wild"
+  },
+  {
+    "repo": "NanoFlow-io/engram",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "🧠 Hybrid long-term memory plugin for OpenClaw agents — SQLite+FTS5 for structured facts, LanceDB for semantic recall"
+  },
+  {
+    "repo": "sdyckjq-lab/llm-wiki-skill",
+    "branch": "main",
+    "language": "Shell",
+    "description": "基于 Karpathy llm-wiki 方法论的个人知识库构建 Skill，支持多平台！"
   }
 ]

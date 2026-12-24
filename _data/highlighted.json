@@ -1,8 +1,8 @@
 {
-  "repo": "ESP-DECT/esp-dect",
+  "repo": "Bndrwe/andrewframes",
   "branch": "main",
-  "language": "C",
-  "description": "A featured project on GitHubTree.",
-  "stars": 218,
-  "forks": 18
+  "language": "Shell",
+  "description": "HyperFrames rewritten in 100% Rattle. Motion graphics from a text file, rendered by one small binary: Up to 77% faster than HyperFrames, no Chrome, no Node.",
+  "stars": 226,
+  "forks": 19
 }
