@@ -1,146 +1,146 @@
 [
   {
-    "repo": "sii-research/tau-0-vla",
+    "repo": "pytorch/pytorch",
     "branch": "main",
     "language": "Python",
-    "description": "This repo is the official implementation of  τ0-VLA: a Hierarchical Robot Foundation Model with World-Model-Guided Test-Time Computation."
+    "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration"
   },
   {
-    "repo": "openai/spinningup",
-    "branch": "master",
-    "language": "Python",
-    "description": "An educational resource to help anyone learn deep reinforcement learning."
-  },
-  {
-    "repo": "Ta0ing/claude-code_evil",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "cc完整版，含手册，编译等"
-  },
-  {
-    "repo": "wireshark/wireshark",
-    "branch": "master",
-    "language": "C",
-    "description": "Read-only mirror of Wireshark's Git repository at https://gitlab.com/wireshark/wireshark. ⚠️ GitHub won't let us disable pull requests. ⚠️ THEY WILL BE IGNORED HERE ⚠️ Upload them at GitLab instead."
-  },
-  {
-    "repo": "Krypto-Hashers-Community/polymarket-copytrading-bot-rust-sport-crypto",
+    "repo": "vargaszachary/reason-13-suite",
     "branch": "main",
     "language": "Rust",
-    "description": "The ultimate Polymarket CopyTrading Bot in Rust. AI-powered Polymarket CopyTrading Bot for smarter trades. Self-hosted Polymarket CopyTrading Bot with dashboard. Real-time Polymarket CopyTrading Bot for top traders. Reliable Polymarket CopyTrading Bot for prediction markets. Fast Polymarket CopyTrading Bot. Try Polymarket CopyTrading Bot now."
+    "description": "Reason 13 Suite for Windows 10/11. Builds beats, records vocals and mixes full tracks in a modular rack, using instruments, effects and a pattern sequencer to produce songs from scratch."
   },
   {
-    "repo": "Guovin/IPTV-API",
-    "branch": "main",
-    "language": "Python",
-    "description": "⚡️IPTV直播源自动更新平台『🤖全自动采集、筛选、测速、生成🚀』：自定义获取频道；IPv4/IPv6；接口验效；推流；多平台支持；工作流、Docker、命令行、GUI多端部署 | IPTV live streaming source automatic update platform"
-  },
-  {
-    "repo": "nodemailer/nodemailer",
+    "repo": "flairNLP/flair",
     "branch": "master",
-    "language": "JavaScript",
-    "description": "✉️ Send e-mails with Node.JS – easy as cake!"
+    "language": "Python",
+    "description": "A very simple framework for state-of-the-art Natural Language Processing (NLP)"
   },
   {
-    "repo": "UnrealXu/UnrealEngine5-Skills",
+    "repo": "Parcle-AI/parcle-memory",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "glommer/codemogger",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Codemogger is a code indexing library and MCP server for AI coding agents"
-  },
-  {
-    "repo": "microsoft/TypeScript",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output."
-  },
-  {
-    "repo": "django/django",
-    "branch": "main",
-    "language": "Python",
-    "description": "The Web framework for perfectionists with deadlines."
-  },
-  {
-    "repo": "DegenSugarBoo/OpenBook",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Real-time Crypto Futures depth heatmap in Rust (egui/eframe) with live order flow and trade tape."
-  },
-  {
-    "repo": "owncloud/core",
-    "branch": "master",
-    "language": "PHP",
-    "description": ":cloud: ownCloud web server core (Files, DAV, etc.)"
-  },
-  {
-    "repo": "cft0808/edict",
+    "repo": "andralien/Synapse-Exec",
     "branch": "main",
     "language": "HTML",
-    "description": "🏛️ 三省六部制 · OpenClaw Multi-Agent Orchestration System — 9 specialized AI agents with real-time dashboard, model config, and full audit trails"
+    "description": "Synapse PC v3.2 — Free Roblox Script Executor for Windows 2026. Instant Lua injection, 500+ scripts, auto-update, no key required."
   },
   {
-    "repo": "ImageMagick/ImageMagick",
+    "repo": "CleverCloud/mdr",
     "branch": "main",
-    "language": "C",
-    "description": "ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integration across platforms."
+    "language": "Rust",
+    "description": "a very light rust based markdown reader with support of mermaid (web, native, TUI). vibe coded"
   },
   {
-    "repo": "EbookFoundation/free-programming-books",
+    "repo": "apache/airflow",
     "branch": "main",
     "language": "Python",
-    "description": ":books: Freely available programming books"
+    "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows"
   },
   {
-    "repo": "microsoft/vscode",
+    "repo": "FranckyB/Voice-Clone-Studio",
+    "branch": "main",
+    "language": "Python",
+    "description": "A Gradio-based web UI for voice cloning and voice design, powered by Qwen3-TTS & VibeVoice.  Can use Whisper or VibeVoice-ASR for automatic transcription."
+  },
+  {
+    "repo": "TestSprite/testsprite-cli",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Visual Studio Code"
+    "description": "Official TestSprite CLI — AI-powered automated testing from your terminal"
   },
   {
-    "repo": "adamveld12/ghost",
-    "branch": "main",
-    "language": "Shell",
-    "description": "Git is the coding agent"
-  },
-  {
-    "repo": "Jiangzy520/DreamleStockRadar",
-    "branch": "main",
-    "language": "Python",
-    "description": "A VNPY-based quant desktop platform with an AllTick-powered A-share realtime scanner and web dashboard"
-  },
-  {
-    "repo": "akitaonrails/FrankSherlock",
+    "repo": "PMTraderAdam/pm-copy-trader",
     "branch": "master",
-    "language": "Rust",
-    "description": "Intelligent File Searcher that can search for descriptions in media files like photos, for example receipt from market of $42.00 using AI based classification"
+    "language": "TypeScript",
+    "description": ""
   },
   {
-    "repo": "axios/axios",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Promise based HTTP client for the browser and node.js"
-  },
-  {
-    "repo": "cporter202/video-scraping-apis",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "A collection of APIs for scraping video metadata, engagement stats, and public video data across multiple platforms."
-  },
-  {
-    "repo": "krajekisbtc/PolymarketBTC15mAssistant",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Real-time Polymarket BTC 15m trading assistant for every trader! created by @krajekisbtc"
-  },
-  {
-    "repo": "google-deepmind/alphageometry",
+    "repo": "chubbyguan/chubbyskills",
     "branch": "main",
     "language": "Python",
-    "description": "Solving olympiad geometry without human demonstrations."
+    "description": "chubby 自用知识库实用skill集合 - AI驱动的自动化工作流工具，可以帮助你从各个渠道获取信息，搭建自己的知识库"
+  },
+  {
+    "repo": "Karmacoke/chargen",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "AI-powered character generator built with React. Create detailed TRPG/Novel characters, NPC system prompts, and visual tags using Gemini, OpenAI, or Local LLMs."
+  },
+  {
+    "repo": "dotnet/roslyn",
+    "branch": "main",
+    "language": "C#",
+    "description": "The Roslyn .NET compiler provides C# and Visual Basic languages with rich code analysis APIs."
+  },
+  {
+    "repo": "QuantML-Research/wq-alpha-research",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "storybookjs/testing-react",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Testing utilities that allow you to reuse your Storybook stories in your React unit tests!"
+  },
+  {
+    "repo": "zachlatta/freeflow",
+    "branch": "main",
+    "language": "Swift",
+    "description": "Free and open source alternative to Wispr Flow / Superwhisper / Monologue / etc"
+  },
+  {
+    "repo": "YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Claude Code / Cursor skill to recommend from 6000+ Nano Banana Pro image prompts."
+  },
+  {
+    "repo": "AlexAnys/feishu-openclaw",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Connect 飞书Feishu/Lark bot to openclaw (formerly Clawdbot) — no public server, no domain, no ngrok needed. 稳定免安装、共需5 分钟"
+  },
+  {
+    "repo": "Jakubantalik/transitions.dev",
+    "branch": "main",
+    "language": "HTML",
+    "description": "Collection of the most essential transitions for web apps that you can just copy and paste into any project."
+  },
+  {
+    "repo": "kanavtwtgg/birds.cafe",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": ""
+  },
+  {
+    "repo": "angular/angular-cli",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "CLI tool for Angular"
+  },
+  {
+    "repo": "Mathews-Tom/no-magic",
+    "branch": "main",
+    "language": "Python",
+    "description": "Because `model.fit()` isn't an explanation"
+  },
+  {
+    "repo": "cloudflare/moltworker",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Run Moltbot (formely Clawdbot) on Cloudflare Workers"
+  },
+  {
+    "repo": "PayalJakharRft/GitHub_Stars_Booster",
+    "branch": "main",
+    "language": "Python",
+    "description": "Boost GitHub repository stars, watches, and forks. Improve project visibility and attract contributors."
   }
 ]
