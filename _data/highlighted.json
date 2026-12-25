@@ -1,8 +1,8 @@
 {
-  "repo": "casoukmilert/ponytail",
+  "repo": "mergedataold/synapse-audio-dune-4",
   "branch": "main",
-  "language": "Python",
-  "description": "ponytail is an agent prompt and drop-in JavaScript skill that makes your AI agent think like the laziest senior dev in the room. Works with Claude Code and Codex.",
-  "stars": 221,
-  "forks": 8
+  "language": "Rust",
+  "description": "Synthesizes wavetable and virtual analog tones with dual-layer oscillators and modulation matrices in the Windows synthesizer Synapse Audio Dune 4.",
+  "stars": 242,
+  "forks": 0
 }
