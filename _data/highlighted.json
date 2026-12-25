@@ -1,8 +1,8 @@
 {
-  "repo": "mergedataold/synapse-audio-dune-4",
+  "repo": "disoto78/deepseek-cli",
   "branch": "main",
   "language": "Rust",
-  "description": "Synthesizes wavetable and virtual analog tones with dual-layer oscillators and modulation matrices in the Windows synthesizer Synapse Audio Dune 4.",
-  "stars": 242,
+  "description": "Deepseek CLI is a command-line client that sends prompts to the DeepSeek API and prints the model responses directly in your terminal.",
+  "stars": 263,
   "forks": 0
 }
