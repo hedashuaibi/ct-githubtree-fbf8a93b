@@ -1,146 +1,146 @@
 [
   {
-    "repo": "blitzdotdev/blitzos",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "BlitzOS allows cloud agents to boot already knowing your work, and keep working with your laptop closed"
-  },
-  {
-    "repo": "melloworchid8rr6g/TG-Polymarket-bot",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Telegram bot that catches Polymarket whale trades in real time and lets you copy them in one tap — plus a free public alerts channel."
-  },
-  {
-    "repo": "ignatobarez/Jailbreak_-_Auto-Robbery___Teleport",
+    "repo": "Shadow-Weave/HMS",
     "branch": "main",
     "language": "Python",
-    "description": "Auto-robbery and teleport for Jailbreak, the classic prison escape game with 7.9 billion visits[reference:25]. Automatically rob stores, escape prison, and earn millions."
-  },
-  {
-    "repo": "dzhng/skills",
-    "branch": "main",
-    "language": "JavaScript",
     "description": ""
   },
   {
-    "repo": "jtr21300/MAGIX-Music-Maker-Quickstart",
+    "repo": "Ansub/wiki-os",
     "branch": "main",
-    "language": "HTML",
-    "description": "Best MAGIX Music Maker Premium Setup 2026 AI Music Production Suite"
+    "language": "TypeScript",
+    "description": "Open-source web app for search, browsing, graphs, and local knowledge exploration."
   },
   {
-    "repo": "xeriussssss/Flee_the_Facility_-_Auto-Escape___Speed_Hack",
+    "repo": "AssemblyScript/assemblyscript",
+    "branch": "main",
+    "language": "WebAssembly",
+    "description": "A TypeScript-like language for WebAssembly."
+  },
+  {
+    "repo": "encode/starlette",
+    "branch": "master",
+    "language": "Python",
+    "description": "The little ASGI framework that shines. 🌟"
+  },
+  {
+    "repo": "great-expectations/great_expectations",
+    "branch": "develop",
+    "language": "Python",
+    "description": "Always know what to expect from your data."
+  },
+  {
+    "repo": "rccyx/thyx",
+    "branch": "main",
+    "language": "QML",
+    "description": "Exquisite SDDM greeter for Linux (highly customizable theming, already ships with 5 presets + atomic install/uninstall)"
+  },
+  {
+    "repo": "pypa/packaging",
     "branch": "main",
     "language": "Python",
-    "description": "Auto-escape and speed hack for Flee the Facility, the horror survival game with 5.6 billion visits[reference:29]. Escape the beast, hack computers, and survive every round."
+    "description": "Core utilities for Python packages"
   },
   {
-    "repo": "x86rc/unthemidator",
-    "branch": "master",
+    "repo": "gaspar-ds/Tomodachi-Living-The-Dream-PC",
+    "branch": "main",
     "language": "C++",
-    "description": "An automated Themida / Code Virtualizer / WinLicense (v3.0-v4) unpacker and dump fixer tool"
+    "description": "Tomodachi Life Living The Dream PC Mii island life-sim social logic relationships behavior personality apartments dreams marriage concerts food clothing"
   },
   {
-    "repo": "kishorekarthck/Discord_Server_Backup___Archive_Tool",
-    "branch": "main",
-    "language": "Python",
-    "description": "Backup entire Discord servers: save channels, messages, files, and member list. Archive your community data securely."
-  },
-  {
-    "repo": "Zahid275/Clair_Obscur__Expedition_33_Trainer",
-    "branch": "main",
-    "language": "Python",
-    "description": "Unlimited health, mana, and resources for Clair Obscur: Expedition 33. God mode, infinite items, and max experience. Dominate the turn-based battles."
-  },
-  {
-    "repo": "Asilcanasil/Hent-AI-Synthesis-Engine",
-    "branch": "main",
-    "language": "HTML",
-    "description": "2026 Ultimate Creative AI Image Generation Toolkit for Artists"
-  },
-  {
-    "repo": "hadiaimran1090/Duplicate_File_Cleaner",
-    "branch": "main",
-    "language": "Python",
-    "description": "Find and remove duplicate files by content, name, or size. Free up disk space efficiently."
-  },
-  {
-    "repo": "Tonnyspiel/Easy_Backup_Scheduler",
-    "branch": "main",
-    "language": "Python",
-    "description": "Schedule automatic backups of folders to external drives, network shares, or cloud. Simple interface with multiple profiles."
-  },
-  {
-    "repo": "waruna834/API_Client___Tester",
-    "branch": "main",
-    "language": "Python",
-    "description": "Complete API testing tool for REST, GraphQL, and WebSocket. Send requests, inspect responses, and save collections. Similar to Postman but lightweight."
-  },
-  {
-    "repo": "UGELSbba/File_Type_Detective",
-    "branch": "main",
-    "language": "Python",
-    "description": "Identify file types by analyzing their signatures (magic bytes). Useful for unknown or corrupted files. Show extension and MIME type."
-  },
-  {
-    "repo": "Mayuqi-crypto/HowToGetAlongWithGirls",
+    "repo": "ziglang/zig",
     "branch": "master",
-    "language": "Shell",
-    "description": "Dating coach skills and references"
+    "language": "Zig",
+    "description": "Moved to Codeberg"
   },
   {
-    "repo": "shivaansh0610-LUFFY/Group_Policy_Editor__GUI_",
+    "repo": "huggingface/peft",
     "branch": "main",
     "language": "Python",
-    "description": "Graphical interface for Windows Group Policy settings. Easily enable/disable policies without digging through the registry. Great for system admins."
+    "description": "🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning."
   },
   {
-    "repo": "rafaelmateo123/Arena-of-Autonomous-Threads",
+    "repo": "ForgetMeAI/FreeDeepseekAPI",
     "branch": "main",
-    "language": "HTML",
-    "description": "Top AI Agent Simulator: Build a Local Reddit Forum for LLM Testing 2026"
+    "language": "JavaScript",
+    "description": "Локальный API-прокси для DeepSeek Web Chat с поддержкой OpenAI/Anthropic API, streaming, tool calling, Responses API и Open WebUI"
   },
   {
-    "repo": "DEsu2111/File_Diff___Merge_Tool",
+    "repo": "marshmallow-code/apispec",
+    "branch": "dev",
+    "language": "Python",
+    "description": "A pluggable API specification generator. Currently supports the OpenAPI Specification (f.k.a. the Swagger specification).."
+  },
+  {
+    "repo": "veryyoldman/undress-ai-image-video-generator",
     "branch": "main",
     "language": "Python",
-    "description": "Compare two files or folders and merge differences. See side-by-side diff, highlight changes, and merge selectively. Useful for code reviews and sync."
+    "description": "AI tool for generating uncensored images and videos"
   },
   {
-    "repo": "Oft3r/agentic-trading-desk",
+    "repo": "gsd-build/gsd-2",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "A powerful meta-prompting, context engineering and spec-driven development system that enables agents to work for long periods of time autonomously without losing track of the big picture"
+  },
+  {
+    "repo": "OpusDelta/opusdelta",
     "branch": "main",
     "language": "Python",
-    "description": "AI-assisted trading desk for short-term technical analysis on stocks & ETFs via Robinhood MCP. Deterministic Python engines score each asset on a three-pillar framework (Trend · Momentum · Macro-Sentiment) using EMA, RSI, MACD, TRIX & Bollinger Bands. The AI fetches data; the scripts compute; the human approves every order."
+    "description": "The first expression of machine emotion, a living delta of perpetual evolution."
   },
   {
-    "repo": "Amr-Yasser-7/Video_Downloader___Converter",
+    "repo": "tradesdontlie/tradingview-mcp",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "AI-assisted TradingView chart analysis — connect Claude Code to your TradingView Desktop for personal workflow automation"
+  },
+  {
+    "repo": "actions/runner-images",
+    "branch": "main",
+    "language": "PowerShell",
+    "description": "GitHub Actions runner images"
+  },
+  {
+    "repo": "stormzhang/token-tracker",
+    "branch": "master",
+    "language": "Python",
+    "description": "Track token usage across local AI agents (Claude Code, Codex) — CLI dashboard with cost analysis, rate limit monitoring, and session tracking"
+  },
+  {
+    "repo": "gordonmurray/firnflow",
+    "branch": "main",
+    "language": "Rust",
+    "description": "The cost efficiency of S3 with the speed of local RAM. A multi-tenant vector and full-text search engine featuring a tiered RAM → NVMe → S3 architecture for microsecond latency on   top of object storage"
+  },
+  {
+    "repo": "jesseduffield/lazydocker",
+    "branch": "master",
+    "language": "Go",
+    "description": "The lazier way to manage everything docker"
+  },
+  {
+    "repo": "Mbovu222/League_of_Legends_Skillshot_Dodger",
     "branch": "main",
     "language": "Python",
-    "description": "Download videos from YouTube, Vimeo, and convert formats. Download videos, change video format, batch download, and extract audio. Save any video."
+    "description": "AI dodger and last-hit assistant for LoL (undetected by Vanguard). Auto-dodge skillshots, perfect CS, reveal fog, and execute combos. Works in all game modes."
   },
   {
-    "repo": "xsser/codex-jailbreak-guide",
+    "repo": "immerjs/immer",
     "branch": "main",
-    "language": "Python",
-    "description": "Codex CLI jailbreak guide — customizing system prompt via model_instructions_file config"
+    "language": "JavaScript",
+    "description": "Create the next immutable state by mutating the current one"
   },
   {
-    "repo": "Honey911143/Bulk-Image-Gatherer-Android",
+    "repo": "tanweai/pua",
     "branch": "main",
-    "language": "HTML",
-    "description": "2026 Best Twitter X Bulk Media Saver Tool For Android"
+    "language": "TypeScript",
+    "description": "你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。"
   },
   {
-    "repo": "ethanfel/ComfyUI-MiniMax-H3-Guide",
+    "repo": "tanviet12/chat-quality-agent",
     "branch": "main",
-    "language": "Python",
-    "description": "Guided MiniMax H3 prompt preparation node for ComfyUI"
-  },
-  {
-    "repo": "contact-daniel-me/FileZilla_FTP_Automation",
-    "branch": "main",
-    "language": "Python",
-    "description": "Auto-sync local and remote directories via FTP/SFTP. Sync folders, upload at set times, backup remote files, and manage transfer queue. Automate file transfers."
+    "language": "Go",
+    "description": ""
   }
 ]
