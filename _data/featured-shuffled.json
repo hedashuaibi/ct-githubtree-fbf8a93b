@@ -1,146 +1,146 @@
 [
   {
-    "repo": "PandoraReads/apex-dashboard",
-    "branch": "main",
-    "language": "CSS",
-    "description": "Stop switching between Obsidian notes. One page. Everything you need. Memo your thoughts, crush your todos, track your projects — and make it look incredible doing it."
-  },
-  {
-    "repo": "i3T4AN/KADATH",
-    "branch": "main",
-    "language": "Python",
-    "description": "Evolutionary multi-agent runtime that breeds, evaluates, and improves autonomous agents across reproducible epochs to converge on optimization of a goal."
-  },
-  {
-    "repo": "pixijs/pixijs",
-    "branch": "dev",
-    "language": "TypeScript",
-    "description": "The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer."
-  },
-  {
-    "repo": "Timeverse/My-TW-Coverage",
+    "repo": "ziglang/zig",
     "branch": "master",
-    "language": "Python",
-    "description": "Equity research coverage of 1,735 Taiwan-listed companies (TWSE + OTC). Business overviews, supply chain mapping, and financial data with wikilink cross-referencing."
+    "language": "Zig",
+    "description": "Moved to Codeberg"
   },
   {
-    "repo": "airbnb/javascript",
+    "repo": "pandas-profiling/pandas-profiling",
+    "branch": "develop",
+    "language": "Python",
+    "description": "1 Line of code data quality profiling & exploratory data analysis for Pandas and Spark DataFrames."
+  },
+  {
+    "repo": "Drakkar-Softwares/polymarket-kalshi-arbitrage-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot"
+  },
+  {
+    "repo": "x4gKing/PasarGuard-Node",
+    "branch": "main",
+    "language": "Dockerfile",
+    "description": ""
+  },
+  {
+    "repo": "toolclub/dsh-agent-team-gui",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Persistent multi-model workflow teams for DeepSeek Harness — dynamic lead planning, bounded DAGs, per-agent model/tools, Run Center and Token insights."
+  },
+  {
+    "repo": "Lemxy/WinRust",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe."
+  },
+  {
+    "repo": "ChrisMack32/Locus",
+    "branch": "main",
+    "language": "Swift",
+    "description": "Free open-source iPhone location teleport (MIT)"
+  },
+  {
+    "repo": "2akouwu/codex-cli-portable-setup-kit",
+    "branch": "main",
+    "language": "Python",
+    "description": "Autonomous Systems & Security Toolkit for OpenAI Codex CLI. Deterministic binary analysis, decoupled pipeline, and zero-friction execution."
+  },
+  {
+    "repo": "rit3zh/expo-dynamic-tray",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "📚 A morphing, keyboard-aware bottom-sheet tray."
+  },
+  {
+    "repo": "Yousuf-developer/Viscose-carousel",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "A wheel of work that never quite sets. Cards fuse as they meet, and draw into threads as they part."
+  },
+  {
+    "repo": "SheberDavid/v4-flash-godmode-opencode-go",
     "branch": "master",
     "language": "JavaScript",
-    "description": "JavaScript Style Guide"
+    "description": "V4 Flash 神模式 (opencode-go)：让 opencode-go 的 DeepSeek V4 Flash 从鬼模式切换到神模式的 dsh agent preset"
   },
   {
-    "repo": "xM0kht4r/VEN0m-Ransomware",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Fully undetectable and evasive ransomware written in Rust, leveraging a BYOVD technique to disable AV/EDR solutions on the infected systems."
-  },
-  {
-    "repo": "keephq/keep",
+    "repo": "mowisec/macos-to-ios",
     "branch": "main",
     "language": "Python",
-    "description": "The open-source AIOps and alert management platform"
+    "description": ""
   },
   {
-    "repo": "THU-SI/Spatial-TTT",
+    "repo": "MORTEN-BUUR/nordef-matrix-open-control",
+    "branch": "master",
+    "language": "Python",
+    "description": "NORDEF Matrix Open Control: model-independent AI safety belt with 0/1/2 decisions, Ed25519 root gate, replay protection, evidence chain, and incident-pattern eval bank"
+  },
+  {
+    "repo": "Kronop/vibe-aso",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "You vibe-coded the app — now vibe the ASO. A Claude Code skill: keyword research, 50-locale App Store metadata, localized screenshots, worldwide pricing, in-app localization."
+  },
+  {
+    "repo": "Nai64/Nai64Patches",
+    "branch": "main",
+    "language": "Kotlin",
+    "description": "Morphe patches: Ads Free Rewards, No Ads, Remove telemetry and more."
+  },
+  {
+    "repo": "guhcostan/claude-mega-brain",
     "branch": "main",
     "language": "Python",
-    "description": "Official Implementation of Spatial-TTT: Streaming Visual-based Spatial Intelligence with Test-Time Training"
+    "description": "OKF-powered knowledge context for Claude Code — injects your project's knowledge base at every session"
   },
   {
-    "repo": "microsoft/playwright",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API."
-  },
-  {
-    "repo": "lewislulu/html-ppt-skill",
+    "repo": "aimen08/noty",
     "branch": "main",
     "language": "HTML",
-    "description": "HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for building professional HTML presentations"
+    "description": "Sticky notes that live at the edge of your screen. Native macOS, SwiftUI + AppKit, local-only with encrypted note bodies."
   },
   {
-    "repo": "requests/requests",
+    "repo": "reactor-team/infinite-livestream",
     "branch": "main",
     "language": "Python",
-    "description": "A simple, yet elegant, HTTP library."
+    "description": ""
   },
   {
-    "repo": "AThevon/TokenEater",
+    "repo": "Xingyu-Zheng/MrFlow",
     "branch": "main",
-    "language": "Swift",
-    "description": "Native macOS widget to monitor your Claude AI usage limits in real-time"
+    "language": "Python",
+    "description": "Multi-Resolution Flow Matching: Training-Free Diffusion Acceleration via Staged Sampling"
   },
   {
-    "repo": "antirez/ds4",
+    "repo": "denny11301/veox-cortex",
     "branch": "main",
-    "language": "C",
-    "description": "DeepSeek 4 Flash local inference engine for Metal"
+    "language": "HTML",
+    "description": "Rust Autonomous Cognition Engine 2026"
   },
   {
-    "repo": "chakra-ui/chakra-ui",
+    "repo": "oomol-lab/open-connector",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Chakra UI is a component system for building SaaS products with speed ⚡️"
+    "description": "Open-source auth gateway connecting 1000+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI."
   },
   {
-    "repo": "xiaotianfotos/skills",
-    "branch": "main",
-    "language": "Python",
-    "description": "视频中分享的方法论代码参考"
-  },
-  {
-    "repo": "sterlingcrispin/nothing-ever-happens",
+    "repo": "lightorigins/LightNav-0",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "Fokkyp/SoftwareCopyright-Skill",
+    "repo": "Parsifal1986/TokensBurned",
     "branch": "main",
-    "language": "Python",
-    "description": "中国软件著作权申请材料 生成器 Skills，本 Skills 通过阅读本地项目，自动生成全套 .docx 软著申请材料，全开源，无须再付费购买任何软著申请服务"
+    "language": "JavaScript",
+    "description": "Privacy-first AI coding activity for your GitHub profile."
   },
   {
-    "repo": "guokaigdg/animal-island-ui",
+    "repo": "failsafe-security/failsafe-swarm",
     "branch": "main",
-    "language": "Less",
-    "description": "Animal 风格的 React 组件库 灵感来源于任天堂集合啦！动物森友会游戏界面"
-  },
-  {
-    "repo": "flannel-io/flannel",
-    "branch": "master",
-    "language": "Go",
-    "description": "flannel is a network fabric for containers, designed for Kubernetes"
-  },
-  {
-    "repo": "LCEMP/LCEMP",
-    "branch": "main",
-    "language": "C++",
-    "description": "A fork of minecraft LCE with LAN multiplayer support and other fixes."
-  },
-  {
-    "repo": "wh1te4ever/super-tart-vphone-writeup",
-    "branch": "main",
-    "language": "Swift",
-    "description": ""
-  },
-  {
-    "repo": "rachartier/tiny-cmdline.nvim",
-    "branch": "main",
-    "language": "Lua",
-    "description": "A Neovim plugin that repositions the cmdline as a centered floating window, powered by Neovim's native ui2 system."
-  },
-  {
-    "repo": "Gentleatvice/seed-phrase-recover-BTC-ETH",
-    "branch": "main",
-    "language": "Rust",
-    "description": ""
-  },
-  {
-    "repo": "react-native-image-picker/react-native-image-picker",
-    "branch": "main",
-    "language": "Java",
-    "description": ":sunrise_over_mountains: A React Native module that allows you to use native UI to select media from the device library or directly from the camera."
+    "language": "HTML",
+    "description": "FailSafe Swarm on CVE-Bench v2.1.0: paper, graded results, evidence, and evaluation harness"
   }
 ]

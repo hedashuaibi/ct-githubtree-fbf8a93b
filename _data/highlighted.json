@@ -1,8 +1,8 @@
 {
-  "repo": "Arthuryadav/eventide-h3000-mkii",
+  "repo": "erkamyaman/blood-native",
   "branch": "main",
-  "language": "Rust",
-  "description": "For studio engineers, Eventide H3000 MkII is the Windows plugin that recreates the classic harmonizer's pitch shifting and delay algorithms.",
-  "stars": 330,
-  "forks": 0
+  "language": "TypeScript",
+  "description": "Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native.",
+  "stars": 357,
+  "forks": 42
 }
