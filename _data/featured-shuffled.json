@@ -1,146 +1,146 @@
 [
   {
-    "repo": "Nwflower/Reims-Go",
+    "repo": "PandoraReads/apex-dashboard",
     "branch": "main",
-    "language": "Go",
-    "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
+    "language": "CSS",
+    "description": "Stop switching between Obsidian notes. One page. Everything you need. Memo your thoughts, crush your todos, track your projects — and make it look incredible doing it."
   },
   {
-    "repo": "apple/swift-algorithms",
-    "branch": "main",
-    "language": "Swift",
-    "description": "Commonly used sequence and collection algorithms for Swift"
-  },
-  {
-    "repo": "Work-Fisher/openclaw-ai-assistant-framework",
+    "repo": "i3T4AN/KADATH",
     "branch": "main",
     "language": "Python",
-    "description": "OpenClaw AI助手完整框架 - 7步深度使用法 + 回溯清理机制"
+    "description": "Evolutionary multi-agent runtime that breeds, evaluates, and improves autonomous agents across reproducible epochs to converge on optimization of a goal."
   },
   {
-    "repo": "LichAmnesia/lich-skills",
-    "branch": "main",
+    "repo": "pixijs/pixijs",
+    "branch": "dev",
+    "language": "TypeScript",
+    "description": "The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer."
+  },
+  {
+    "repo": "Timeverse/My-TW-Coverage",
+    "branch": "master",
     "language": "Python",
-    "description": ""
+    "description": "Equity research coverage of 1,735 Taiwan-listed companies (TWSE + OTC). Business overviews, supply chain mapping, and financial data with wikilink cross-referencing."
   },
   {
-    "repo": "Rohim616/DBD-AutoGrind-Trainer-2026",
-    "branch": "main",
-    "language": "Python",
-    "description": "Ultimate Dead by Daylight auto-grind trainer with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
-  },
-  {
-    "repo": "vicnaum/bun-demincer",
+    "repo": "airbnb/javascript",
     "branch": "master",
     "language": "JavaScript",
-    "description": "Decompiler, deminifier and deobfuscator for Bun-compiled standalone JavaScript binaries"
+    "description": "JavaScript Style Guide"
   },
   {
-    "repo": "spring-projects/spring-framework",
+    "repo": "xM0kht4r/VEN0m-Ransomware",
     "branch": "main",
-    "language": "Java",
-    "description": "Spring Framework"
+    "language": "Rust",
+    "description": "Fully undetectable and evasive ransomware written in Rust, leveraging a BYOVD technique to disable AV/EDR solutions on the infected systems."
   },
   {
-    "repo": "PackAshReside79/TG-WS-Proxy-v1.7.1",
+    "repo": "keephq/keep",
+    "branch": "main",
+    "language": "Python",
+    "description": "The open-source AIOps and alert management platform"
+  },
+  {
+    "repo": "THU-SI/Spatial-TTT",
+    "branch": "main",
+    "language": "Python",
+    "description": "Official Implementation of Spatial-TTT: Streaming Visual-based Spatial Intelligence with Test-Time Training"
+  },
+  {
+    "repo": "microsoft/playwright",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API."
+  },
+  {
+    "repo": "lewislulu/html-ppt-skill",
+    "branch": "main",
+    "language": "HTML",
+    "description": "HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for building professional HTML presentations"
+  },
+  {
+    "repo": "requests/requests",
+    "branch": "main",
+    "language": "Python",
+    "description": "A simple, yet elegant, HTTP library."
+  },
+  {
+    "repo": "AThevon/TokenEater",
+    "branch": "main",
+    "language": "Swift",
+    "description": "Native macOS widget to monitor your Claude AI usage limits in real-time"
+  },
+  {
+    "repo": "antirez/ds4",
+    "branch": "main",
+    "language": "C",
+    "description": "DeepSeek 4 Flash local inference engine for Metal"
+  },
+  {
+    "repo": "chakra-ui/chakra-ui",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Chakra UI is a component system for building SaaS products with speed ⚡️"
+  },
+  {
+    "repo": "xiaotianfotos/skills",
+    "branch": "main",
+    "language": "Python",
+    "description": "视频中分享的方法论代码参考"
+  },
+  {
+    "repo": "sterlingcrispin/nothing-ever-happens",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "ChristianJR19/GoblinOS",
+    "repo": "Fokkyp/SoftwareCopyright-Skill",
     "branch": "main",
     "language": "Python",
-    "description": "a Hermes Agent personality layer that replaces the default agent identity with a persistent, mood-driven goblin persona"
+    "description": "中国软件著作权申请材料 生成器 Skills，本 Skills 通过阅读本地项目，自动生成全套 .docx 软著申请材料，全开源，无须再付费购买任何软著申请服务"
   },
   {
-    "repo": "sanbuphy/nanoAgent",
+    "repo": "guokaigdg/animal-island-ui",
     "branch": "main",
-    "language": "Python",
-    "description": "If you can read 100 lines of Python, you understand agents."
+    "language": "Less",
+    "description": "Animal 风格的 React 组件库 灵感来源于任天堂集合啦！动物森友会游戏界面"
   },
   {
-    "repo": "cablate/banini-tracker",
+    "repo": "flannel-io/flannel",
     "branch": "master",
-    "language": "TypeScript",
-    "description": "巴逆逆（8zz）反指標追蹤器 — Facebook 抓取 + 影片轉錄 + AI 分析 + Telegram 推送"
+    "language": "Go",
+    "description": "flannel is a network fabric for containers, designed for Kubernetes"
   },
   {
-    "repo": "Drakkar-Softwares/polymarket-kalshi-arbitrage-bot",
+    "repo": "LCEMP/LCEMP",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot"
+    "language": "C++",
+    "description": "A fork of minecraft LCE with LAN multiplayer support and other fixes."
   },
   {
-    "repo": "kettanaito/async-history-stack",
+    "repo": "wh1te4ever/super-tart-vphone-writeup",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Arbitrary change history management in JavaScript."
+    "language": "Swift",
+    "description": ""
   },
   {
-    "repo": "Heartflabrace/Doubao-Claw",
+    "repo": "rachartier/tiny-cmdline.nvim",
+    "branch": "main",
+    "language": "Lua",
+    "description": "A Neovim plugin that repositions the cmdline as a centered floating window, powered by Neovim's native ui2 system."
+  },
+  {
+    "repo": "Gentleatvice/seed-phrase-recover-BTC-ETH",
     "branch": "main",
     "language": "Rust",
     "description": ""
   },
   {
-    "repo": "v1ewp0rt/BAREBLOOD",
+    "repo": "react-native-image-picker/react-native-image-picker",
     "branch": "main",
-    "language": "QML",
-    "description": "Gothic maximalist linux theme for KDE plasma 6.5"
-  },
-  {
-    "repo": "zeromicro/go-zero",
-    "branch": "master",
-    "language": "Go",
-    "description": "A cloud-native Go microservices framework with cli tool for productivity."
-  },
-  {
-    "repo": "limitless-org/crypto-engine",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Crypto Engine"
-  },
-  {
-    "repo": "duonghieu7104/Star-Fox-64-Remake-PC-Port",
-    "branch": "main",
-    "language": "C++",
-    "description": "Star Fox 64 Remake PC download Fox McCloud Arwing Landmaster Falco Peppy Slippy Lylat System Corneria Andross Star Wolf Team 4K Widescreen Native Port Controller Support HD Textures Medals Expert Mode Barrel Roll All-Range Mode Venom Sector Z Solar Macbeth Aquas 60FPS."
-  },
-  {
-    "repo": "liyown/marknative",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM."
-  },
-  {
-    "repo": "0xSero/pi-brain",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "GumbyEnder/hermes-kanban",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "A dedicated Obsidian plugin + Hermes skill that turns Hermes into an autonomous project executor using Kanban boards inside your Obsidian vault."
-  },
-  {
-    "repo": "Leonxlnx/claw-dev",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "byliutao/CDM",
-    "branch": "main",
-    "language": "Python",
-    "description": "Continuous-Time Distribution Matching for Few-Step Diffusion Distillation👏"
-  },
-  {
-    "repo": "michelleoincx/Bunkr-Downloader-Python",
-    "branch": "main",
-    "language": "HTML",
-    "description": ""
+    "language": "Java",
+    "description": ":sunrise_over_mountains: A React Native module that allows you to use native UI to select media from the device library or directly from the camera."
   }
 ]
