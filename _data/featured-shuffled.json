@@ -1,146 +1,146 @@
 [
   {
-    "repo": "Shadow-Weave/HMS",
+    "repo": "Nwflower/Reims-Go",
+    "branch": "main",
+    "language": "Go",
+    "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
+  },
+  {
+    "repo": "apple/swift-algorithms",
+    "branch": "main",
+    "language": "Swift",
+    "description": "Commonly used sequence and collection algorithms for Swift"
+  },
+  {
+    "repo": "Work-Fisher/openclaw-ai-assistant-framework",
+    "branch": "main",
+    "language": "Python",
+    "description": "OpenClaw AI助手完整框架 - 7步深度使用法 + 回溯清理机制"
+  },
+  {
+    "repo": "LichAmnesia/lich-skills",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "Ansub/wiki-os",
+    "repo": "Rohim616/DBD-AutoGrind-Trainer-2026",
+    "branch": "main",
+    "language": "Python",
+    "description": "Ultimate Dead by Daylight auto-grind trainer with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
+  },
+  {
+    "repo": "vicnaum/bun-demincer",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "Decompiler, deminifier and deobfuscator for Bun-compiled standalone JavaScript binaries"
+  },
+  {
+    "repo": "spring-projects/spring-framework",
+    "branch": "main",
+    "language": "Java",
+    "description": "Spring Framework"
+  },
+  {
+    "repo": "PackAshReside79/TG-WS-Proxy-v1.7.1",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "ChristianJR19/GoblinOS",
+    "branch": "main",
+    "language": "Python",
+    "description": "a Hermes Agent personality layer that replaces the default agent identity with a persistent, mood-driven goblin persona"
+  },
+  {
+    "repo": "sanbuphy/nanoAgent",
+    "branch": "main",
+    "language": "Python",
+    "description": "If you can read 100 lines of Python, you understand agents."
+  },
+  {
+    "repo": "cablate/banini-tracker",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "巴逆逆（8zz）反指標追蹤器 — Facebook 抓取 + 影片轉錄 + AI 分析 + Telegram 推送"
+  },
+  {
+    "repo": "Drakkar-Softwares/polymarket-kalshi-arbitrage-bot",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Open-source web app for search, browsing, graphs, and local knowledge exploration."
+    "description": "polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot"
   },
   {
-    "repo": "AssemblyScript/assemblyscript",
-    "branch": "main",
-    "language": "WebAssembly",
-    "description": "A TypeScript-like language for WebAssembly."
-  },
-  {
-    "repo": "encode/starlette",
-    "branch": "master",
-    "language": "Python",
-    "description": "The little ASGI framework that shines. 🌟"
-  },
-  {
-    "repo": "great-expectations/great_expectations",
-    "branch": "develop",
-    "language": "Python",
-    "description": "Always know what to expect from your data."
-  },
-  {
-    "repo": "rccyx/thyx",
-    "branch": "main",
-    "language": "QML",
-    "description": "Exquisite SDDM greeter for Linux (highly customizable theming, already ships with 5 presets + atomic install/uninstall)"
-  },
-  {
-    "repo": "pypa/packaging",
-    "branch": "main",
-    "language": "Python",
-    "description": "Core utilities for Python packages"
-  },
-  {
-    "repo": "gaspar-ds/Tomodachi-Living-The-Dream-PC",
-    "branch": "main",
-    "language": "C++",
-    "description": "Tomodachi Life Living The Dream PC Mii island life-sim social logic relationships behavior personality apartments dreams marriage concerts food clothing"
-  },
-  {
-    "repo": "ziglang/zig",
-    "branch": "master",
-    "language": "Zig",
-    "description": "Moved to Codeberg"
-  },
-  {
-    "repo": "huggingface/peft",
-    "branch": "main",
-    "language": "Python",
-    "description": "🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning."
-  },
-  {
-    "repo": "ForgetMeAI/FreeDeepseekAPI",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Локальный API-прокси для DeepSeek Web Chat с поддержкой OpenAI/Anthropic API, streaming, tool calling, Responses API и Open WebUI"
-  },
-  {
-    "repo": "marshmallow-code/apispec",
-    "branch": "dev",
-    "language": "Python",
-    "description": "A pluggable API specification generator. Currently supports the OpenAPI Specification (f.k.a. the Swagger specification).."
-  },
-  {
-    "repo": "veryyoldman/undress-ai-image-video-generator",
-    "branch": "main",
-    "language": "Python",
-    "description": "AI tool for generating uncensored images and videos"
-  },
-  {
-    "repo": "gsd-build/gsd-2",
+    "repo": "kettanaito/async-history-stack",
     "branch": "main",
     "language": "TypeScript",
-    "description": "A powerful meta-prompting, context engineering and spec-driven development system that enables agents to work for long periods of time autonomously without losing track of the big picture"
+    "description": "Arbitrary change history management in JavaScript."
   },
   {
-    "repo": "OpusDelta/opusdelta",
-    "branch": "main",
-    "language": "Python",
-    "description": "The first expression of machine emotion, a living delta of perpetual evolution."
-  },
-  {
-    "repo": "tradesdontlie/tradingview-mcp",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "AI-assisted TradingView chart analysis — connect Claude Code to your TradingView Desktop for personal workflow automation"
-  },
-  {
-    "repo": "actions/runner-images",
-    "branch": "main",
-    "language": "PowerShell",
-    "description": "GitHub Actions runner images"
-  },
-  {
-    "repo": "stormzhang/token-tracker",
-    "branch": "master",
-    "language": "Python",
-    "description": "Track token usage across local AI agents (Claude Code, Codex) — CLI dashboard with cost analysis, rate limit monitoring, and session tracking"
-  },
-  {
-    "repo": "gordonmurray/firnflow",
+    "repo": "Heartflabrace/Doubao-Claw",
     "branch": "main",
     "language": "Rust",
-    "description": "The cost efficiency of S3 with the speed of local RAM. A multi-tenant vector and full-text search engine featuring a tiered RAM → NVMe → S3 architecture for microsecond latency on   top of object storage"
+    "description": ""
   },
   {
-    "repo": "jesseduffield/lazydocker",
+    "repo": "v1ewp0rt/BAREBLOOD",
+    "branch": "main",
+    "language": "QML",
+    "description": "Gothic maximalist linux theme for KDE plasma 6.5"
+  },
+  {
+    "repo": "zeromicro/go-zero",
     "branch": "master",
     "language": "Go",
-    "description": "The lazier way to manage everything docker"
+    "description": "A cloud-native Go microservices framework with cli tool for productivity."
   },
   {
-    "repo": "Mbovu222/League_of_Legends_Skillshot_Dodger",
-    "branch": "main",
-    "language": "Python",
-    "description": "AI dodger and last-hit assistant for LoL (undetected by Vanguard). Auto-dodge skillshots, perfect CS, reveal fog, and execute combos. Works in all game modes."
-  },
-  {
-    "repo": "immerjs/immer",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Create the next immutable state by mutating the current one"
-  },
-  {
-    "repo": "tanweai/pua",
+    "repo": "limitless-org/crypto-engine",
     "branch": "main",
     "language": "TypeScript",
-    "description": "你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。"
+    "description": "Crypto Engine"
   },
   {
-    "repo": "tanviet12/chat-quality-agent",
+    "repo": "duonghieu7104/Star-Fox-64-Remake-PC-Port",
     "branch": "main",
-    "language": "Go",
+    "language": "C++",
+    "description": "Star Fox 64 Remake PC download Fox McCloud Arwing Landmaster Falco Peppy Slippy Lylat System Corneria Andross Star Wolf Team 4K Widescreen Native Port Controller Support HD Textures Medals Expert Mode Barrel Roll All-Range Mode Venom Sector Z Solar Macbeth Aquas 60FPS."
+  },
+  {
+    "repo": "liyown/marknative",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM."
+  },
+  {
+    "repo": "0xSero/pi-brain",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "GumbyEnder/hermes-kanban",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "A dedicated Obsidian plugin + Hermes skill that turns Hermes into an autonomous project executor using Kanban boards inside your Obsidian vault."
+  },
+  {
+    "repo": "Leonxlnx/claw-dev",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "byliutao/CDM",
+    "branch": "main",
+    "language": "Python",
+    "description": "Continuous-Time Distribution Matching for Few-Step Diffusion Distillation👏"
+  },
+  {
+    "repo": "michelleoincx/Bunkr-Downloader-Python",
+    "branch": "main",
+    "language": "HTML",
     "description": ""
   }
 ]
