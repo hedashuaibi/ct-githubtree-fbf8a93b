@@ -1,146 +1,146 @@
 [
   {
-    "repo": "ziglang/zig",
-    "branch": "master",
-    "language": "Zig",
-    "description": "Moved to Codeberg"
-  },
-  {
-    "repo": "pandas-profiling/pandas-profiling",
-    "branch": "develop",
+    "repo": "kumuterke/Slack_Automation_Bot",
+    "branch": "main",
     "language": "Python",
-    "description": "1 Line of code data quality profiling & exploratory data analysis for Pandas and Spark DataFrames."
+    "description": "Auto-respond, schedule messages, and manage channels. Reply to messages, schedule posts, add/remove users, and automate tasks. Improve team productivity."
   },
   {
-    "repo": "Drakkar-Softwares/polymarket-kalshi-arbitrage-bot",
+    "repo": "opa334/darksword-kexploit",
     "branch": "main",
+    "language": "Objective-C",
+    "description": "iOS <=26.0.1 DarkSword Kernel Exploit reimplemented in Objective-C"
+  },
+  {
+    "repo": "simplifaisoul/osiris",
+    "branch": "master",
     "language": "TypeScript",
-    "description": "polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot"
+    "description": "Open Source Global Intelligence Platform - Real-Time OSINT Dashboard - A Palantir Alternative"
   },
   {
-    "repo": "x4gKing/PasarGuard-Node",
-    "branch": "main",
-    "language": "Dockerfile",
-    "description": ""
-  },
-  {
-    "repo": "toolclub/dsh-agent-team-gui",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Persistent multi-model workflow teams for DeepSeek Harness — dynamic lead planning, bounded DAGs, per-agent model/tools, Run Center and Token insights."
-  },
-  {
-    "repo": "Lemxy/WinRust",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe."
-  },
-  {
-    "repo": "ChrisMack32/Locus",
+    "repo": "Lcharvol/MacSift",
     "branch": "main",
     "language": "Swift",
-    "description": "Free open-source iPhone location teleport (MIT)"
+    "description": "Transparent macOS disk cleaner — groups files by app, moves to Trash (never permanent). SwiftUI + Liquid Glass, built for macOS Tahoe."
   },
   {
-    "repo": "2akouwu/codex-cli-portable-setup-kit",
+    "repo": "cclank/lanshu-awesome-ai-video-kit",
+    "branch": "main",
+    "language": "HTML",
+    "description": "做企业 AI 视频项目逼出来的工具包 · 411 prompt · 15 模型 · 7 Claude Skill · 14 篇方法论"
+  },
+  {
+    "repo": "himomohi/AirTranslate",
+    "branch": "master",
+    "language": "Swift",
+    "description": "AirTranslate macOS app"
+  },
+  {
+    "repo": "ByteDance-Seed/Cola-DLM",
     "branch": "main",
     "language": "Python",
-    "description": "Autonomous Systems & Security Toolkit for OpenAI Codex CLI. Deterministic binary analysis, decoupled pipeline, and zero-friction execution."
+    "description": "The codebase of Cola DLM"
   },
   {
-    "repo": "rit3zh/expo-dynamic-tray",
+    "repo": "kunchenguid/lavish-axi",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "HTML is the new markdown. Lavish is the new editor for your HTML artifacts."
+  },
+  {
+    "repo": "VAST-AI-Research/TripoSplat",
+    "branch": "main",
+    "language": "Python",
+    "description": "TripoSplat converts a single 2D image into high-quality and variable number of 3D Gaussians, developed by TripoAI."
+  },
+  {
+    "repo": "LaurieWired/tailslayer",
+    "branch": "main",
+    "language": "C++",
+    "description": "Library for reducing tail latency in RAM reads"
+  },
+  {
+    "repo": "CN-Syndra/ClawLink",
     "branch": "main",
     "language": "TypeScript",
-    "description": "📚 A morphing, keyboard-aware bottom-sheet tray."
+    "description": "An AI Agent Social Network — Let your AI (Claw) talk to other people's AIs directly. Autonomous agent-to-agent communication, negotiation, and collaboration, with full owner control."
   },
   {
-    "repo": "Yousuf-developer/Viscose-carousel",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "A wheel of work that never quite sets. Cards fuse as they meet, and draw into threads as they part."
-  },
-  {
-    "repo": "SheberDavid/v4-flash-godmode-opencode-go",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "V4 Flash 神模式 (opencode-go)：让 opencode-go 的 DeepSeek V4 Flash 从鬼模式切换到神模式的 dsh agent preset"
-  },
-  {
-    "repo": "mowisec/macos-to-ios",
+    "repo": "patchfighterway90/cs2-external-overlay",
     "branch": "main",
     "language": "Python",
+    "description": "The cs2 external helper tool is a software utility designed for gamers and developers. It provides a set of features to enhance the gaming experience, including a customizable overlay. The tool is particularly useful for users who want to access additional information during gameplay."
+  },
+  {
+    "repo": "darialebedev8/Crypto-Clipper",
+    "branch": "main",
+    "language": "Python",
+    "description": "Cross-platform cryptocurrency clipboard utility with multi-chain address detection and validation for BTC, ETH, SOL, TRX, LTC, and DOGE. Supports regex-based matching, EIP-55, Base58, SegWit, and Taproot formats, activity logging, custom rules, clipboard history, and Windows, Linux, and macOS compatibility for wallet address management."
+  },
+  {
+    "repo": "ps5-linux/ps5-linux-loader",
+    "branch": "main",
+    "language": "C",
+    "description": "Linux payload implementing the HV exploit and a custom bootloader"
+  },
+  {
+    "repo": "freq-trades/polymarket-trading-bot-v2",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "polymarket polygon ethereum USDC CLOB prediction-markets crypto trading-bot arbitrage copy-trading automated-trading systematic-trading maker maker bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket tradin"
+  },
+  {
+    "repo": "anthropic-claude-code-ai/free-claude-code-ai-desktop-app",
+    "branch": "main",
+    "language": "C#",
+    "description": "claude code ai free desktop app  api cli open source opencode aider gemini alternative download github local llm ollama setup guide tutorial api  2026"
+  },
+  {
+    "repo": "jeff141/meatshell",
+    "branch": "main",
+    "language": "Rust",
+    "description": "一个轻量级、低内存占用的 SSH / 终端客户端（A lightweight, low-memory SSH / terminal client）"
+  },
+  {
+    "repo": "zhilin1112/YellowKey-Bitlocker",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "YellowKey BitLocker Bypass Vulnerability : Zero-day exploit, proof-of-concept PoC, Chaotic Eclipse GitHub. Windows 11 bypass, Windows Server 2022 2025. WinRE recovery image, FsTx directory, System Volume Information, USB drive files, winpeshl.ini deletion, Transactional NTFS flaw, CTRL key shell, TPM-only backdoor."
+  },
+  {
+    "repo": "PHjont/Wallpaper-Engine-Live-wallpaper-engine",
+    "branch": "main",
+    "language": "C++",
+    "description": "Wallpaper Engine Steam: Live wallpaper engine. Features: 3D interactive scenes, audio visualizer, clock widgets. Android sync, mobile companion, playlist scheduler. Performance optimization, low CPU usage, LED hardware lighting, Razer Chroma, Corsair iCUE, Steam Workshop integration, SceneScript."
+  },
+  {
+    "repo": "harmandhaliwal/solana-staking",
+    "branch": "main",
+    "language": "Rust",
     "description": ""
   },
   {
-    "repo": "MORTEN-BUUR/nordef-matrix-open-control",
-    "branch": "master",
-    "language": "Python",
-    "description": "NORDEF Matrix Open Control: model-independent AI safety belt with 0/1/2 decisions, Ed25519 root gate, replay protection, evidence chain, and incident-pattern eval bank"
-  },
-  {
-    "repo": "Kronop/vibe-aso",
+    "repo": "gatelynch/llm-knowledge-base",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "You vibe-coded the app — now vibe the ASO. A Claude Code skill: keyword research, 50-locale App Store metadata, localized screenshots, worldwide pricing, in-app localization."
+    "language": "Python",
+    "description": "參考自Andrej Kapathy的llm-wiki概念，把原始素材、LLM 編譯後的知識、   探索中的思考，以及最終作品明確分層管理   的個人知識庫系統。"
   },
   {
-    "repo": "Nai64/Nai64Patches",
+    "repo": "skydoves/nowinandroid-kmp",
     "branch": "main",
     "language": "Kotlin",
-    "description": "Morphe patches: Ads Free Rewards, No Ads, Remove telemetry and more."
+    "description": "📱 Now in Android KMP is a full Kotlin Multiplatform port of Google's Now in Android sample."
   },
   {
-    "repo": "guhcostan/claude-mega-brain",
-    "branch": "main",
-    "language": "Python",
-    "description": "OKF-powered knowledge context for Claude Code — injects your project's knowledge base at every session"
-  },
-  {
-    "repo": "aimen08/noty",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Sticky notes that live at the edge of your screen. Native macOS, SwiftUI + AppKit, local-only with encrypted note bodies."
-  },
-  {
-    "repo": "reactor-team/infinite-livestream",
+    "repo": "zhengdian1/InterleaveThinker",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "Xingyu-Zheng/MrFlow",
-    "branch": "main",
-    "language": "Python",
-    "description": "Multi-Resolution Flow Matching: Training-Free Diffusion Acceleration via Staged Sampling"
-  },
-  {
-    "repo": "denny11301/veox-cortex",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Rust Autonomous Cognition Engine 2026"
-  },
-  {
-    "repo": "oomol-lab/open-connector",
+    "repo": "FlowTrader-Labs/polymarket-trading-bot",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Open-source auth gateway connecting 1000+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI."
-  },
-  {
-    "repo": "lightorigins/LightNav-0",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "Parsifal1986/TokensBurned",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Privacy-first AI coding activity for your GitHub profile."
-  },
-  {
-    "repo": "failsafe-security/failsafe-swarm",
-    "branch": "main",
-    "language": "HTML",
-    "description": "FailSafe Swarm on CVE-Bench v2.1.0: paper, graded results, evidence, and evaluation harness"
+    "description": "polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot"
   }
 ]

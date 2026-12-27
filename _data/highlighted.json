@@ -1,8 +1,8 @@
 {
-  "repo": "erkamyaman/blood-native",
+  "repo": "Melissa-soft-1/tokyo-dawn-labs-tdr-vos-slickeq",
   "branch": "main",
-  "language": "TypeScript",
-  "description": "Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native.",
-  "stars": 357,
-  "forks": 42
+  "language": "Rust",
+  "description": "TDR Vos Slickeq is a Windows dynamic equalizer that slices and reshapes problem frequencies in real time during mastering.",
+  "stars": 424,
+  "forks": 0
 }
