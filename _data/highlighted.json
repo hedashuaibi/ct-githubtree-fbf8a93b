@@ -1,8 +1,8 @@
 {
-  "repo": "corerockhawk48/arturia-chorus-jun-6",
+  "repo": "Mehmet-team16/llm-cli-simonw",
   "branch": "main",
   "language": "Rust",
-  "description": "Chorus Jun 6 is an Arturia chorus effect plugin that thickens and widens audio with vintage-style modulation on Windows and macOS.",
-  "stars": 442,
+  "description": "For developers who script against LLM APIs, Llm Cli Simonw is the command line tool that sends prompts, streams replies, and prints token usage.",
+  "stars": 438,
   "forks": 0
 }
