@@ -1,146 +1,146 @@
 [
   {
-    "repo": "kumuterke/Slack_Automation_Bot",
+    "repo": "eli-labz/Godcoder",
+    "branch": "main",
+    "language": "Rust",
+    "description": "A local-first, open-source coding agent for your desktop. Bring your own LLM key; your code stays on your machine and only ever leaves to the model provider"
+  },
+  {
+    "repo": "avifenesh/bw24",
+    "branch": "main",
+    "language": "Rust",
+    "description": "From-scratch Rust+CUDA LLM inference engine for RTX 5090 (sm_120a) — NVFP4, MoE, MTP speculative decoding, tuned against measured hardware limits"
+  },
+  {
+    "repo": "skycryptsite/SkyCrypt",
+    "branch": "main",
+    "language": "Svelte",
+    "description": "Official SkyCrypt website — a Hypixel SkyBlock stats viewer for checking player profiles, skills, net worth, dungeons, slayers, accessories, collections, pets, armor, weapons, and progression using public Hypixel API data."
+  },
+  {
+    "repo": "Joefix2010/Jenny-Mod-Minecraft-ALL-Versions",
+    "branch": "main",
+    "language": "C++",
+    "description": "Jenny Mod Minecraft ALL Versions — complete collection of Jenny Mod for every Minecraft version from 1.8 to 1.21.5. Add a fully customizable interactive companion character with animations, outfits, and multiplayer support."
+  },
+  {
+    "repo": "Binarylunanotice/blooket",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "blooket gui || blooket || blooket api"
+  },
+  {
+    "repo": "NVIDIA/NeMo",
     "branch": "main",
     "language": "Python",
-    "description": "Auto-respond, schedule messages, and manage channels. Reply to messages, schedule posts, add/remove users, and automate tasks. Improve team productivity."
+    "description": "A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech Recognition and Text-to-Speech)"
   },
   {
-    "repo": "opa334/darksword-kexploit",
-    "branch": "main",
-    "language": "Objective-C",
-    "description": "iOS <=26.0.1 DarkSword Kernel Exploit reimplemented in Objective-C"
-  },
-  {
-    "repo": "simplifaisoul/osiris",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "Open Source Global Intelligence Platform - Real-Time OSINT Dashboard - A Palantir Alternative"
-  },
-  {
-    "repo": "Lcharvol/MacSift",
-    "branch": "main",
-    "language": "Swift",
-    "description": "Transparent macOS disk cleaner — groups files by app, moves to Trash (never permanent). SwiftUI + Liquid Glass, built for macOS Tahoe."
-  },
-  {
-    "repo": "cclank/lanshu-awesome-ai-video-kit",
+    "repo": "MidNightExtern/MIDNIGHT",
     "branch": "main",
     "language": "HTML",
-    "description": "做企业 AI 视频项目逼出来的工具包 · 411 prompt · 15 模型 · 7 Claude Skill · 14 篇方法论"
+    "description": "Free version"
   },
   {
-    "repo": "himomohi/AirTranslate",
+    "repo": "AQBot-Desktop/AQBot",
+    "branch": "main",
+    "language": "Rust",
+    "description": "轻量级高性能跨平台 AI 聊天+AI网关桌面客户端"
+  },
+  {
+    "repo": "hashicorp/nomad",
+    "branch": "main",
+    "language": "Go",
+    "description": "Nomad is an easy-to-use, flexible, and performant workload orchestrator that can deploy a mix of microservice, batch, containerized, and non-containerized applications. Nomad is easy to operate and scale and has native Consul and Vault integrations."
+  },
+  {
+    "repo": "lsd-rs/lsd",
     "branch": "master",
-    "language": "Swift",
-    "description": "AirTranslate macOS app"
+    "language": "Rust",
+    "description": "The next gen ls command"
   },
   {
-    "repo": "ByteDance-Seed/Cola-DLM",
-    "branch": "main",
-    "language": "Python",
-    "description": "The codebase of Cola DLM"
-  },
-  {
-    "repo": "kunchenguid/lavish-axi",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "HTML is the new markdown. Lavish is the new editor for your HTML artifacts."
-  },
-  {
-    "repo": "VAST-AI-Research/TripoSplat",
-    "branch": "main",
-    "language": "Python",
-    "description": "TripoSplat converts a single 2D image into high-quality and variable number of 3D Gaussians, developed by TripoAI."
-  },
-  {
-    "repo": "LaurieWired/tailslayer",
-    "branch": "main",
-    "language": "C++",
-    "description": "Library for reducing tail latency in RAM reads"
-  },
-  {
-    "repo": "CN-Syndra/ClawLink",
+    "repo": "vercel-labs/emulate",
     "branch": "main",
     "language": "TypeScript",
-    "description": "An AI Agent Social Network — Let your AI (Claw) talk to other people's AIs directly. Autonomous agent-to-agent communication, negotiation, and collaboration, with full owner control."
+    "description": "Local API emulation for CI and no-network sandboxes"
   },
   {
-    "repo": "patchfighterway90/cs2-external-overlay",
+    "repo": "bytedance-deerflow/deer-flow-installer",
     "branch": "main",
     "language": "Python",
-    "description": "The cs2 external helper tool is a software utility designed for gamers and developers. It provides a set of features to enhance the gaming experience, including a customizable overlay. The tool is particularly useful for users who want to access additional information during gameplay."
+    "description": "🦌 DeerFlow 2.0 installer - open-source SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skills and subagents, it handles different levels of tasks that could take minutes to hours."
   },
   {
-    "repo": "darialebedev8/Crypto-Clipper",
+    "repo": "Windy3f3f3f3f/claude-code-from-scratch",
     "branch": "main",
-    "language": "Python",
-    "description": "Cross-platform cryptocurrency clipboard utility with multi-chain address detection and validation for BTC, ETH, SOL, TRX, LTC, and DOGE. Supports regex-based matching, EIP-55, Base58, SegWit, and Taproot formats, activity logging, custom rules, clipboard history, and Windows, Linux, and macOS compatibility for wallet address management."
+    "language": "TypeScript",
+    "description": "Build your own coding agent from scratch in ~1300 lines of TypeScript. / 从零构建你自己的 Claude Code，~1300 行代码，分步教程"
   },
   {
-    "repo": "ps5-linux/ps5-linux-loader",
+    "repo": "Leonxlnx/claw-dev",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "ShunsukeHayashi/agent-skill-bus",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "The missing runtime for Agent Skills — health monitoring, self-improvement, and dependency management for any AI agent framework. Zero dependencies."
+  },
+  {
+    "repo": "andrew-kramer-inno/claude-code-source-build",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "systemd/systemd",
     "branch": "main",
     "language": "C",
-    "description": "Linux payload implementing the HV exploit and a custom bootloader"
+    "description": "The systemd System and Service Manager"
   },
   {
-    "repo": "freq-trades/polymarket-trading-bot-v2",
+    "repo": "m00grin/ph-intercept",
     "branch": "main",
     "language": "JavaScript",
-    "description": "polymarket polygon ethereum USDC CLOB prediction-markets crypto trading-bot arbitrage copy-trading automated-trading systematic-trading maker maker bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket tradin"
+    "description": "A Pi-hole DNS visual dashboard. Blocking is represented by an interceptor ship destroying 'blocked query' baddies, space invaders style."
   },
   {
-    "repo": "anthropic-claude-code-ai/free-claude-code-ai-desktop-app",
-    "branch": "main",
-    "language": "C#",
-    "description": "claude code ai free desktop app  api cli open source opencode aider gemini alternative download github local llm ollama setup guide tutorial api  2026"
-  },
-  {
-    "repo": "jeff141/meatshell",
-    "branch": "main",
+    "repo": "helix-editor/helix",
+    "branch": "master",
     "language": "Rust",
-    "description": "一个轻量级、低内存占用的 SSH / 终端客户端（A lightweight, low-memory SSH / terminal client）"
+    "description": "A post-modern modal text editor."
   },
   {
-    "repo": "zhilin1112/YellowKey-Bitlocker",
+    "repo": "microsoft/vscode",
     "branch": "main",
     "language": "TypeScript",
-    "description": "YellowKey BitLocker Bypass Vulnerability : Zero-day exploit, proof-of-concept PoC, Chaotic Eclipse GitHub. Windows 11 bypass, Windows Server 2022 2025. WinRE recovery image, FsTx directory, System Volume Information, USB drive files, winpeshl.ini deletion, Transactional NTFS flaw, CTRL key shell, TPM-only backdoor."
+    "description": "Visual Studio Code"
   },
   {
-    "repo": "PHjont/Wallpaper-Engine-Live-wallpaper-engine",
-    "branch": "main",
-    "language": "C++",
-    "description": "Wallpaper Engine Steam: Live wallpaper engine. Features: 3D interactive scenes, audio visualizer, clock widgets. Android sync, mobile companion, playlist scheduler. Performance optimization, low CPU usage, LED hardware lighting, Razer Chroma, Corsair iCUE, Steam Workshop integration, SceneScript."
+    "repo": "gohugoio/hugo",
+    "branch": "master",
+    "language": "Go",
+    "description": "The world’s fastest framework for building websites."
   },
   {
-    "repo": "harmandhaliwal/solana-staking",
-    "branch": "main",
-    "language": "Rust",
-    "description": ""
-  },
-  {
-    "repo": "gatelynch/llm-knowledge-base",
-    "branch": "main",
-    "language": "Python",
-    "description": "參考自Andrej Kapathy的llm-wiki概念，把原始素材、LLM 編譯後的知識、   探索中的思考，以及最終作品明確分層管理   的個人知識庫系統。"
-  },
-  {
-    "repo": "skydoves/nowinandroid-kmp",
-    "branch": "main",
-    "language": "Kotlin",
-    "description": "📱 Now in Android KMP is a full Kotlin Multiplatform port of Google's Now in Android sample."
-  },
-  {
-    "repo": "zhengdian1/InterleaveThinker",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "FlowTrader-Labs/polymarket-trading-bot",
-    "branch": "main",
+    "repo": "NomicFoundation/hardhat",
+    "branch": "master",
     "language": "TypeScript",
-    "description": "polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot"
+    "description": "Hardhat is a development environment to compile, deploy, test, and debug your Ethereum software."
+  },
+  {
+    "repo": "VoidSignals/Polymarket-trading-bot",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot,"
+  },
+  {
+    "repo": "django/django",
+    "branch": "main",
+    "language": "Python",
+    "description": "The Web framework for perfectionists with deadlines."
   }
 ]
