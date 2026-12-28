@@ -1,146 +1,146 @@
 [
   {
-    "repo": "JokiTsien/App_Store_Play_Store_Review_Bot",
-    "branch": "main",
-    "language": "Python",
-    "description": "Auto-post reviews and ratings for apps on Google Play and Apple App Store. Boost app rankings and credibility."
-  },
-  {
-    "repo": "theo-kirby/tmax",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "explosion/spaCy",
-    "branch": "master",
-    "language": "Python",
-    "description": "💫 Industrial-strength Natural Language Processing (NLP) in Python"
-  },
-  {
-    "repo": "jackwener/opencli",
+    "repo": "nazribenla/jastxmarket",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Make any website your CLI. A powerful, AI-native runtime for seamless browser automation and dynamic web data extraction."
+    "description": "JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.jastxmarket.com/ |Born from the Core DNA of TradingView. Pioneering the AI Era of Global Quantitative Trading."
   },
   {
-    "repo": "PaddlePaddle/PaddleOCR",
+    "repo": "panyiwei-home/Freedeck",
     "branch": "main",
     "language": "Python",
-    "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages."
+    "description": "学习版游戏一站式平台"
   },
   {
-    "repo": "microsoft/semantic-kernel",
-    "branch": "main",
-    "language": "C#",
-    "description": "Integrate cutting-edge LLM technology quickly and easily into your apps"
-  },
-  {
-    "repo": "systemd/systemd",
-    "branch": "main",
-    "language": "C",
-    "description": "The systemd System and Service Manager"
-  },
-  {
-    "repo": "home-assistant/core",
-    "branch": "dev",
-    "language": "Python",
-    "description": ":house_with_garden: Open source home automation that puts local control and privacy first."
-  },
-  {
-    "repo": "metric-anything/metric-anything",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "johnBuffer/StableIndexVector",
-    "branch": "main",
-    "language": "C++",
-    "description": ""
-  },
-  {
-    "repo": "microsoft/Web-Dev-For-Beginners",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer"
-  },
-  {
-    "repo": "allenai/allennlp",
-    "branch": "main",
-    "language": "Python",
-    "description": "An open-source NLP research library, built on PyTorch."
-  },
-  {
-    "repo": "neovim/neovim",
-    "branch": "master",
-    "language": "Vim Script",
-    "description": "Vim-fork focused on extensibility and usability"
-  },
-  {
-    "repo": "pocketbase/pocketbase",
-    "branch": "master",
-    "language": "Go",
-    "description": "Open Source realtime backend in 1 file"
-  },
-  {
-    "repo": "binhnguyennus/awesome-scalability",
-    "branch": "master",
-    "language": "Other",
-    "description": "The Patterns of Scalable, Reliable, and Performant Large-Scale Systems"
-  },
-  {
-    "repo": "libressl/portable",
-    "branch": "master",
-    "language": "C",
-    "description": "LibreSSL Portable itself. This includes the build scaffold and compatibility layer that builds portable LibreSSL from the OpenBSD source code. Pull requests or patches sent to tech@openbsd.org are welcome."
-  },
-  {
-    "repo": "requests/requests",
-    "branch": "main",
-    "language": "Python",
-    "description": "A simple, yet elegant, HTTP library."
-  },
-  {
-    "repo": "livehl/aimirror",
-    "branch": "main",
-    "language": "Python",
-    "description": "🚀 200倍速！AI时代的下载神器 | Docker/PyPI/HuggingFace/CRAN 全加速 | 并行分片+智能缓存，让下载飞起来"
-  },
-  {
-    "repo": "stedolan/jq",
-    "branch": "master",
-    "language": "C",
-    "description": "Command-line JSON processor"
-  },
-  {
-    "repo": "TanStack/query",
+    "repo": "dev-protocol/polymarket-arbitrage-trade-bot",
     "branch": "main",
     "language": "TypeScript",
-    "description": "🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query."
+    "description": "polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot"
   },
   {
-    "repo": "flairNLP/flair",
-    "branch": "master",
+    "repo": "zju3dv/Scal3R",
+    "branch": "main",
     "language": "Python",
-    "description": "A very simple framework for state-of-the-art Natural Language Processing (NLP)"
+    "description": "[CVPR 2026 (Highlight)] Scal3R: Scalable Test-Time Training for Large-Scale 3D Reconstruction"
   },
   {
-    "repo": "thepartly/gatehouse",
+    "repo": "second-state/kitten_tts_rs",
     "branch": "main",
     "language": "Rust",
-    "description": "A flexible authorization library that combines role-based (RBAC), attribute-based (ABAC), and relationship-based (ReBAC) access control policies."
+    "description": "A Rust port of KittenTTS — ultra-lightweight ONNX-based text-to-speech."
   },
   {
-    "repo": "Dimillian/PokeSwift",
+    "repo": "Niranjan266/Euro_Truck_Simulator_2_Money___Speed_Hack",
     "branch": "main",
-    "language": "Assembly",
-    "description": "A reimplementation of the Pokemon Red/Blue engine in Swift and SwiftUI"
+    "language": "Python",
+    "description": "Unlimited money, speed hack, and no damage for ETS2. Max money, go faster, and never damage your truck. Become a trucking tycoon."
   },
   {
-    "repo": "joeseesun/qiaomu-mondo-poster-design",
+    "repo": "dotnet/aspnetcore",
+    "branch": "main",
+    "language": "C#",
+    "description": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux."
+  },
+  {
+    "repo": "uber-go/zap",
     "branch": "master",
+    "language": "Go",
+    "description": "Blazing fast, structured, leveled logging in Go."
+  },
+  {
+    "repo": "ayush-that/jiang-clips",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Automated pipeline that converts long-form YouTube videos into viral-ready vertical clips"
+  },
+  {
+    "repo": "awesome-selfhosted/awesome-selfhosted",
+    "branch": "master",
+    "language": "Other",
+    "description": "A list of Free Software network services and web applications which can be hosted on your own servers"
+  },
+  {
+    "repo": "Orange2019220/ReluPruner",
+    "branch": "main",
     "language": "Python",
-    "description": "一句话生成大师级海报、书籍封面、专辑封面和各类设计作品。无需懂PS、配色或艺术史，AI自动选择最佳风格（基于20位传奇海报设计师）。支持电影海报、读书笔记、公众号封面、小红书配图等。默认9:16竖版，完美适配社交媒体。包含AI提示词优化、风格对比、图生图转换功能。触发词：Mondo风格、书籍封"
+    "description": ""
+  },
+  {
+    "repo": "NanmiCoder/cc-haha",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Claude Code 泄露源码 - 本地可运行版本"
+  },
+  {
+    "repo": "mohi-devhub/antivibe",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Learn what AI writes, not just accept it. A Claude Code skill that turns AI-generated code into educational deep dives."
+  },
+  {
+    "repo": "Happy-Chen-CH/text_classification",
+    "branch": "main",
+    "language": "Python",
+    "description": "This is a text classification project based on the Category News feature of Toutiao. Initially, we used the random forest algorithm, then upgraded to FastText, and finally built a new text classification model using a BERT pre-trained model with an added fully connected layer.There may still contain several bugs—let's work together to fix them."
+  },
+  {
+    "repo": "skycryptsite/SkyCrypt",
+    "branch": "main",
+    "language": "Svelte",
+    "description": "Official SkyCrypt website — a Hypixel SkyBlock stats viewer for checking player profiles, skills, net worth, dungeons, slayers, accessories, collections, pets, armor, weapons, and progression using public Hypixel API data."
+  },
+  {
+    "repo": "hicode002/qualcomm_gbl_exploit_poc",
+    "branch": "main",
+    "language": "C",
+    "description": "Unlocking qualcomm bootloader via gbl exploit."
+  },
+  {
+    "repo": "manuelageske58246958801/DeepFake-AI-2026-RealTime",
+    "branch": "main",
+    "language": "C#",
+    "description": "An advanced, LLM-powered toolkit providing comprehensive capabilities for ethical synthetic media detection, analysis, and responsible content generation."
+  },
+  {
+    "repo": "VtrAha/bybit-trading-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Bybit trading bot, perpetual trading bot, Bybit automated futures bot, USDT linear perp cryptocurrency trading bot Bybit V5 crypto bot automated, Bybit trading bot, perpetual trading bot, Bybit automated futures bot, USDT linear perp cryptocurrency trading bot Bybit V5 crypto bot automated,"
+  },
+  {
+    "repo": "elkimek/honcho-self-hosted",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Self-host Honcho memory layer for Hermes Agent — OpenRouter + Venice, no code changes"
+  },
+  {
+    "repo": "huggingface/nanowhale",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "AtomicBot-ai/Atomic-Chat",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "aave/aave-v3-core",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "This repository contains the core smart contracts of the Aave V3 protocol."
+  },
+  {
+    "repo": "kppox/video-frame-sampler",
+    "branch": "main",
+    "language": "Python",
+    "description": "Content-aware frame sampling strategies for video-LLMs."
+  },
+  {
+    "repo": "vigorX777/ai-daily-digest",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "从 Andrej Karpathy 推荐的 90 顶级技术博客中抓取最新文章，AI 多维评分筛选，生成一份每日精选日报。更多可见公众号：懂点儿AI"
   }
 ]
