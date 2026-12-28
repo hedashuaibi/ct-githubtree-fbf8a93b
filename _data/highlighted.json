@@ -1,8 +1,8 @@
 {
-  "repo": "CraftTeamLogic1991/softube-volante",
+  "repo": "polat-yasir/vercel-ai-sdk",
   "branch": "main",
   "language": "Rust",
-  "description": "Softube Volante is a tape echo and spring reverb plugin for Windows DAWs. Includes magnetic drum delay modeling, spring reverb tank emulation, and vintage tape saturation controls.",
-  "stars": 445,
+  "description": "Vercel's AI SDK is a TypeScript toolkit for building AI applications, with streaming model responses and provider-agnostic APIs that deploy naturally to Windows-based workflows.",
+  "stars": 461,
   "forks": 0
 }
