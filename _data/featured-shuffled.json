@@ -1,146 +1,146 @@
 [
   {
-    "repo": "yellow-key/yellowkey-bitlocker",
+    "repo": "crmne/omarchy-rescue",
+    "branch": "main",
+    "language": "Shell",
+    "description": "The Omarchy ISO with a rescue mode: rescue tools plus Claude Code, Codex, and OpenCode in a live console"
+  },
+  {
+    "repo": "OpenYSMDev/OpenYSM",
+    "branch": "main",
+    "language": "Java",
+    "description": "A mod that modifies the vanilla player model"
+  },
+  {
+    "repo": "raiyanyahya/recall",
+    "branch": "master",
+    "language": "Python",
+    "description": "Stop wasting tokens and re-explaining your project every session. Recall gives Claude Code durable memory — entirely offline."
+  },
+  {
+    "repo": "leigest519/OpenGame",
     "branch": "main",
     "language": "TypeScript",
-    "description": "yellow key bitlocker yellow screen bitlocker bitlocker recovery key  CVE-2026-45585 microsoft account secure boot bypass command prompt windows 11 windows 10 surface pro uefi firmware encryption key data recovery troubleshoot boot loop cmd unlock drive setup guide tutorial"
+    "description": "OpenGame: Open Agentic Coding for Games"
   },
   {
-    "repo": "parcel-bundler/parcel",
-    "branch": "v2",
-    "language": "JavaScript",
-    "description": "The zero configuration build tool for the web. 📦🚀"
-  },
-  {
-    "repo": "rasoir0591/Crosshair-X",
+    "repo": "Aliothmoon/MAA-Meow",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "crosshair x steam download custom crosshair free overlay extension torrent valorant cs2 apex pro settings windows"
+    "language": "Kotlin",
+    "description": "《明日方舟》小助手Android版，全日常一键长草！| A one-click tool for the daily tasks of Arknights, supporting all clients."
   },
   {
-    "repo": "dev-protocol/polymarket-copy-bot",
+    "repo": "microsoft/Data-Science-For-Beginners",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot, Polymarket Copy Trading Bot"
+    "language": "Jupyter Notebook",
+    "description": "10 Weeks, 20 Lessons, Data Science for All!"
   },
   {
-    "repo": "jasperan/picooraclaw",
-    "branch": "main",
-    "language": "Go",
-    "description": "PicoClaw that works with Oracle AI Database"
-  },
-  {
-    "repo": "amanayayatu-tech/Alaya",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "flow everything"
-  },
-  {
-    "repo": "vercel-labs/zero",
-    "branch": "main",
-    "language": "C",
-    "description": "The programming language for agents"
-  },
-  {
-    "repo": "PatrikFehrenbach/h1-brain",
+    "repo": "uqogihujomuwhiff/sora2-watermark-cleaner-pro",
     "branch": "main",
     "language": "Python",
-    "description": "MCP server that connects AI assistants to HackerOne for bug bounty hunting"
+    "description": "sora2 watermark cleaner pro"
   },
   {
-    "repo": "influxdata/telegraf",
-    "branch": "master",
-    "language": "Go",
-    "description": "Agent for collecting, processing, aggregating, and writing metrics, logs, and other arbitrary data."
+    "repo": "fendouai/CodexSaver",
+    "branch": "main",
+    "language": "Python",
+    "description": "Make Codex cheaper without making it dumber with DeepSeek."
   },
   {
-    "repo": "haaarshsingh/halftone-dots",
+    "repo": "QwenLM/Qwen3-ASR",
+    "branch": "main",
+    "language": "Python",
+    "description": "Qwen3-ASR is an open-source series of ASR models developed by the Qwen team at Alibaba Cloud, supporting stable multilingual speech/music/song recognition, language detection and timestamp prediction."
+  },
+  {
+    "repo": "nova452/ComfyUI-Conditioning-Rebalance",
+    "branch": "main",
+    "language": "Python",
+    "description": "Conditioning optimizer nodes offering IP-Adapter-like features for Krea 2 image reference editing along with bypassing the built in quality diluation from the trained safety filter and also works as a means to unfilter the model."
+  },
+  {
+    "repo": "shuyu-labs/BigBanana-AI-Director",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "BigBanana AI Director是一个 AI 一站式短剧/漫剧平台，面向创作者，实现从灵感到成片的高效生产。  它摇弃了传统的“抽卡式”生成，采用 Script-to-Asset-to-Keyframe 的工业化工作流。实现 “一句话生成完整短剧，从剧本到成片全自动化”，同时精准控制角色一致性、场景连续性与镜头运动。"
+  },
+  {
+    "repo": "deltabarbershopofficial-cloud/DBD-AutoGrind-Trainer-2026",
+    "branch": "main",
+    "language": "Python",
+    "description": "Ultimate Dead by Daylight auto-grind trainer with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
+  },
+  {
+    "repo": "RevylAI/app-explorer",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Map every screen and user path in a mobile app — interactive navigation maps with screenshots"
+  },
+  {
+    "repo": "vigorX777/ai-daily-digest",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "从 Andrej Karpathy 推荐的 90 顶级技术博客中抓取最新文章，AI 多维评分筛选，生成一份每日精选日报。更多可见公众号：懂点儿AI"
+  },
+  {
+    "repo": "qntrade1/polymarket-arbitrage-trading-bot",
+    "branch": "main",
+    "language": "Python",
+    "description": "polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot"
+  },
+  {
+    "repo": "dgreenheck/webgpu-claude-skill",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "A Claude skill for developing WebGPU applications with Three.js"
+  },
+  {
+    "repo": "OpenCoworkAI/open-codesign",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Open-source Claude Design alternative. One-click import your Claude Code / Codex API key. Prompt → prototype / slides / PDF. Multi-model (Claude, GPT, Gemini, Kimi, GLM, Ollama). BYOK, local-first, MIT."
+  },
+  {
+    "repo": "MuhammadHanzalaIqbal/Hades-II-Trainer-Ultra",
+    "branch": "main",
+    "language": "Python",
+    "description": "Hades II Trainer 2026 – the most powerful cheat collection. Get unlimited everything, one-hit kills, no cooldowns and more."
+  },
+  {
+    "repo": "mofouly/Hades-II-Trainer-Max",
+    "branch": "main",
+    "language": "Python",
+    "description": "Hades II Trainer 2026 – the most powerful cheat collection. Get unlimited everything, one-hit kills, no cooldowns and more."
+  },
+  {
+    "repo": "PMTraderAdam/pm-adam-trader",
     "branch": "main",
     "language": "TypeScript",
     "description": ""
   },
   {
-    "repo": "mgks/GitHubTree",
+    "repo": "joeseesun/word-root-workshop",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Visualise any GitHub repository folder structure. Available as a web app, CLI tool, and node.js library."
+    "description": "📚 词根词缀记忆工坊 - 像搭积木一样记单词，掌握300个词根，解锁30,000+英语单词"
   },
   {
-    "repo": "md0070/polymarket-trading-bot",
+    "repo": "trycua/launchpad",
     "branch": "main",
     "language": "TypeScript",
-    "description": "polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot"
+    "description": ""
   },
   {
-    "repo": "wevm/incur",
+    "repo": "sangrokjung/claude-forge",
+    "branch": "main",
+    "language": "Shell",
+    "description": "oh-my-zsh for Claude Code — 11 agents, 36 commands, 15 skills, 6-layer security hooks. Install in 5 min, update with git pull."
+  },
+  {
+    "repo": "wxtsky/byob",
     "branch": "main",
     "language": "TypeScript",
-    "description": "CLI framework for agents and humans"
-  },
-  {
-    "repo": "skottrun/extrateto",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Dashboard público que expõe supersalários do Judiciário brasileiro acima do teto constitucional"
-  },
-  {
-    "repo": "manojmidhul92-art/Umbrella-HWID",
-    "branch": "main",
-    "language": "C++",
-    "description": "Advanced HWID changer. Bypass Vanguard, EAC, BattlEye, Ricochet. Features: Disk serials spoofing, BIOS/Baseboard UUID change, MAC address randomize, Monitor ID masking. Registry cleaner, trace remover, permanent/temporary mode. Kernel-level protection, one-click spoofer, anti-cheat bypass."
-  },
-  {
-    "repo": "BlueSharks-apps/Gemini-app-windows",
-    "branch": "main",
-    "language": "C#",
-    "description": "chatgpt google gemini pro ai flash 3.5 app windows  download pc google ai desktop client windows 11 10 official application free exe install shortcut workspace chat assistant"
-  },
-  {
-    "repo": "ryan26craf/Hbar-Wallet-Desktop",
-    "branch": "main",
-    "language": "C++",
-    "description": "A secure, open-source desktop wallet for Hedera HBAR cryptocurrency built with C++ and Qt6."
-  },
-  {
-    "repo": "ip-arch/NESLab",
-    "branch": "main",
-    "language": "C++",
-    "description": "Educational materials for Embedded systems with NES"
-  },
-  {
-    "repo": "actuallyaridan/linux-devmgmt",
-    "branch": "main",
-    "language": "C++",
-    "description": "A faithful recreation of the Windows Device Manager built with Qt6 and real hardware backends via sysfs/procfs. Best enjoyed with AeroThemePlasma, but looks great on regular KDE as well."
-  },
-  {
-    "repo": "jlia0/tinyclaw",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "TinyClaw is a tiny wrapper of Claude Code that acts as your 24/7 personal assistant"
-  },
-  {
-    "repo": "wenqingyu/ralphy-openspec",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Ralph loop + OpenSpec integration for Cursor, OpenCode and ClaudeCode heavy lifting."
-  },
-  {
-    "repo": "MarlinFirmware/Marlin",
-    "branch": "bugfix-2.1.x",
-    "language": "C++",
-    "description": "Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers.  Marlin supports all common platforms.   Many commercial 3D printers come with Marlin installed.  Check with your vendor if you need source code for your specific machine."
-  },
-  {
-    "repo": "TwoSevenOneT/EDRChoker",
-    "branch": "master",
-    "language": "C#",
-    "description": "A tool uses the QoS Policy (Pacer.sys) to throttle Endpoint Detection and Response (EDR) agents from connecting to the server."
-  },
-  {
-    "repo": "HeroicLauncher/HeroicGamesLauncher",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "heroic games launcher Download github pc heroicgameslauncher steam epic games gog amazon prime gaming nile legendary open source windows 11"
+    "description": "Bring Your Own Browser — let your AI agent use the Chrome you already have open"
   }
 ]
