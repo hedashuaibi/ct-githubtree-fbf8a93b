@@ -1,146 +1,146 @@
 [
   {
-    "repo": "crmne/omarchy-rescue",
+    "repo": "callstackincubator/agent-device",
     "branch": "main",
-    "language": "Shell",
-    "description": "The Omarchy ISO with a rescue mode: rescue tools plus Claude Code, Codex, and OpenCode in a live console"
+    "language": "TypeScript",
+    "description": "CLI to control iOS and Android devices for AI agents"
   },
   {
-    "repo": "OpenYSMDev/OpenYSM",
+    "repo": "Runtime-Trade-Systems/polymarket-arbitrage-trading-bot",
     "branch": "main",
-    "language": "Java",
-    "description": "A mod that modifies the vanilla player model"
+    "language": "TypeScript",
+    "description": "Polymarket arbitrage trading bot Polymarket arbitrage trading bot Polymarket arbitrage trading bot Polymarket arbitrage trading bot Polymarket arbitrage trading bot Polymarket arbitrage trading bot Polymarket arbitrage trading bot Polymarket arbitrage trading bot Polymarket trading bot polymarket trading bot Polymarket trading bot trading bot"
   },
   {
-    "repo": "raiyanyahya/recall",
+    "repo": "xullexer/PYDNS-Scanner",
+    "branch": "main",
+    "language": "Python",
+    "description": "A modern, high-performance DNS scanner with a beautiful Terminal User Interface (TUI) built with Textual. This tool can scan millions of IP addresses to find working DNS servers with optional Slipstream proxy testing and automatic multi-platform client download."
+  },
+  {
+    "repo": "sooryathejas/METATRON",
+    "branch": "main",
+    "language": "Python",
+    "description": "AI-powered penetration testing assistant using local LLM on linux (Parrot OS)"
+  },
+  {
+    "repo": "HKUDS/nanobot",
+    "branch": "main",
+    "language": "Python",
+    "description": "🐈 nanobot: The Ultra-Lightweight Clawdbot"
+  },
+  {
+    "repo": "ironsh/iron-proxy",
+    "branch": "main",
+    "language": "Go",
+    "description": "An egress firewall for untrusted workloads."
+  },
+  {
+    "repo": "homielab/giapha-os",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Đây là mã nguồn mở cho ứng dụng quản lý gia phả dòng họ, cung cấp giao diện trực quan để xem sơ đồ phả hệ, quản lý thành viên, tìm kiếm và lọc danh sách thành viên."
+  },
+  {
+    "repo": "0xN1nja/awesome-dotfiles",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "There's no place like ~/.config"
+  },
+  {
+    "repo": "fikrikarim/parlor",
+    "branch": "main",
+    "language": "HTML",
+    "description": "On-device, real-time multimodal AI. Have natural voice and vision conversations with an AI that runs entirely on your machine. Powered by Gemma 4 E2B and Kokoro."
+  },
+  {
+    "repo": "cpaczek/any-buddy",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Hack Claude Code to get any buddy you want"
+  },
+  {
+    "repo": "kubernetes/kompose",
+    "branch": "master",
+    "language": "Go",
+    "description": "Convert Compose to Kubernetes"
+  },
+  {
+    "repo": "rq/rq",
     "branch": "master",
     "language": "Python",
-    "description": "Stop wasting tokens and re-explaining your project every session. Recall gives Claude Code durable memory — entirely offline."
+    "description": "Simple job queues for Python"
   },
   {
-    "repo": "leigest519/OpenGame",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "OpenGame: Open Agentic Coding for Games"
-  },
-  {
-    "repo": "Aliothmoon/MAA-Meow",
-    "branch": "main",
-    "language": "Kotlin",
-    "description": "《明日方舟》小助手Android版，全日常一键长草！| A one-click tool for the daily tasks of Arknights, supporting all clients."
-  },
-  {
-    "repo": "microsoft/Data-Science-For-Beginners",
-    "branch": "main",
-    "language": "Jupyter Notebook",
-    "description": "10 Weeks, 20 Lessons, Data Science for All!"
-  },
-  {
-    "repo": "uqogihujomuwhiff/sora2-watermark-cleaner-pro",
+    "repo": "inliver233/Ai-Novel",
     "branch": "main",
     "language": "Python",
-    "description": "sora2 watermark cleaner pro"
+    "description": "强大的ai小说创作网站"
   },
   {
-    "repo": "fendouai/CodexSaver",
+    "repo": "nox-project/nox-framework",
     "branch": "main",
     "language": "Python",
-    "description": "Make Codex cheaper without making it dumber with DeepSeek."
+    "description": "The ultimate OSINT & CTI Framework. 120+ sources, async performance, identity pivoting, and automated risk analysis. Built for Red Teams and Forensics."
   },
   {
-    "repo": "QwenLM/Qwen3-ASR",
+    "repo": "originalankur/GenerateAgents.md",
     "branch": "main",
     "language": "Python",
-    "description": "Qwen3-ASR is an open-source series of ASR models developed by the Qwen team at Alibaba Cloud, supporting stable multilingual speech/music/song recognition, language detection and timestamp prediction."
+    "description": "Automated generation of comprehensive Agents.md for LLMs, driven by the DSPy Recursive language model implementation."
   },
   {
-    "repo": "nova452/ComfyUI-Conditioning-Rebalance",
-    "branch": "main",
-    "language": "Python",
-    "description": "Conditioning optimizer nodes offering IP-Adapter-like features for Krea 2 image reference editing along with bypassing the built in quality diluation from the trained safety filter and also works as a means to unfilter the model."
+    "repo": "guzzle/guzzle",
+    "branch": "master",
+    "language": "PHP",
+    "description": "Guzzle, an extensible PHP HTTP client"
   },
   {
-    "repo": "shuyu-labs/BigBanana-AI-Director",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "BigBanana AI Director是一个 AI 一站式短剧/漫剧平台，面向创作者，实现从灵感到成片的高效生产。  它摇弃了传统的“抽卡式”生成，采用 Script-to-Asset-to-Keyframe 的工业化工作流。实现 “一句话生成完整短剧，从剧本到成片全自动化”，同时精准控制角色一致性、场景连续性与镜头运动。"
-  },
-  {
-    "repo": "deltabarbershopofficial-cloud/DBD-AutoGrind-Trainer-2026",
-    "branch": "main",
-    "language": "Python",
-    "description": "Ultimate Dead by Daylight auto-grind trainer with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
-  },
-  {
-    "repo": "RevylAI/app-explorer",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Map every screen and user path in a mobile app — interactive navigation maps with screenshots"
-  },
-  {
-    "repo": "vigorX777/ai-daily-digest",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "从 Andrej Karpathy 推荐的 90 顶级技术博客中抓取最新文章，AI 多维评分筛选，生成一份每日精选日报。更多可见公众号：懂点儿AI"
-  },
-  {
-    "repo": "qntrade1/polymarket-arbitrage-trading-bot",
-    "branch": "main",
-    "language": "Python",
-    "description": "polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot"
-  },
-  {
-    "repo": "dgreenheck/webgpu-claude-skill",
-    "branch": "main",
+    "repo": "marktext/marktext",
+    "branch": "master",
     "language": "JavaScript",
-    "description": "A Claude skill for developing WebGPU applications with Three.js"
+    "description": "📝A simple and elegant markdown editor, available for Linux, macOS and Windows."
   },
   {
-    "repo": "OpenCoworkAI/open-codesign",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Open-source Claude Design alternative. One-click import your Claude Code / Codex API key. Prompt → prototype / slides / PDF. Multi-model (Claude, GPT, Gemini, Kimi, GLM, Ollama). BYOK, local-first, MIT."
-  },
-  {
-    "repo": "MuhammadHanzalaIqbal/Hades-II-Trainer-Ultra",
-    "branch": "main",
-    "language": "Python",
-    "description": "Hades II Trainer 2026 – the most powerful cheat collection. Get unlimited everything, one-hit kills, no cooldowns and more."
-  },
-  {
-    "repo": "mofouly/Hades-II-Trainer-Max",
-    "branch": "main",
-    "language": "Python",
-    "description": "Hades II Trainer 2026 – the most powerful cheat collection. Get unlimited everything, one-hit kills, no cooldowns and more."
-  },
-  {
-    "repo": "PMTraderAdam/pm-adam-trader",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "joeseesun/word-root-workshop",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "📚 词根词缀记忆工坊 - 像搭积木一样记单词，掌握300个词根，解锁30,000+英语单词"
-  },
-  {
-    "repo": "trycua/launchpad",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "sangrokjung/claude-forge",
+    "repo": "AgriciDaniel/claude-obsidian",
     "branch": "main",
     "language": "Shell",
-    "description": "oh-my-zsh for Claude Code — 11 agents, 36 commands, 15 skills, 6-layer security hooks. Install in 5 min, update with git pull."
+    "description": "Claude + Obsidian knowledge companion. Persistent, compounding wiki vault based on Karpathy's LLM Wiki pattern. /wiki /save /autoresearch"
   },
   {
-    "repo": "wxtsky/byob",
+    "repo": "inclusionAI/cuLA",
+    "branch": "main",
+    "language": "Python",
+    "description": "CUDA kernels for linear attention variants, written in CuTe DSL and CUTLASS C++."
+  },
+  {
+    "repo": "mrdoob/three.js",
+    "branch": "dev",
+    "language": "JavaScript",
+    "description": "JavaScript 3D Library."
+  },
+  {
+    "repo": "liuxiaopai-ai/raphael-publish",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Bring Your Own Browser — let your AI agent use the Chrome you already have open"
+    "description": "Raphael Publish - 公众号排版大师 | 现代 Markdown 排版引擎"
+  },
+  {
+    "repo": "postgres/postgres",
+    "branch": "master",
+    "language": "C",
+    "description": "Mirror of the official PostgreSQL GIT repository. Note that this is just a *mirror* - we don't work with pull requests on github. To contribute, please see https://wiki.postgresql.org/wiki/Submitting_a_Patch"
+  },
+  {
+    "repo": "junegunn/fzf",
+    "branch": "master",
+    "language": "Go",
+    "description": ":cherry_blossom: A command-line fuzzy finder"
+  },
+  {
+    "repo": "NanmiCoder/cc-haha",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Claude Code 泄露源码 - 本地可运行版本"
   }
 ]
