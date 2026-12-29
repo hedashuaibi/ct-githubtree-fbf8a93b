@@ -1,146 +1,146 @@
 [
   {
-    "repo": "callstackincubator/agent-device",
+    "repo": "EL4CTEO/rust-blender-mcp",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "CLI to control iOS and Android devices for AI agents"
+    "language": "Rust",
+    "description": "Blender MCP, in Rust. 20x faster tool calls."
   },
   {
-    "repo": "Runtime-Trade-Systems/polymarket-arbitrage-trading-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Polymarket arbitrage trading bot Polymarket arbitrage trading bot Polymarket arbitrage trading bot Polymarket arbitrage trading bot Polymarket arbitrage trading bot Polymarket arbitrage trading bot Polymarket arbitrage trading bot Polymarket arbitrage trading bot Polymarket trading bot polymarket trading bot Polymarket trading bot trading bot"
-  },
-  {
-    "repo": "xullexer/PYDNS-Scanner",
+    "repo": "openyak/desktop",
     "branch": "main",
     "language": "Python",
-    "description": "A modern, high-performance DNS scanner with a beautiful Terminal User Interface (TUI) built with Textual. This tool can scan millions of IP addresses to find working DNS servers with optional Slipstream proxy testing and automatic multi-platform client download."
+    "description": "Yak is all you need"
   },
   {
-    "repo": "sooryathejas/METATRON",
+    "repo": "requests/requests",
     "branch": "main",
     "language": "Python",
-    "description": "AI-powered penetration testing assistant using local LLM on linux (Parrot OS)"
+    "description": "A simple, yet elegant, HTTP library."
   },
   {
-    "repo": "HKUDS/nanobot",
+    "repo": "facebook/litho",
+    "branch": "main",
+    "language": "Kotlin",
+    "description": "A declarative framework for building efficient UIs on Android."
+  },
+  {
+    "repo": "firewalld/firewalld",
     "branch": "main",
     "language": "Python",
-    "description": "🐈 nanobot: The Ultra-Lightweight Clawdbot"
+    "description": "Stateful zone based firewall daemon with D-Bus interface"
   },
   {
-    "repo": "ironsh/iron-proxy",
-    "branch": "main",
-    "language": "Go",
-    "description": "An egress firewall for untrusted workloads."
-  },
-  {
-    "repo": "homielab/giapha-os",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Đây là mã nguồn mở cho ứng dụng quản lý gia phả dòng họ, cung cấp giao diện trực quan để xem sơ đồ phả hệ, quản lý thành viên, tìm kiếm và lọc danh sách thành viên."
-  },
-  {
-    "repo": "0xN1nja/awesome-dotfiles",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "There's no place like ~/.config"
-  },
-  {
-    "repo": "fikrikarim/parlor",
-    "branch": "main",
-    "language": "HTML",
-    "description": "On-device, real-time multimodal AI. Have natural voice and vision conversations with an AI that runs entirely on your machine. Powered by Gemma 4 E2B and Kokoro."
-  },
-  {
-    "repo": "cpaczek/any-buddy",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Hack Claude Code to get any buddy you want"
-  },
-  {
-    "repo": "kubernetes/kompose",
-    "branch": "master",
-    "language": "Go",
-    "description": "Convert Compose to Kubernetes"
-  },
-  {
-    "repo": "rq/rq",
-    "branch": "master",
-    "language": "Python",
-    "description": "Simple job queues for Python"
-  },
-  {
-    "repo": "inliver233/Ai-Novel",
-    "branch": "main",
-    "language": "Python",
-    "description": "强大的ai小说创作网站"
-  },
-  {
-    "repo": "nox-project/nox-framework",
-    "branch": "main",
-    "language": "Python",
-    "description": "The ultimate OSINT & CTI Framework. 120+ sources, async performance, identity pivoting, and automated risk analysis. Built for Red Teams and Forensics."
-  },
-  {
-    "repo": "originalankur/GenerateAgents.md",
-    "branch": "main",
-    "language": "Python",
-    "description": "Automated generation of comprehensive Agents.md for LLMs, driven by the DSPy Recursive language model implementation."
-  },
-  {
-    "repo": "guzzle/guzzle",
-    "branch": "master",
-    "language": "PHP",
-    "description": "Guzzle, an extensible PHP HTTP client"
-  },
-  {
-    "repo": "marktext/marktext",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "📝A simple and elegant markdown editor, available for Linux, macOS and Windows."
-  },
-  {
-    "repo": "AgriciDaniel/claude-obsidian",
+    "repo": "steveclarke/real-world-rails",
     "branch": "main",
     "language": "Shell",
-    "description": "Claude + Obsidian knowledge companion. Persistent, compounding wiki vault based on Karpathy's LLM Wiki pattern. /wiki /save /autoresearch"
+    "description": "200+ production open source Rails apps & engines in one repo. Search across real codebases with AI agents to research architectural patterns."
   },
   {
-    "repo": "inclusionAI/cuLA",
-    "branch": "main",
-    "language": "Python",
-    "description": "CUDA kernels for linear attention variants, written in CuTe DSL and CUTLASS C++."
-  },
-  {
-    "repo": "mrdoob/three.js",
-    "branch": "dev",
-    "language": "JavaScript",
-    "description": "JavaScript 3D Library."
-  },
-  {
-    "repo": "liuxiaopai-ai/raphael-publish",
+    "repo": "TanStack/query",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Raphael Publish - 公众号排版大师 | 现代 Markdown 排版引擎"
+    "description": "🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query."
   },
   {
-    "repo": "postgres/postgres",
+    "repo": "redis/hiredis",
     "branch": "master",
     "language": "C",
-    "description": "Mirror of the official PostgreSQL GIT repository. Note that this is just a *mirror* - we don't work with pull requests on github. To contribute, please see https://wiki.postgresql.org/wiki/Submitting_a_Patch"
+    "description": "Minimalistic C client for Redis >= 1.2"
   },
   {
-    "repo": "junegunn/fzf",
-    "branch": "master",
-    "language": "Go",
-    "description": ":cherry_blossom: A command-line fuzzy finder"
-  },
-  {
-    "repo": "NanmiCoder/cc-haha",
+    "repo": "TanStack/table",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Claude Code 泄露源码 - 本地可运行版本"
+    "description": "🤖 Headless UI for building powerful tables & datagrids for TS/JS -  React-Table, Vue-Table, Solid-Table, Svelte-Table"
+  },
+  {
+    "repo": "AMAP-ML/SpatialGenEval",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "Haleclipse/CodexDesktop-Rebuild",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "Codex Desktop App - Cross-platform Rebuild"
+  },
+  {
+    "repo": "ray-project/ray",
+    "branch": "master",
+    "language": "Python",
+    "description": "Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads."
+  },
+  {
+    "repo": "jarodise/pdf2epub-paddle",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "antfu/skills",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Anthony Fu's curated collection of agent skills."
+  },
+  {
+    "repo": "WhiskeyCoder/Qwen3-Audiobook-Converter",
+    "branch": "main",
+    "language": "Python",
+    "description": "Convert PDFs, EPUBs, DOCX, DOC, and TXT files into high-quality audiobooks using **Qwen3 TTS Voice Model** - an open-source voice synthesis system that excels at natural speech generation and voice cloning."
+  },
+  {
+    "repo": "openai/openai-python",
+    "branch": "main",
+    "language": "Python",
+    "description": "The official Python library for the OpenAI API"
+  },
+  {
+    "repo": "enaqx/awesome-react",
+    "branch": "master",
+    "language": "Other",
+    "description": "A collection of awesome things regarding React ecosystem"
+  },
+  {
+    "repo": "facebook/create-react-app",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Set up a modern web app by running one command."
+  },
+  {
+    "repo": "tensorflow/probability",
+    "branch": "main",
+    "language": "Jupyter Notebook",
+    "description": "Probabilistic reasoning and statistical analysis in TensorFlow"
+  },
+  {
+    "repo": "openssl/openssl",
+    "branch": "master",
+    "language": "C",
+    "description": "TLS/SSL and crypto library"
+  },
+  {
+    "repo": "sorrycc/awesome-javascript",
+    "branch": "master",
+    "language": "Other",
+    "description": "🐢 A collection of awesome browser-side  JavaScript libraries, resources and shiny things."
+  },
+  {
+    "repo": "simonw/rodney",
+    "branch": "main",
+    "language": "Go",
+    "description": "CLI tool for interacting with the web"
+  },
+  {
+    "repo": "lauris/awesome-scala",
+    "branch": "master",
+    "language": "Python",
+    "description": "A community driven list of useful Scala libraries, frameworks and software."
+  },
+  {
+    "repo": "dypsilon/frontend-dev-bookmarks",
+    "branch": "master",
+    "language": "Other",
+    "description": "Manually curated collection of resources for frontend web developers."
   }
 ]
