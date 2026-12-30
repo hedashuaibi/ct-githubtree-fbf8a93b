@@ -1,146 +1,146 @@
 [
   {
-    "repo": "x4gpanell/X4G",
+    "repo": "VantaCode420/SmartHdrManager",
     "branch": "main",
-    "language": "Python",
-    "description": ""
+    "language": "C#",
+    "description": "Automatic Windows HDR switching for games, YouTube HDR and RTX Video HDR"
   },
   {
-    "repo": "react-native-picker/picker",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "Picker is a cross-platform UI component for selecting an item from a list of options."
-  },
-  {
-    "repo": "stellarlinkco/myclaw",
-    "branch": "main",
-    "language": "Go",
-    "description": ""
-  },
-  {
-    "repo": "kepengxu/PRISM-VL",
-    "branch": "main",
-    "language": "Python",
-    "description": "PRISM-VL studies measurement-grounded VLM learning with RAW-derived Meas.-XYZ inputs, camera-conditioned grounding, and exposure-bracketed supervision transfer."
-  },
-  {
-    "repo": "grimmory-tools/grimmory",
-    "branch": "main",
-    "language": "Java",
-    "description": "Grimmory is the successor of booklore."
-  },
-  {
-    "repo": "PaddlePaddle/PaddleOCR",
-    "branch": "main",
-    "language": "Python",
-    "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages."
-  },
-  {
-    "repo": "v2ray/v2ray-core",
-    "branch": "master",
-    "language": "Go",
-    "description": "A platform for building proxies to bypass network restrictions."
-  },
-  {
-    "repo": "stanford-iris-lab/meta-harness",
-    "branch": "main",
-    "language": "Python",
-    "description": "Reference code for the Meta-Harness paper."
-  },
-  {
-    "repo": "math-inc/OpenGauss",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "killervillsy/SessionToJson",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": ""
-  },
-  {
-    "repo": "thinkpixelIab/polymarket-ai-trading",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Polymarket prediction markets AI trading paper trading OpenAI GPT CLOB Kelly mean reversion SQLite Node Express Docker Render Vercel dashboard algorithmic trading quant research forecasting crypto"
-  },
-  {
-    "repo": "arnabchoudhury404/hydra-launcher",
+    "repo": "tanweai/pua",
     "branch": "main",
     "language": "TypeScript",
-    "description": "hydralauncher: Hydra Launcher download free PC library  fontes links baixar , hydralauncher github,  trusted sources url list, steam verde download, hydralauncher github source code, no download available hydra launcher fix. Embedded bittorrent client setup, repack scraper json megathread, hydra cloud save files sync, python rpc server error"
+    "description": "你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。"
   },
   {
-    "repo": "wangziqi06/724-office",
-    "branch": "master",
-    "language": "Python",
-    "description": "7/24 Office — Self-evolving AI Agent system. 26 tools, 3500 lines pure Python, MCP/Skill plugins, three-layer memory, self-repair, 24/7 production."
+    "repo": "freq-trades/polymarket-trading-bot-v2",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "polymarket polygon ethereum USDC CLOB prediction-markets crypto trading-bot arbitrage copy-trading automated-trading systematic-trading maker maker bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket tradin"
   },
   {
-    "repo": "debpalash/OmniVoice-Studio",
+    "repo": "Soul-AILab/SoulX-Singer",
     "branch": "main",
     "language": "Python",
-    "description": "A Cinematic audio dubbing, Cloning and voice generation studio"
+    "description": "Official inference code for SoulX-Singer: Towards High-Quality Zero-Shot Singing Voice Synthesis"
   },
   {
-    "repo": "fastai/course-v3",
-    "branch": "master",
+    "repo": "GokuMohandas/Made-With-ML",
+    "branch": "main",
     "language": "Jupyter Notebook",
-    "description": "The 3rd edition of course.fast.ai"
+    "description": "Learn how to design, develop, deploy and iterate on production-grade ML applications."
   },
   {
-    "repo": "quic-go/quic-go",
-    "branch": "master",
-    "language": "Go",
-    "description": "A production-ready QUIC implementation in pure Go"
-  },
-  {
-    "repo": "dannyhsueh2/Forza-Horizon-6-Premium",
-    "branch": "main",
-    "language": "C++",
-    "description": "Forza Horizon 6 release date : PC system requirements, early access Steam. Premium Upgrade Bundle, Car Pass, VIP Membership. Japan map, Mt Fuji, Tokyo street racing, Touge Battles, JDM cars, Ferrari J50, Mazda Furai. Expansion 1, Expansion 2, I, , pre-load PC Steam, Game Pass Ultimate."
-  },
-  {
-    "repo": "Robbyant/lingbot-map",
-    "branch": "main",
-    "language": "Python",
-    "description": "A feed-forward 3D foundation model for reconstructing scenes from streaming data"
-  },
-  {
-    "repo": "steeliron550-ui/search-bibtex",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "[PolyCite] 基于多智能体协同、多源汇聚的论文引用元数据检索工具 A command-line tool for quickly scraping BibTeX information from computer science conferences and journals, optimized for LLM Multi-Agents."
-  },
-  {
-    "repo": "Voxybuns/at-icons",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Open source icons for custom Godot nodes"
-  },
-  {
-    "repo": "Tonnyspiel/Easy_Backup_Scheduler",
-    "branch": "main",
-    "language": "Python",
-    "description": "Schedule automatic backups of folders to external drives, network shares, or cloud. Simple interface with multiple profiles."
-  },
-  {
-    "repo": "liuxiaopai-ai/ralph-desktop",
+    "repo": "bitman09/Rust-Politics-Sports-Polymarket-Trading-Bot",
     "branch": "main",
     "language": "Rust",
-    "description": "Ralph Desktop -  Start vague. Ralph Loop until perfect.  A visual controller for AI coding agents that helps you brainstorm requirements and execute tasks through persistent iteration."
+    "description": "A Rust bot for Polymarket that trades sports and politics (binary) markets by slug using a trailing stop strategy only."
   },
   {
-    "repo": "iflytek/skillhub",
-    "branch": "main",
-    "language": "Java",
-    "description": "Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy   on-premise with Docker or Kubernetes."
-  },
-  {
-    "repo": "TheGreatAzizi/AzuDL-GC2GD",
+    "repo": "xiaotianfotos/skills",
     "branch": "main",
     "language": "Python",
-    "description": "A powerful Google Colab downloader that saves torrents, YouTube videos, playlists, audio, and direct links straight to Google Drive."
+    "description": "视频中分享的方法论代码参考"
+  },
+  {
+    "repo": "Conway-Research/automaton",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "The first AI that can earn its own existence, replicate, and evolve — without needing a human"
+  },
+  {
+    "repo": "ForLoopCodes/contextplus",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Semantic Intelligence for Large-Scale Engineering. Context+ is an MCP server designed for developers who demand 99% accuracy. By combining Tree-sitter AST parsing, Spectral Clustering, and Obsidian-style linking, Context+ turns a massive codebase into a searchable, hierarchical feature graph."
+  },
+  {
+    "repo": "krajekisbtc/PolymarketBTC15mAssistant",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Real-time Polymarket BTC 15m trading assistant for every trader! created by @krajekisbtc"
+  },
+  {
+    "repo": "BradGroux/veritas-kanban",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "The unfiltered truth about where your project stands. Lightweight kanban built for the agentic AI era."
+  },
+  {
+    "repo": "tomascupr/sandstorm",
+    "branch": "main",
+    "language": "Python",
+    "description": "One API call. Full Claude agent. Completely sandboxed."
+  },
+  {
+    "repo": "hzm0321/real-time-fund",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "基金实时估值查看"
+  },
+  {
+    "repo": "thesSmartApe/polymarket-copy-trading-bot-python",
+    "branch": "main",
+    "language": "Python",
+    "description": "Polymarket python copy trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot"
+  },
+  {
+    "repo": "Xuanwo/xurl",
+    "branch": "main",
+    "language": "Rust",
+    "description": "xURL: Client for AI Agents URLs"
+  },
+  {
+    "repo": "harlan-zw/vue-ecosystem-skills",
+    "branch": "main",
+    "language": "MDX",
+    "description": "AI agent skills for the bleeding edge Vue ecosystem. Built from real docs, issues, and releases."
+  },
+  {
+    "repo": "thellimist/clihub",
+    "branch": "main",
+    "language": "Go",
+    "description": ""
+  },
+  {
+    "repo": "Leron-X/leronx",
+    "branch": "main",
+    "language": "Python",
+    "description": "LeronX — AI Image & Video Generation Platform"
+  },
+  {
+    "repo": "patterniha/MITM-DomainFronting",
+    "branch": "main",
+    "language": "Batchfile",
+    "description": "Receiving unencrypted data with MITM, Then send it with DomainFronting"
+  },
+  {
+    "repo": "3DCF-Labs/safepilot",
+    "branch": "main",
+    "language": "Rust",
+    "description": "AI assistant that executes real work, safely."
+  },
+  {
+    "repo": "cocos/cocos-engine",
+    "branch": "v3.8",
+    "language": "C++",
+    "description": "Cocos simplifies game creation and distribution with Cocos Creator, a free, open-source, cross-platform game engine. Empowering millions of developers to create high-performance, engaging 2D/3D games and instant web entertainment."
+  },
+  {
+    "repo": "plotly/dash",
+    "branch": "dev",
+    "language": "Python",
+    "description": "Data Apps & Dashboards for Python. No JavaScript Required."
+  },
+  {
+    "repo": "Mibayy/token-savior",
+    "branch": "main",
+    "language": "Python",
+    "description": "Token-efficient structural codebase MCP server for AI-assisted development"
+  },
+  {
+    "repo": "galpha-ai/trading-intent",
+    "branch": "main",
+    "language": "Rust",
+    "description": ""
   }
 ]
