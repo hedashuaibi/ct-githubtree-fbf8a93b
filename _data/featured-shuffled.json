@@ -1,146 +1,146 @@
 [
   {
-    "repo": "EL4CTEO/rust-blender-mcp",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Blender MCP, in Rust. 20x faster tool calls."
-  },
-  {
-    "repo": "openyak/desktop",
-    "branch": "main",
-    "language": "Python",
-    "description": "Yak is all you need"
-  },
-  {
-    "repo": "requests/requests",
-    "branch": "main",
-    "language": "Python",
-    "description": "A simple, yet elegant, HTTP library."
-  },
-  {
-    "repo": "facebook/litho",
-    "branch": "main",
-    "language": "Kotlin",
-    "description": "A declarative framework for building efficient UIs on Android."
-  },
-  {
-    "repo": "firewalld/firewalld",
-    "branch": "main",
-    "language": "Python",
-    "description": "Stateful zone based firewall daemon with D-Bus interface"
-  },
-  {
-    "repo": "steveclarke/real-world-rails",
-    "branch": "main",
-    "language": "Shell",
-    "description": "200+ production open source Rails apps & engines in one repo. Search across real codebases with AI agents to research architectural patterns."
-  },
-  {
-    "repo": "TanStack/query",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query."
-  },
-  {
-    "repo": "redis/hiredis",
-    "branch": "master",
-    "language": "C",
-    "description": "Minimalistic C client for Redis >= 1.2"
-  },
-  {
-    "repo": "TanStack/table",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "🤖 Headless UI for building powerful tables & datagrids for TS/JS -  React-Table, Vue-Table, Solid-Table, Svelte-Table"
-  },
-  {
-    "repo": "AMAP-ML/SpatialGenEval",
+    "repo": "x4gpanell/X4G",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "Haleclipse/CodexDesktop-Rebuild",
+    "repo": "react-native-picker/picker",
     "branch": "master",
     "language": "JavaScript",
-    "description": "Codex Desktop App - Cross-platform Rebuild"
+    "description": "Picker is a cross-platform UI component for selecting an item from a list of options."
   },
   {
-    "repo": "ray-project/ray",
-    "branch": "master",
-    "language": "Python",
-    "description": "Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads."
-  },
-  {
-    "repo": "jarodise/pdf2epub-paddle",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "antfu/skills",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Anthony Fu's curated collection of agent skills."
-  },
-  {
-    "repo": "WhiskeyCoder/Qwen3-Audiobook-Converter",
-    "branch": "main",
-    "language": "Python",
-    "description": "Convert PDFs, EPUBs, DOCX, DOC, and TXT files into high-quality audiobooks using **Qwen3 TTS Voice Model** - an open-source voice synthesis system that excels at natural speech generation and voice cloning."
-  },
-  {
-    "repo": "openai/openai-python",
-    "branch": "main",
-    "language": "Python",
-    "description": "The official Python library for the OpenAI API"
-  },
-  {
-    "repo": "enaqx/awesome-react",
-    "branch": "master",
-    "language": "Other",
-    "description": "A collection of awesome things regarding React ecosystem"
-  },
-  {
-    "repo": "facebook/create-react-app",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Set up a modern web app by running one command."
-  },
-  {
-    "repo": "tensorflow/probability",
-    "branch": "main",
-    "language": "Jupyter Notebook",
-    "description": "Probabilistic reasoning and statistical analysis in TensorFlow"
-  },
-  {
-    "repo": "openssl/openssl",
-    "branch": "master",
-    "language": "C",
-    "description": "TLS/SSL and crypto library"
-  },
-  {
-    "repo": "sorrycc/awesome-javascript",
-    "branch": "master",
-    "language": "Other",
-    "description": "🐢 A collection of awesome browser-side  JavaScript libraries, resources and shiny things."
-  },
-  {
-    "repo": "simonw/rodney",
+    "repo": "stellarlinkco/myclaw",
     "branch": "main",
     "language": "Go",
-    "description": "CLI tool for interacting with the web"
+    "description": ""
   },
   {
-    "repo": "lauris/awesome-scala",
+    "repo": "kepengxu/PRISM-VL",
+    "branch": "main",
+    "language": "Python",
+    "description": "PRISM-VL studies measurement-grounded VLM learning with RAW-derived Meas.-XYZ inputs, camera-conditioned grounding, and exposure-bracketed supervision transfer."
+  },
+  {
+    "repo": "grimmory-tools/grimmory",
+    "branch": "main",
+    "language": "Java",
+    "description": "Grimmory is the successor of booklore."
+  },
+  {
+    "repo": "PaddlePaddle/PaddleOCR",
+    "branch": "main",
+    "language": "Python",
+    "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages."
+  },
+  {
+    "repo": "v2ray/v2ray-core",
+    "branch": "master",
+    "language": "Go",
+    "description": "A platform for building proxies to bypass network restrictions."
+  },
+  {
+    "repo": "stanford-iris-lab/meta-harness",
+    "branch": "main",
+    "language": "Python",
+    "description": "Reference code for the Meta-Harness paper."
+  },
+  {
+    "repo": "math-inc/OpenGauss",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "killervillsy/SessionToJson",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": ""
+  },
+  {
+    "repo": "thinkpixelIab/polymarket-ai-trading",
+    "branch": "main",
+    "language": "HTML",
+    "description": "Polymarket prediction markets AI trading paper trading OpenAI GPT CLOB Kelly mean reversion SQLite Node Express Docker Render Vercel dashboard algorithmic trading quant research forecasting crypto"
+  },
+  {
+    "repo": "arnabchoudhury404/hydra-launcher",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "hydralauncher: Hydra Launcher download free PC library  fontes links baixar , hydralauncher github,  trusted sources url list, steam verde download, hydralauncher github source code, no download available hydra launcher fix. Embedded bittorrent client setup, repack scraper json megathread, hydra cloud save files sync, python rpc server error"
+  },
+  {
+    "repo": "wangziqi06/724-office",
     "branch": "master",
     "language": "Python",
-    "description": "A community driven list of useful Scala libraries, frameworks and software."
+    "description": "7/24 Office — Self-evolving AI Agent system. 26 tools, 3500 lines pure Python, MCP/Skill plugins, three-layer memory, self-repair, 24/7 production."
   },
   {
-    "repo": "dypsilon/frontend-dev-bookmarks",
+    "repo": "debpalash/OmniVoice-Studio",
+    "branch": "main",
+    "language": "Python",
+    "description": "A Cinematic audio dubbing, Cloning and voice generation studio"
+  },
+  {
+    "repo": "fastai/course-v3",
     "branch": "master",
-    "language": "Other",
-    "description": "Manually curated collection of resources for frontend web developers."
+    "language": "Jupyter Notebook",
+    "description": "The 3rd edition of course.fast.ai"
+  },
+  {
+    "repo": "quic-go/quic-go",
+    "branch": "master",
+    "language": "Go",
+    "description": "A production-ready QUIC implementation in pure Go"
+  },
+  {
+    "repo": "dannyhsueh2/Forza-Horizon-6-Premium",
+    "branch": "main",
+    "language": "C++",
+    "description": "Forza Horizon 6 release date : PC system requirements, early access Steam. Premium Upgrade Bundle, Car Pass, VIP Membership. Japan map, Mt Fuji, Tokyo street racing, Touge Battles, JDM cars, Ferrari J50, Mazda Furai. Expansion 1, Expansion 2, I, , pre-load PC Steam, Game Pass Ultimate."
+  },
+  {
+    "repo": "Robbyant/lingbot-map",
+    "branch": "main",
+    "language": "Python",
+    "description": "A feed-forward 3D foundation model for reconstructing scenes from streaming data"
+  },
+  {
+    "repo": "steeliron550-ui/search-bibtex",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "[PolyCite] 基于多智能体协同、多源汇聚的论文引用元数据检索工具 A command-line tool for quickly scraping BibTeX information from computer science conferences and journals, optimized for LLM Multi-Agents."
+  },
+  {
+    "repo": "Voxybuns/at-icons",
+    "branch": "main",
+    "language": "HTML",
+    "description": "Open source icons for custom Godot nodes"
+  },
+  {
+    "repo": "Tonnyspiel/Easy_Backup_Scheduler",
+    "branch": "main",
+    "language": "Python",
+    "description": "Schedule automatic backups of folders to external drives, network shares, or cloud. Simple interface with multiple profiles."
+  },
+  {
+    "repo": "liuxiaopai-ai/ralph-desktop",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Ralph Desktop -  Start vague. Ralph Loop until perfect.  A visual controller for AI coding agents that helps you brainstorm requirements and execute tasks through persistent iteration."
+  },
+  {
+    "repo": "iflytek/skillhub",
+    "branch": "main",
+    "language": "Java",
+    "description": "Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy   on-premise with Docker or Kubernetes."
+  },
+  {
+    "repo": "TheGreatAzizi/AzuDL-GC2GD",
+    "branch": "main",
+    "language": "Python",
+    "description": "A powerful Google Colab downloader that saves torrents, YouTube videos, playlists, audio, and direct links straight to Google Drive."
   }
 ]
