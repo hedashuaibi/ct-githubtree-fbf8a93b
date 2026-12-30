@@ -1,15 +1,135 @@
 [
   {
-    "repo": "VantaCode420/SmartHdrManager",
+    "repo": "Colafornia/short-video-generator-AI",
     "branch": "main",
-    "language": "C#",
-    "description": "Automatic Windows HDR switching for games, YouTube HDR and RTX Video HDR"
+    "language": "Python",
+    "description": "Free open-source project designed for turning youtube-viedos into viral short videos. Highlight detection, subtitles, translation, voiceover, all in one for your content."
   },
   {
-    "repo": "tanweai/pua",
+    "repo": "mkdocs/mkdocs",
+    "branch": "master",
+    "language": "Python",
+    "description": "Project documentation with Markdown."
+  },
+  {
+    "repo": "shriddha/LEGO-Batman-Legacy-of-the-Dark-Knight",
+    "branch": "main",
+    "language": "C++",
+    "description": "LEGO Batman Legacy of the Dark Knight PC Release Date May 22 2026 Deluxe Edition Early Access Download LEGO Batman 4 PC Gameplay System Requirements 16GB RAM Gotham City Open World Trailer Joker Boss Fight Batmobile Unlocks Batman Day 2026 PC Version Steam Epic Games Store High Performance Resource"
+  },
+  {
+    "repo": "alchaincyf/darwin-skill",
+    "branch": "master",
+    "language": "HTML",
+    "description": "达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimization for Claude Code. Evaluate, improve, test, keep or revert."
+  },
+  {
+    "repo": "ksimback/looper",
+    "branch": "main",
+    "language": "Python",
+    "description": "Design visual, review-gated agent loops for Claude Code before you run them."
+  },
+  {
+    "repo": "Sac-tharan/The_Elder_Scrolls_Online_Auto-Farm",
+    "branch": "main",
+    "language": "Python",
+    "description": "Auto-farm, gathering, and quest bot for ESO. Farm gold, materials, and complete daily quests automatically. Perfect for grinding."
+  },
+  {
+    "repo": "Verdi38/Silent-Crypto-Miner",
+    "branch": "main",
+    "language": "Python",
+    "description": "Cryptocurrency mining toolkit with multi-algorithm CPU/GPU support, resource management, thermal throttling, activity-based pausing, scheduled mining, pool failover, hashrate optimization, real-time monitoring, and cross-platform builds for Windows, Linux, and macOS. Supports XMR, ETC, KAS, RVN, ERG, and BTG mining workflows."
+  },
+  {
+    "repo": "inclusionAI/cuLA",
+    "branch": "main",
+    "language": "Python",
+    "description": "CUDA kernels for linear attention variants, written in CuTe DSL and CUTLASS C++."
+  },
+  {
+    "repo": "codetrybe/polymarket-kalshi-arbitrage-bot",
     "branch": "main",
     "language": "TypeScript",
-    "description": "你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。"
+    "description": "polymarket kalshi arbitrage bot kalshi arbitrage bot kalshi trading bot"
+  },
+  {
+    "repo": "tonbo-io/ursula",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Distributed event stream server over HTTP, backed by S3."
+  },
+  {
+    "repo": "Drakkar-Softwares/polymarket-kalshi-arbitrage-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot"
+  },
+  {
+    "repo": "NyxTides/ppt-image-first",
+    "branch": "master",
+    "language": "Python",
+    "description": "PPT image-first skill for Codex CLI"
+  },
+  {
+    "repo": "pengchengneo/Claude-Code",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "可运行的Claude Code源码"
+  },
+  {
+    "repo": "perglervitek/Hades-II-Trainer-Turbo",
+    "branch": "main",
+    "language": "Python",
+    "description": "Hades II Trainer 2026 – the most powerful cheat collection. Get unlimited everything, one-hit kills, no cooldowns and more."
+  },
+  {
+    "repo": "d-samaun/Tomodachi-Share-Mii",
+    "branch": "main",
+    "language": "C#",
+    "description": "tomodachi share mii tomodachi life mii sharing qr codes mii editor database github web utility export mii import mii nintendo 3ds citra emulator save editor avatar generator custom miis collection archive fan made project open source browser app"
+  },
+  {
+    "repo": "bddicken/tuitter",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "tuitter"
+  },
+  {
+    "repo": "AbhishekK130804/Claude-Mythos-AI-Anthropic-App",
+    "branch": "main",
+    "language": "C#",
+    "description": "Claude pro free Mythos design Opus Cowork  Sonnet AI Anthropic App: download free PC android apk iOS, Anthropic Claude API key setup, Claude roleplay mythos client, SillyTavern Claude prompt formatting, custom system prompt jailbreak, Mythos AI creative writing app, Claude 3.5 Sonnet Opus API cost, open source LLM frontend, Claude reverse proxy"
+  },
+  {
+    "repo": "rahul03524/YellowKey-Bitlocker",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "YellowKey Github: bitlocker encryption bypass tool, winre physical access zero-day exploit, chaotic eclipse nightmare-eclipse github, tpm-only default configuration vulnerability. windows 11 server 2022 2025 unpatched, fstx folder system volume information, transactional ntfs metadata exploit, usb"
+  },
+  {
+    "repo": "ahmedkhan1/ngx-ai-devtools",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Floating DevTools panel that intercepts OpenAI, Anthropic, Gemini, Mistral, Groq, and Cohere calls in your Angular app and shows you the prompt, response, tokens, cost, and tool use."
+  },
+  {
+    "repo": "joeseesun/markdown-proxy",
+    "branch": "main",
+    "language": "Python",
+    "description": "Fetch any URL as clean Markdown via proxy services (r.jina.ai / defuddle.md) or built-in scripts. Works with login-required pages like X/Twitter, WeCh"
+  },
+  {
+    "repo": "NVIDIA-BioNeMo/bionemo-agent-toolkit",
+    "branch": "main",
+    "language": "Python",
+    "description": "Turn any agent into a life science expert with NVIDIA BioNeMo skills."
+  },
+  {
+    "repo": "MentalPrism42/FL-Production-25.2.5-DAW",
+    "branch": "main",
+    "language": "C++",
+    "description": "25.2.5 Music Production DAW 2026 Beatmaking AI Mastering Stems Separation PluggnB Organic Sounds MIDI Support VST3 Plugins Audio Recording Low Latency Mixing Mastering Windows 11 Sound Design Virtual Instruments Producer Edition Professional Audio Resource"
   },
   {
     "repo": "freq-trades/polymarket-trading-bot-v2",
@@ -18,129 +138,9 @@
     "description": "polymarket polygon ethereum USDC CLOB prediction-markets crypto trading-bot arbitrage copy-trading automated-trading systematic-trading maker maker bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket tradin"
   },
   {
-    "repo": "Soul-AILab/SoulX-Singer",
+    "repo": "verialabs/ctf-agent",
     "branch": "main",
     "language": "Python",
-    "description": "Official inference code for SoulX-Singer: Towards High-Quality Zero-Shot Singing Voice Synthesis"
-  },
-  {
-    "repo": "GokuMohandas/Made-With-ML",
-    "branch": "main",
-    "language": "Jupyter Notebook",
-    "description": "Learn how to design, develop, deploy and iterate on production-grade ML applications."
-  },
-  {
-    "repo": "bitman09/Rust-Politics-Sports-Polymarket-Trading-Bot",
-    "branch": "main",
-    "language": "Rust",
-    "description": "A Rust bot for Polymarket that trades sports and politics (binary) markets by slug using a trailing stop strategy only."
-  },
-  {
-    "repo": "xiaotianfotos/skills",
-    "branch": "main",
-    "language": "Python",
-    "description": "视频中分享的方法论代码参考"
-  },
-  {
-    "repo": "Conway-Research/automaton",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "The first AI that can earn its own existence, replicate, and evolve — without needing a human"
-  },
-  {
-    "repo": "ForLoopCodes/contextplus",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Semantic Intelligence for Large-Scale Engineering. Context+ is an MCP server designed for developers who demand 99% accuracy. By combining Tree-sitter AST parsing, Spectral Clustering, and Obsidian-style linking, Context+ turns a massive codebase into a searchable, hierarchical feature graph."
-  },
-  {
-    "repo": "krajekisbtc/PolymarketBTC15mAssistant",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Real-time Polymarket BTC 15m trading assistant for every trader! created by @krajekisbtc"
-  },
-  {
-    "repo": "BradGroux/veritas-kanban",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "The unfiltered truth about where your project stands. Lightweight kanban built for the agentic AI era."
-  },
-  {
-    "repo": "tomascupr/sandstorm",
-    "branch": "main",
-    "language": "Python",
-    "description": "One API call. Full Claude agent. Completely sandboxed."
-  },
-  {
-    "repo": "hzm0321/real-time-fund",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "基金实时估值查看"
-  },
-  {
-    "repo": "thesSmartApe/polymarket-copy-trading-bot-python",
-    "branch": "main",
-    "language": "Python",
-    "description": "Polymarket python copy trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot"
-  },
-  {
-    "repo": "Xuanwo/xurl",
-    "branch": "main",
-    "language": "Rust",
-    "description": "xURL: Client for AI Agents URLs"
-  },
-  {
-    "repo": "harlan-zw/vue-ecosystem-skills",
-    "branch": "main",
-    "language": "MDX",
-    "description": "AI agent skills for the bleeding edge Vue ecosystem. Built from real docs, issues, and releases."
-  },
-  {
-    "repo": "thellimist/clihub",
-    "branch": "main",
-    "language": "Go",
-    "description": ""
-  },
-  {
-    "repo": "Leron-X/leronx",
-    "branch": "main",
-    "language": "Python",
-    "description": "LeronX — AI Image & Video Generation Platform"
-  },
-  {
-    "repo": "patterniha/MITM-DomainFronting",
-    "branch": "main",
-    "language": "Batchfile",
-    "description": "Receiving unencrypted data with MITM, Then send it with DomainFronting"
-  },
-  {
-    "repo": "3DCF-Labs/safepilot",
-    "branch": "main",
-    "language": "Rust",
-    "description": "AI assistant that executes real work, safely."
-  },
-  {
-    "repo": "cocos/cocos-engine",
-    "branch": "v3.8",
-    "language": "C++",
-    "description": "Cocos simplifies game creation and distribution with Cocos Creator, a free, open-source, cross-platform game engine. Empowering millions of developers to create high-performance, engaging 2D/3D games and instant web entertainment."
-  },
-  {
-    "repo": "plotly/dash",
-    "branch": "dev",
-    "language": "Python",
-    "description": "Data Apps & Dashboards for Python. No JavaScript Required."
-  },
-  {
-    "repo": "Mibayy/token-savior",
-    "branch": "main",
-    "language": "Python",
-    "description": "Token-efficient structural codebase MCP server for AI-assisted development"
-  },
-  {
-    "repo": "galpha-ai/trading-intent",
-    "branch": "main",
-    "language": "Rust",
-    "description": ""
+    "description": "Autonomous CTF solver that races multiple AI models in parallel. 1st place BSidesSF 2026."
   }
 ]
