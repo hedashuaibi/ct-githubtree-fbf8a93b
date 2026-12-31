@@ -1,146 +1,146 @@
 [
   {
-    "repo": "nilbuild/stick-scene",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Skill to draw stick figure animated visuals"
-  },
-  {
-    "repo": "davebcn87/pi-autoresearch",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Autonomous experiment loop extension for pi"
-  },
-  {
-    "repo": "jackwener/wx-cli",
+    "repo": "hsusul/lore",
     "branch": "main",
     "language": "Rust",
-    "description": "WeChat local data CLI with daemon architecture"
-  },
-  {
-    "repo": "Henrygd/Beszel",
-    "branch": "main",
-    "language": "Go",
-    "description": "Lightweight server monitoring hub with historical data, docker stats, and alerts."
-  },
-  {
-    "repo": "vmware-tanzu/velero",
-    "branch": "main",
-    "language": "Go",
-    "description": "Backup and migrate Kubernetes applications and their persistent volumes"
-  },
-  {
-    "repo": "facebookresearch/llama",
-    "branch": "main",
-    "language": "Python",
-    "description": "Inference code for Llama models"
-  },
-  {
-    "repo": "openai/spinningup",
-    "branch": "master",
-    "language": "Python",
-    "description": "An educational resource to help anyone learn deep reinforcement learning."
-  },
-  {
-    "repo": "open-webui/open-webui",
-    "branch": "main",
-    "language": "Python",
-    "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)"
-  },
-  {
-    "repo": "ByteDance-Seed/Seed-Thinking-v1.5",
-    "branch": "main",
-    "language": "Other",
-    "description": "Seed-Thinking-v1.5 Model Release."
-  },
-  {
-    "repo": "golang-standards/project-layout",
-    "branch": "master",
-    "language": "Makefile",
-    "description": "Standard Go Project Layout"
-  },
-  {
-    "repo": "reduxjs/redux",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "A JS library for predictable global state management"
-  },
-  {
-    "repo": "activepieces/activepieces",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents"
-  },
-  {
-    "repo": "yzhao062/agent-style",
-    "branch": "main",
-    "language": "Python",
-    "description": "21 writing rules for AI coding and writing agents. Drop-in for Claude Code, Codex, Copilot, Cursor, and Aider, so their output reads like a tech pro."
-  },
-  {
-    "repo": "zanetanasta/Seed-Generator",
-    "branch": "main",
-    "language": "Python",
-    "description": "Professional BIP-39 Seed & HD Wallet Toolkit with 12–24 word mnemonics, checksum validation, BIP-44/49/84 derivation, and multi-chain support (BTC, ETH, SOL, LTC, DOGE, ADA, DOT, AVAX, ATOM, XRP, TRX). Features offline CSPRNG, PBKDF2-HMAC-SHA512, AES-256-GCM encryption, wallet recovery, CSV/JSON export, and custom derivation paths."
-  },
-  {
-    "repo": "AlgoInfraTech/polymarket-sports-betting-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Polymarket sports copy trading bot: polymarket sports trading bot polymarket copy trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket copytrading bot"
-  },
-  {
-    "repo": "DylanDavis1/DSCourier",
-    "branch": "main",
-    "language": "PowerShell",
     "description": ""
   },
   {
-    "repo": "remix-run/remix",
+    "repo": "p1ass/textlint-rule-preset-ai-words-ja",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Build Better Websites. Create modern, resilient user experiences with web fundamentals."
+    "description": "AI が書いた日本語に出てきやすい単語と言い回しを見つける textlint のプリセット"
   },
   {
-    "repo": "sogonov/anubis",
+    "repo": "theSchizz92/Fallout4-RT",
+    "branch": "f4rhi-1.4",
+    "language": "C++",
+    "description": "Project to take Fallout 4's recompiled source code, add an RHI layer for dx12 calls, and implement the various enhancements that come with it"
+  },
+  {
+    "repo": "sowarma/wp2shell-PoC",
     "branch": "main",
-    "language": "Kotlin",
-    "description": "Android app manager with VPN integration. Manages groups of apps by freezing/unfreezing them based on VPN connection state."
+    "language": "Python",
+    "description": "CVE-2026-63030 & CVE-2026-60137 RCE chain proof-of-concept"
   },
   {
-    "repo": "steipete/wacrawl",
+    "repo": "Stormeye85/robinhood-token-sniper",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Ultimate Robinhood token sniper bot"
+  },
+  {
+    "repo": "magicrew/doc7",
     "branch": "main",
     "language": "Go",
-    "description": "🧾 WhatsApp archaeology with encrypted receipts"
+    "description": "Turn documents into AI-ready Markdown with visual understanding"
   },
   {
-    "repo": "twbs/bootstrap",
+    "repo": "crawfordxx/xiaoma-durex-copywriter",
     "branch": "main",
-    "language": "MDX",
-    "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web."
+    "language": "Python",
+    "description": "杜蕾斯式文案与海报 Skill for Claude Code —— 双层语义方法论 + 8 个文案公式 + 从 260 张原始海报拆解的视觉系统 + AI 出图/代码排版管线"
   },
   {
-    "repo": "nesaminua/claude-code-lsp-enforcement-kit",
+    "repo": "Fratres-X-AI/JamBoy",
+    "branch": "main",
+    "language": "Python",
+    "description": "GPS-denied drone navigation layer: optical flow + offline map geo-match + EKF → MAVLink (sim-validated)."
+  },
+  {
+    "repo": "MIgHTy-alIeN/Trading-Bot",
+    "branch": "main",
+    "language": "Solidity",
+    "description": "An arbitrage bot is a smart contract connected to an external automation script that controls its operation."
+  },
+  {
+    "repo": "hassancs91/claude-youtube-editor",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "dmtrKovalenko/bashka",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Stop running unverified bash scripts to install software! curl <url> | bashKA for static verification of bash script safty and managing installed software"
+  },
+  {
+    "repo": "alishamari/SwarmGrid",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Hooks that force Claude Code to use LSP instead of Grep for code navigation. Saves   ~80% tokens"
+    "description": "Edge-centric, autonomous systems harnessing distributed task queuing with real-time auto-scaling and robust fault-tolerant CoreX capabilities."
   },
   {
-    "repo": "bitcoin/bitcoin",
-    "branch": "master",
-    "language": "C++",
-    "description": "Bitcoin Core integration/staging tree"
+    "repo": "littledivy/mimic",
+    "branch": "main",
+    "language": "Python",
+    "description": "Intercept any app, then call it from Python like a library"
   },
   {
-    "repo": "balancer/balancer-v2-monorepo",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "Balancer V2 Monorepo"
-  },
-  {
-    "repo": "fullcalendar/fullcalendar",
+    "repo": "Zev55555/fragment-garden",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Full-sized drag & drop event calendar in JavaScript"
+    "description": ""
+  },
+  {
+    "repo": "x4gKing/Marzban-Node",
+    "branch": "main",
+    "language": "Dockerfile",
+    "description": ""
+  },
+  {
+    "repo": "edaywalid/undo",
+    "branch": "main",
+    "language": "Go",
+    "description": "Undo what the last shell command did to the filesystem"
+  },
+  {
+    "repo": "GuyWithTwoCats/TheGallery",
+    "branch": "main",
+    "language": "CSS",
+    "description": "Fifty Fable-generated websites that you can use as style examples for your vibe-coded website designs."
+  },
+  {
+    "repo": "anthropics/uplifting-biomolecular-modeling",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "AdelanSoulX/PM-Sniper",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "MobAI-App/simslim",
+    "branch": "main",
+    "language": "Go",
+    "description": "Run more iOS simulators on one Mac by disabling background daemons a simulator doesn't need"
+  },
+  {
+    "repo": "sequilade/tokentab",
+    "branch": "main",
+    "language": "Python",
+    "description": "A CLI that reads Claude Code, Codex, and Gemini CLI session logs and works out how much they cost, by model, project, and day."
+  },
+  {
+    "repo": "jwuthri-cloud/Tracely-ai",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "oversecured/Samsung_Vulnerabilities",
+    "branch": "main",
+    "language": "Java",
+    "description": "176 vulnerabilities in Samsung preinstalled Android apps"
+  },
+  {
+    "repo": "VDERR/echocat-skill-panel-3.0",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "DSH 技能调用审计 + 应用内 skill 管理器"
   }
 ]

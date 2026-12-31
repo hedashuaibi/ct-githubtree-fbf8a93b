@@ -1,8 +1,8 @@
 {
-  "repo": "lusor-ai/blood-phone",
+  "repo": "skydivelight/SkydiveLight",
   "branch": "main",
-  "language": "Shell",
-  "description": "Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.",
-  "stars": 333,
-  "forks": 23
+  "language": "Python",
+  "description": "A fully open-source computer use agent framework with real-time, full-duplex audio and video. It reasons continuously, responds quickly, and runs indefinitely. Inspired by Skydive.",
+  "stars": 301,
+  "forks": 15
 }
