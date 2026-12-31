@@ -1,146 +1,146 @@
 [
   {
-    "repo": "zeemscript/TrustMint",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Open-source toolkit for compliant real-world asset tokenization on Stellar.KYC registry, compliance engine, and asset templates for invoices, property shares, and carbon credits."
-  },
-  {
-    "repo": "droidrun/mobile-jev",
+    "repo": "nilbuild/stick-scene",
     "branch": "main",
     "language": "JavaScript",
-    "description": ""
+    "description": "Skill to draw stick figure animated visuals"
   },
   {
-    "repo": "ruc-datalab/EvoOntology",
-    "branch": "master",
-    "language": "Python",
-    "description": "EvoOntology: A Self-Evolving Ontology Layer for Data Agents ⚙️ EvoOntology插件为Claude Code/Codex 建立&进化本体层"
-  },
-  {
-    "repo": "sv-number/mcp-server",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "MCP server for AI agents that need a phone number: order a private number in any country, read the SMS verification code, hand it back."
-  },
-  {
-    "repo": "EXXETA/exxperts",
+    "repo": "davebcn87/pi-autoresearch",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Persistent AI rooms with governed, approval-gated memory: local-first, on your machine."
+    "description": "Autonomous experiment loop extension for pi"
   },
   {
-    "repo": "jackwener/wx-cli-again",
+    "repo": "jackwener/wx-cli",
     "branch": "main",
     "language": "Rust",
-    "description": "WeChat local data CLI (query/decrypt/export) — fresh start from wx-cli"
+    "description": "WeChat local data CLI with daemon architecture"
   },
   {
-    "repo": "coolbbcamp/OfficialSite",
+    "repo": "Henrygd/Beszel",
+    "branch": "main",
+    "language": "Go",
+    "description": "Lightweight server monitoring hub with historical data, docker stats, and alerts."
+  },
+  {
+    "repo": "vmware-tanzu/velero",
+    "branch": "main",
+    "language": "Go",
+    "description": "Backup and migrate Kubernetes applications and their persistent volumes"
+  },
+  {
+    "repo": "facebookresearch/llama",
+    "branch": "main",
+    "language": "Python",
+    "description": "Inference code for Llama models"
+  },
+  {
+    "repo": "openai/spinningup",
     "branch": "master",
-    "language": "JavaScript",
-    "description": "https://coolbb.site"
+    "language": "Python",
+    "description": "An educational resource to help anyone learn deep reinforcement learning."
   },
   {
-    "repo": "Interactive-Active-AI/NextTransformer",
+    "repo": "open-webui/open-webui",
     "branch": "main",
     "language": "Python",
-    "description": ":sunrise: A comprehensive, cutting-edge open-source framework for next-generation Transformers/LLM, with compute-matched benchmarking and a platform for autonomous architecture research."
+    "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)"
   },
   {
-    "repo": "hr98w/jev-visual",
+    "repo": "ByteDance-Seed/Seed-Thinking-v1.5",
+    "branch": "main",
+    "language": "Other",
+    "description": "Seed-Thinking-v1.5 Model Release."
+  },
+  {
+    "repo": "golang-standards/project-layout",
+    "branch": "master",
+    "language": "Makefile",
+    "description": "Standard Go Project Layout"
+  },
+  {
+    "repo": "reduxjs/redux",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "A JS library for predictable global state management"
+  },
+  {
+    "repo": "activepieces/activepieces",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents"
+  },
+  {
+    "repo": "yzhao062/agent-style",
     "branch": "main",
     "language": "Python",
-    "description": "An educational Jev-like visual inference experiment on Apple Silicon: shared context, direct candidate scoring, and local visual demos."
+    "description": "21 writing rules for AI coding and writing agents. Drop-in for Claude Code, Codex, Copilot, Cursor, and Aider, so their output reads like a tech pro."
   },
   {
-    "repo": "bespokelabsai/nimble",
+    "repo": "zanetanasta/Seed-Generator",
     "branch": "main",
     "language": "Python",
-    "description": "Local typed decisions, contrastive data curation, and model evaluation."
+    "description": "Professional BIP-39 Seed & HD Wallet Toolkit with 12–24 word mnemonics, checksum validation, BIP-44/49/84 derivation, and multi-chain support (BTC, ETH, SOL, LTC, DOGE, ADA, DOT, AVAX, ATOM, XRP, TRX). Features offline CSPRNG, PBKDF2-HMAC-SHA512, AES-256-GCM encryption, wallet recovery, CSV/JSON export, and custom derivation paths."
   },
   {
-    "repo": "kunchenguid/headless",
+    "repo": "AlgoInfraTech/polymarket-sports-betting-bot",
     "branch": "main",
-    "language": "Shell",
-    "description": "Agent skill that sets up a headless Mac, Linux or Windows machine over SSH, step by step, without ever seeing the admin password."
+    "language": "TypeScript",
+    "description": "Polymarket sports copy trading bot: polymarket sports trading bot polymarket copy trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket copytrading bot"
   },
   {
-    "repo": "voyager-so/vork",
+    "repo": "DylanDavis1/DSCourier",
     "branch": "main",
-    "language": "Rust",
-    "description": "Headless 3D and VFX engine for agents. Research preview."
-  },
-  {
-    "repo": "lidge-jun/aside-codemode",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "One call where Aside used to spend fifty — rg-backed search, Aside-shaped file tools, and batched browser work inside a single sandboxed JavaScript block. On a real folder, 55s of find+grep became 1s."
-  },
-  {
-    "repo": "seamusc/papermono-shopping-list",
-    "branch": "main",
-    "language": "C++",
-    "description": "E-paper shopping list for the M5Stack PaperMono, with a FastAPI server and phone web UI"
-  },
-  {
-    "repo": "mater1996/travel-planning",
-    "branch": "main",
-    "language": "Python",
-    "description": "travel planning"
-  },
-  {
-    "repo": "Kappaemme-git/codex-first-customer-finder-skill",
-    "branch": "main",
-    "language": "Python",
-    "description": "A Codex skill that finds evidence-backed potential first customers from recent public signals."
-  },
-  {
-    "repo": "mofan6/Moect",
-    "branch": "main",
-    "language": "Python",
-    "description": "Windows 微信 4.x 聊天记录导出、备份与离线归档工具 · WeChat chat history exporter & backup. 支持好友/群聊、头像、图片、GIF 表情、音视频、文件、链接、小程序、引用回复和合并转发；支持 HTML、JSON、JSONL、TXT、CSV、Markdown 导出、批量任务、消息搜索及时间筛选，提供一键安装包。"
-  },
-  {
-    "repo": "finktheartist/sakuga-vfx",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Twelve ordinary UI controls that react like anime. One file each, no dependencies."
-  },
-  {
-    "repo": "thebriangao/pebble",
-    "branch": "main",
-    "language": "Swift",
-    "description": "The open-source alternative to Minecraft: Java Edition, a complete block-survival game in ~45,000 lines of Swift + Metal. Zero dependencies, fully deterministic, singleplayer for now. Not affiliated with Mojang or Microsoft. We lowkey need y'all to submit bug reports cuz there are so many 😭"
-  },
-  {
-    "repo": "theforeveriris/simulated-12306-view",
-    "branch": "main",
-    "language": "HTML",
-    "description": "简易的12306购票模拟器.用于应急应付对方请求看购票截图的无理要求"
-  },
-  {
-    "repo": "https-deeplearning-ai/sc-agent-skills-files",
-    "branch": "main",
-    "language": "Python",
+    "language": "PowerShell",
     "description": ""
   },
   {
-    "repo": "cH1LLa/Photoshop-v27.6",
+    "repo": "remix-run/remix",
     "branch": "main",
-    "language": "C++",
-    "description": "Adobe Photoshop v27.6 Download April 2026 Release New Features AI Rotate Object Reflection Removal Tool Firefly Image 5 Gemini 3.1 Integration Generative Fill Multi Reference Images Fix Stutter Remove Distractions Tutorial 4K Upscaling Creative Cloud Update Photography Plan Best Photo Editor 2026 Free Trial Latest Build"
+    "language": "TypeScript",
+    "description": "Build Better Websites. Create modern, resilient user experiences with web fundamentals."
   },
   {
-    "repo": "vkhanhqui/figma-mcp-go",
+    "repo": "sogonov/anubis",
+    "branch": "main",
+    "language": "Kotlin",
+    "description": "Android app manager with VPN integration. Manages groups of apps by freezing/unfreezing them based on VPN connection state."
+  },
+  {
+    "repo": "steipete/wacrawl",
     "branch": "main",
     "language": "Go",
-    "description": "Figma MCP for free users — no rate limits, full read/write, text to designs, designs to code"
+    "description": "🧾 WhatsApp archaeology with encrypted receipts"
   },
   {
-    "repo": "eliudmakd782/vocal-craft-studio",
+    "repo": "twbs/bootstrap",
     "branch": "main",
-    "language": "HTML",
-    "description": "Tuned Hindi & English AI Voice Studio 2026 – Batch Cloning & TTS"
+    "language": "MDX",
+    "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web."
+  },
+  {
+    "repo": "nesaminua/claude-code-lsp-enforcement-kit",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Hooks that force Claude Code to use LSP instead of Grep for code navigation. Saves   ~80% tokens"
+  },
+  {
+    "repo": "bitcoin/bitcoin",
+    "branch": "master",
+    "language": "C++",
+    "description": "Bitcoin Core integration/staging tree"
+  },
+  {
+    "repo": "balancer/balancer-v2-monorepo",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Balancer V2 Monorepo"
+  },
+  {
+    "repo": "fullcalendar/fullcalendar",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Full-sized drag & drop event calendar in JavaScript"
   }
 ]

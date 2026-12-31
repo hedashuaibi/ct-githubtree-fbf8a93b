@@ -1,8 +1,8 @@
 {
-  "repo": "raihankhan-rk/bloodwright",
+  "repo": "lusor-ai/blood-phone",
   "branch": "main",
-  "language": "JavaScript",
-  "description": "Ultra-low-resource drop-in Playwright alternative built for AI Agents",
-  "stars": 291,
-  "forks": 14
+  "language": "Shell",
+  "description": "Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.",
+  "stars": 333,
+  "forks": 23
 }
