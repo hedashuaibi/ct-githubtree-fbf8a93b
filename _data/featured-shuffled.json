@@ -1,146 +1,146 @@
 [
   {
-    "repo": "Colafornia/short-video-generator-AI",
-    "branch": "main",
-    "language": "Python",
-    "description": "Free open-source project designed for turning youtube-viedos into viral short videos. Highlight detection, subtitles, translation, voiceover, all in one for your content."
-  },
-  {
-    "repo": "mkdocs/mkdocs",
-    "branch": "master",
-    "language": "Python",
-    "description": "Project documentation with Markdown."
-  },
-  {
-    "repo": "shriddha/LEGO-Batman-Legacy-of-the-Dark-Knight",
-    "branch": "main",
-    "language": "C++",
-    "description": "LEGO Batman Legacy of the Dark Knight PC Release Date May 22 2026 Deluxe Edition Early Access Download LEGO Batman 4 PC Gameplay System Requirements 16GB RAM Gotham City Open World Trailer Joker Boss Fight Batmobile Unlocks Batman Day 2026 PC Version Steam Epic Games Store High Performance Resource"
-  },
-  {
-    "repo": "alchaincyf/darwin-skill",
-    "branch": "master",
-    "language": "HTML",
-    "description": "达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimization for Claude Code. Evaluate, improve, test, keep or revert."
-  },
-  {
-    "repo": "ksimback/looper",
-    "branch": "main",
-    "language": "Python",
-    "description": "Design visual, review-gated agent loops for Claude Code before you run them."
-  },
-  {
-    "repo": "Sac-tharan/The_Elder_Scrolls_Online_Auto-Farm",
-    "branch": "main",
-    "language": "Python",
-    "description": "Auto-farm, gathering, and quest bot for ESO. Farm gold, materials, and complete daily quests automatically. Perfect for grinding."
-  },
-  {
-    "repo": "Verdi38/Silent-Crypto-Miner",
-    "branch": "main",
-    "language": "Python",
-    "description": "Cryptocurrency mining toolkit with multi-algorithm CPU/GPU support, resource management, thermal throttling, activity-based pausing, scheduled mining, pool failover, hashrate optimization, real-time monitoring, and cross-platform builds for Windows, Linux, and macOS. Supports XMR, ETC, KAS, RVN, ERG, and BTG mining workflows."
-  },
-  {
-    "repo": "inclusionAI/cuLA",
-    "branch": "main",
-    "language": "Python",
-    "description": "CUDA kernels for linear attention variants, written in CuTe DSL and CUTLASS C++."
-  },
-  {
-    "repo": "codetrybe/polymarket-kalshi-arbitrage-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket kalshi arbitrage bot kalshi arbitrage bot kalshi trading bot"
-  },
-  {
-    "repo": "tonbo-io/ursula",
+    "repo": "zeemscript/TrustMint",
     "branch": "main",
     "language": "Rust",
-    "description": "Distributed event stream server over HTTP, backed by S3."
+    "description": "Open-source toolkit for compliant real-world asset tokenization on Stellar.KYC registry, compliance engine, and asset templates for invoices, property shares, and carbon credits."
   },
   {
-    "repo": "Drakkar-Softwares/polymarket-kalshi-arbitrage-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot,polymarket trading bot, polymarket bot, polymarket kalshi trading bot"
-  },
-  {
-    "repo": "NyxTides/ppt-image-first",
-    "branch": "master",
-    "language": "Python",
-    "description": "PPT image-first skill for Codex CLI"
-  },
-  {
-    "repo": "pengchengneo/Claude-Code",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "可运行的Claude Code源码"
-  },
-  {
-    "repo": "perglervitek/Hades-II-Trainer-Turbo",
-    "branch": "main",
-    "language": "Python",
-    "description": "Hades II Trainer 2026 – the most powerful cheat collection. Get unlimited everything, one-hit kills, no cooldowns and more."
-  },
-  {
-    "repo": "d-samaun/Tomodachi-Share-Mii",
-    "branch": "main",
-    "language": "C#",
-    "description": "tomodachi share mii tomodachi life mii sharing qr codes mii editor database github web utility export mii import mii nintendo 3ds citra emulator save editor avatar generator custom miis collection archive fan made project open source browser app"
-  },
-  {
-    "repo": "bddicken/tuitter",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "tuitter"
-  },
-  {
-    "repo": "AbhishekK130804/Claude-Mythos-AI-Anthropic-App",
-    "branch": "main",
-    "language": "C#",
-    "description": "Claude pro free Mythos design Opus Cowork  Sonnet AI Anthropic App: download free PC android apk iOS, Anthropic Claude API key setup, Claude roleplay mythos client, SillyTavern Claude prompt formatting, custom system prompt jailbreak, Mythos AI creative writing app, Claude 3.5 Sonnet Opus API cost, open source LLM frontend, Claude reverse proxy"
-  },
-  {
-    "repo": "rahul03524/YellowKey-Bitlocker",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "YellowKey Github: bitlocker encryption bypass tool, winre physical access zero-day exploit, chaotic eclipse nightmare-eclipse github, tpm-only default configuration vulnerability. windows 11 server 2022 2025 unpatched, fstx folder system volume information, transactional ntfs metadata exploit, usb"
-  },
-  {
-    "repo": "ahmedkhan1/ngx-ai-devtools",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Floating DevTools panel that intercepts OpenAI, Anthropic, Gemini, Mistral, Groq, and Cohere calls in your Angular app and shows you the prompt, response, tokens, cost, and tool use."
-  },
-  {
-    "repo": "joeseesun/markdown-proxy",
-    "branch": "main",
-    "language": "Python",
-    "description": "Fetch any URL as clean Markdown via proxy services (r.jina.ai / defuddle.md) or built-in scripts. Works with login-required pages like X/Twitter, WeCh"
-  },
-  {
-    "repo": "NVIDIA-BioNeMo/bionemo-agent-toolkit",
-    "branch": "main",
-    "language": "Python",
-    "description": "Turn any agent into a life science expert with NVIDIA BioNeMo skills."
-  },
-  {
-    "repo": "MentalPrism42/FL-Production-25.2.5-DAW",
-    "branch": "main",
-    "language": "C++",
-    "description": "25.2.5 Music Production DAW 2026 Beatmaking AI Mastering Stems Separation PluggnB Organic Sounds MIDI Support VST3 Plugins Audio Recording Low Latency Mixing Mastering Windows 11 Sound Design Virtual Instruments Producer Edition Professional Audio Resource"
-  },
-  {
-    "repo": "freq-trades/polymarket-trading-bot-v2",
+    "repo": "droidrun/mobile-jev",
     "branch": "main",
     "language": "JavaScript",
-    "description": "polymarket polygon ethereum USDC CLOB prediction-markets crypto trading-bot arbitrage copy-trading automated-trading systematic-trading maker maker bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket tradin"
+    "description": ""
   },
   {
-    "repo": "verialabs/ctf-agent",
+    "repo": "ruc-datalab/EvoOntology",
+    "branch": "master",
+    "language": "Python",
+    "description": "EvoOntology: A Self-Evolving Ontology Layer for Data Agents ⚙️ EvoOntology插件为Claude Code/Codex 建立&进化本体层"
+  },
+  {
+    "repo": "sv-number/mcp-server",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "MCP server for AI agents that need a phone number: order a private number in any country, read the SMS verification code, hand it back."
+  },
+  {
+    "repo": "EXXETA/exxperts",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Persistent AI rooms with governed, approval-gated memory: local-first, on your machine."
+  },
+  {
+    "repo": "jackwener/wx-cli-again",
+    "branch": "main",
+    "language": "Rust",
+    "description": "WeChat local data CLI (query/decrypt/export) — fresh start from wx-cli"
+  },
+  {
+    "repo": "coolbbcamp/OfficialSite",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "https://coolbb.site"
+  },
+  {
+    "repo": "Interactive-Active-AI/NextTransformer",
     "branch": "main",
     "language": "Python",
-    "description": "Autonomous CTF solver that races multiple AI models in parallel. 1st place BSidesSF 2026."
+    "description": ":sunrise: A comprehensive, cutting-edge open-source framework for next-generation Transformers/LLM, with compute-matched benchmarking and a platform for autonomous architecture research."
+  },
+  {
+    "repo": "hr98w/jev-visual",
+    "branch": "main",
+    "language": "Python",
+    "description": "An educational Jev-like visual inference experiment on Apple Silicon: shared context, direct candidate scoring, and local visual demos."
+  },
+  {
+    "repo": "bespokelabsai/nimble",
+    "branch": "main",
+    "language": "Python",
+    "description": "Local typed decisions, contrastive data curation, and model evaluation."
+  },
+  {
+    "repo": "kunchenguid/headless",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Agent skill that sets up a headless Mac, Linux or Windows machine over SSH, step by step, without ever seeing the admin password."
+  },
+  {
+    "repo": "voyager-so/vork",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Headless 3D and VFX engine for agents. Research preview."
+  },
+  {
+    "repo": "lidge-jun/aside-codemode",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "One call where Aside used to spend fifty — rg-backed search, Aside-shaped file tools, and batched browser work inside a single sandboxed JavaScript block. On a real folder, 55s of find+grep became 1s."
+  },
+  {
+    "repo": "seamusc/papermono-shopping-list",
+    "branch": "main",
+    "language": "C++",
+    "description": "E-paper shopping list for the M5Stack PaperMono, with a FastAPI server and phone web UI"
+  },
+  {
+    "repo": "mater1996/travel-planning",
+    "branch": "main",
+    "language": "Python",
+    "description": "travel planning"
+  },
+  {
+    "repo": "Kappaemme-git/codex-first-customer-finder-skill",
+    "branch": "main",
+    "language": "Python",
+    "description": "A Codex skill that finds evidence-backed potential first customers from recent public signals."
+  },
+  {
+    "repo": "mofan6/Moect",
+    "branch": "main",
+    "language": "Python",
+    "description": "Windows 微信 4.x 聊天记录导出、备份与离线归档工具 · WeChat chat history exporter & backup. 支持好友/群聊、头像、图片、GIF 表情、音视频、文件、链接、小程序、引用回复和合并转发；支持 HTML、JSON、JSONL、TXT、CSV、Markdown 导出、批量任务、消息搜索及时间筛选，提供一键安装包。"
+  },
+  {
+    "repo": "finktheartist/sakuga-vfx",
+    "branch": "main",
+    "language": "HTML",
+    "description": "Twelve ordinary UI controls that react like anime. One file each, no dependencies."
+  },
+  {
+    "repo": "thebriangao/pebble",
+    "branch": "main",
+    "language": "Swift",
+    "description": "The open-source alternative to Minecraft: Java Edition, a complete block-survival game in ~45,000 lines of Swift + Metal. Zero dependencies, fully deterministic, singleplayer for now. Not affiliated with Mojang or Microsoft. We lowkey need y'all to submit bug reports cuz there are so many 😭"
+  },
+  {
+    "repo": "theforeveriris/simulated-12306-view",
+    "branch": "main",
+    "language": "HTML",
+    "description": "简易的12306购票模拟器.用于应急应付对方请求看购票截图的无理要求"
+  },
+  {
+    "repo": "https-deeplearning-ai/sc-agent-skills-files",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "cH1LLa/Photoshop-v27.6",
+    "branch": "main",
+    "language": "C++",
+    "description": "Adobe Photoshop v27.6 Download April 2026 Release New Features AI Rotate Object Reflection Removal Tool Firefly Image 5 Gemini 3.1 Integration Generative Fill Multi Reference Images Fix Stutter Remove Distractions Tutorial 4K Upscaling Creative Cloud Update Photography Plan Best Photo Editor 2026 Free Trial Latest Build"
+  },
+  {
+    "repo": "vkhanhqui/figma-mcp-go",
+    "branch": "main",
+    "language": "Go",
+    "description": "Figma MCP for free users — no rate limits, full read/write, text to designs, designs to code"
+  },
+  {
+    "repo": "eliudmakd782/vocal-craft-studio",
+    "branch": "main",
+    "language": "HTML",
+    "description": "Tuned Hindi & English AI Voice Studio 2026 – Batch Cloning & TTS"
   }
 ]

@@ -1,8 +1,8 @@
 {
-  "repo": "assaleyannjerede-eng/sre-intel-github",
+  "repo": "raihankhan-rk/bloodwright",
   "branch": "main",
-  "language": "HTML",
-  "description": "Map PE imports, TLS, and virtual files — trace D3D12 and DirectStorage calls",
-  "stars": 284,
-  "forks": 0
+  "language": "JavaScript",
+  "description": "Ultra-low-resource drop-in Playwright alternative built for AI Agents",
+  "stars": 291,
+  "forks": 14
 }
