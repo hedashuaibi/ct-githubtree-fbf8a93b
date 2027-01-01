@@ -1,146 +1,146 @@
 [
   {
-    "repo": "hsusul/lore",
-    "branch": "main",
-    "language": "Rust",
-    "description": ""
-  },
-  {
-    "repo": "p1ass/textlint-rule-preset-ai-words-ja",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "AI が書いた日本語に出てきやすい単語と言い回しを見つける textlint のプリセット"
-  },
-  {
-    "repo": "theSchizz92/Fallout4-RT",
-    "branch": "f4rhi-1.4",
-    "language": "C++",
-    "description": "Project to take Fallout 4's recompiled source code, add an RHI layer for dx12 calls, and implement the various enhancements that come with it"
-  },
-  {
-    "repo": "sowarma/wp2shell-PoC",
+    "repo": "CIntellifusion/MultiWorld",
     "branch": "main",
     "language": "Python",
-    "description": "CVE-2026-63030 & CVE-2026-60137 RCE chain proof-of-concept"
+    "description": "Official Implementation of MultiWorld: Scalable Multi-Agent Multi-View Video World Models"
   },
   {
-    "repo": "Stormeye85/robinhood-token-sniper",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Ultimate Robinhood token sniper bot"
-  },
-  {
-    "repo": "magicrew/doc7",
-    "branch": "main",
-    "language": "Go",
-    "description": "Turn documents into AI-ready Markdown with visual understanding"
-  },
-  {
-    "repo": "crawfordxx/xiaoma-durex-copywriter",
+    "repo": "Yaolinwang/AITD",
     "branch": "main",
     "language": "Python",
-    "description": "杜蕾斯式文案与海报 Skill for Claude Code —— 双层语义方法论 + 8 个文案公式 + 从 260 张原始海报拆解的视觉系统 + AI 出图/代码排版管线"
+    "description": "AI Trading Agent for Everyone"
   },
   {
-    "repo": "Fratres-X-AI/JamBoy",
-    "branch": "main",
-    "language": "Python",
-    "description": "GPS-denied drone navigation layer: optical flow + offline map geo-match + EKF → MAVLink (sim-validated)."
-  },
-  {
-    "repo": "MIgHTy-alIeN/Trading-Bot",
-    "branch": "main",
-    "language": "Solidity",
-    "description": "An arbitrage bot is a smart contract connected to an external automation script that controls its operation."
-  },
-  {
-    "repo": "hassancs91/claude-youtube-editor",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "dmtrKovalenko/bashka",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Stop running unverified bash scripts to install software! curl <url> | bashKA for static verification of bash script safty and managing installed software"
-  },
-  {
-    "repo": "alishamari/SwarmGrid",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Edge-centric, autonomous systems harnessing distributed task queuing with real-time auto-scaling and robust fault-tolerant CoreX capabilities."
-  },
-  {
-    "repo": "littledivy/mimic",
-    "branch": "main",
-    "language": "Python",
-    "description": "Intercept any app, then call it from Python like a library"
-  },
-  {
-    "repo": "Zev55555/fragment-garden",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "x4gKing/Marzban-Node",
-    "branch": "main",
-    "language": "Dockerfile",
-    "description": ""
-  },
-  {
-    "repo": "edaywalid/undo",
-    "branch": "main",
-    "language": "Go",
-    "description": "Undo what the last shell command did to the filesystem"
-  },
-  {
-    "repo": "GuyWithTwoCats/TheGallery",
-    "branch": "main",
-    "language": "CSS",
-    "description": "Fifty Fable-generated websites that you can use as style examples for your vibe-coded website designs."
-  },
-  {
-    "repo": "anthropics/uplifting-biomolecular-modeling",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "AdelanSoulX/PM-Sniper",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "MobAI-App/simslim",
-    "branch": "main",
-    "language": "Go",
-    "description": "Run more iOS simulators on one Mac by disabling background daemons a simulator doesn't need"
-  },
-  {
-    "repo": "sequilade/tokentab",
-    "branch": "main",
-    "language": "Python",
-    "description": "A CLI that reads Claude Code, Codex, and Gemini CLI session logs and works out how much they cost, by model, project, and day."
-  },
-  {
-    "repo": "jwuthri-cloud/Tracely-ai",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "oversecured/Samsung_Vulnerabilities",
+    "repo": "fmhyplay/android",
     "branch": "main",
     "language": "Java",
-    "description": "176 vulnerabilities in Samsung preinstalled Android apps"
+    "description": "FMHYPlay: any streaming site, a real player. A TV-first Android app with a native player, ad blocking, in-app WARP and IPTV."
   },
   {
-    "repo": "VDERR/echocat-skill-panel-3.0",
+    "repo": "huggingface/transformers",
     "branch": "main",
+    "language": "Python",
+    "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training."
+  },
+  {
+    "repo": "L1AD/claude-task-viewer",
+    "branch": "main",
+    "language": "HTML",
+    "description": "A web-based Kanban board for viewing Claude Code tasks"
+  },
+  {
+    "repo": "PabloLopezParada/RACCOIN-Coin-Pusher-Roguelike-Desktop",
+    "branch": "main",
+    "language": "C++",
+    "description": "RACCOIN: Coin Pusher Roguelike Full Version 2026 is an addictive blend of classic coin pusher machines and roguelike gameplay. Push coins, collect epic rewards, upgrade your raccoon, unlock powerful relics and new machines across endless runs. Deep progression, high replayability, and satisfying coin mechanics. 🦝"
+  },
+  {
+    "repo": "zennomi/truyendrive",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Biến Google Drive thành Web Truyện"
+  },
+  {
+    "repo": "Okyumi/OverTrack",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Overland travel route planner — from Tokyo to Antarctica, no flights required."
+  },
+  {
+    "repo": "fastlane/fastlane",
+    "branch": "master",
+    "language": "Ruby",
+    "description": "🚀 The easiest way to automate building and releasing your iOS and Android apps"
+  },
+  {
+    "repo": "MarlinFirmware/Marlin",
+    "branch": "bugfix-2.1.x",
+    "language": "C++",
+    "description": "Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers.  Marlin supports all common platforms.   Many commercial 3D printers come with Marlin installed.  Check with your vendor if you need source code for your specific machine."
+  },
+  {
+    "repo": "samber/cc-skills-golang",
+    "branch": "main",
+    "language": "Go",
+    "description": "🧑‍🎨 A collection of Golang agentic skills that works"
+  },
+  {
+    "repo": "Kr3n3r/ARC_Raiders_ESP___Aimbot",
+    "branch": "main",
+    "language": "Python",
+    "description": "ESP, aimbot, and radar hack for ARC Raiders (upcoming). See enemies, loot, and objectives through walls. Dominate the battlefield."
+  },
+  {
+    "repo": "scikit-learn/scikit-learn",
+    "branch": "main",
+    "language": "Python",
+    "description": "scikit-learn: machine learning in Python"
+  },
+  {
+    "repo": "foyzulkarim/claude-lens",
+    "branch": "main",
+    "language": "HTML",
+    "description": ""
+  },
+  {
+    "repo": "Junyi42/LoGeR",
+    "branch": "main",
+    "language": "Python",
+    "description": "Reimplementation of LoGeR: Long-Context Geometric Reconstruction with Hybrid Memory"
+  },
+  {
+    "repo": "Russell-cell/PPT-Design-Prompt",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "spiritov/ds.css",
+    "branch": "main",
+    "language": "CSS",
+    "description": "A css framework recreating the DS / DS Lite's UI"
+  },
+  {
+    "repo": "zhristophe/Claude-Mythos-AI-Anthropic-App",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "claude mythos ai anthropic app github open source desktop mobile client abhishekk130804 anthropic api key creative writing roleplay character cards deep reasoning chain of thought system prompts jailbreak windows macos linux android apk next js electron tauri python rust download setup guide tutorial latest version 2026 free update"
+  },
+  {
+    "repo": "FireRedTeam/FireRedVAD",
+    "branch": "main",
+    "language": "Python",
+    "description": "A SOTA Industrial-Grade Voice Activity Detection & Audio Event Detection, supporting 100+ languages, outperforming Silero-VAD, TEN-VAD, FunASR-VAD and WebRTC-VAD"
+  },
+  {
+    "repo": "expressjs/express",
+    "branch": "master",
     "language": "JavaScript",
-    "description": "DSH 技能调用审计 + 应用内 skill 管理器"
+    "description": "Fast, unopinionated, minimalist web framework for node."
+  },
+  {
+    "repo": "GeiserX/awesome-spain",
+    "branch": "main",
+    "language": "Python",
+    "description": "Una selección de software open source que da soporte específico a España, incluyendo comunidades autónomas, provincias y ciudades."
+  },
+  {
+    "repo": "snoglobe/helios",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "ciroxcode/Tomodachi-Life-Living-in-the-Dream-PC-Edition",
+    "branch": "main",
+    "language": "C++",
+    "description": "Tomodachi Life Living in the Dream PC Edition brings the popular life simulation game to Windows. Create Miis, build friendships and relationships, and enjoy funny everyday moments on your own island. Optimized for modern PCs with widescreen support, smooth performance and relaxing gameplay."
+  },
+  {
+    "repo": "jkudish/librarium",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Multi-provider deep research CLI — fans out queries to multiple search/AI APIs in parallel"
   }
 ]

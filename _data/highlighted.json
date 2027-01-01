@@ -1,8 +1,8 @@
 {
-  "repo": "skydivelight/SkydiveLight",
+  "repo": "Heman10x-NGU/whisper.blood",
   "branch": "main",
   "language": "Python",
-  "description": "A fully open-source computer use agent framework with real-time, full-duplex audio and video. It reasons continuously, responds quickly, and runs indefinitely. Inspired by Skydive.",
-  "stars": 301,
-  "forks": 15
+  "description": "Whisper speech-to-text engine in Blood 0.0.22 and Apple Metal. 403 KB binary, 8-lane batched decoding, 3.0x faster than whisper.cpp greedy, zero network access.",
+  "stars": 268,
+  "forks": 20
 }
