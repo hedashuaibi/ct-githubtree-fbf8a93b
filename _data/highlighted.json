@@ -1,8 +1,8 @@
 {
-  "repo": "Heman10x-NGU/whisper.blood",
+  "repo": "TheOfficialFloW/Q-HEN",
   "branch": "main",
-  "language": "Python",
-  "description": "Whisper speech-to-text engine in Blood 0.0.22 and Apple Metal. 403 KB binary, 8-lane batched decoding, 3.0x faster than whisper.cpp greedy, zero network access.",
-  "stars": 268,
-  "forks": 20
+  "language": "Rust",
+  "description": "Android 15 for PlayStation Portal",
+  "stars": 280,
+  "forks": 27
 }
