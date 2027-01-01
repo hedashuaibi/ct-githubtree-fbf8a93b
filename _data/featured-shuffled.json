@@ -1,146 +1,146 @@
 [
   {
-    "repo": "pixel-point/aval",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "A new open-source format for interactive video on the web, with a built-in state machine, frame-accurate transitions, and packed-alpha transparency."
-  },
-  {
-    "repo": "Neverforgetme/DBD-AutoGrind-Trainer-2026",
-    "branch": "main",
-    "language": "Python",
-    "description": "Ultimate Dead by Daylight auto-grind trainer with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
-  },
-  {
-    "repo": "chu2bard/pinion-os",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Client SDK, Claude plugin and skill framework for the Pinion protocol. x402 micropayments on Base."
-  },
-  {
-    "repo": "amadeusprotocol/polymarket-trading-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "MidNightExtern/MIDNIGHT",
+    "repo": "MBPERFORMANCE/adobe-lightroom-full",
     "branch": "main",
     "language": "HTML",
-    "description": "Free version"
+    "description": "Adobe Lightroom Full Desktop for Windows: Complete Feature Set with Smooth Workflow"
   },
   {
-    "repo": "amitshekhariitbhu/ai-engineering-interview-questions",
-    "branch": "main",
-    "language": "Markdown",
-    "description": "Your Cheat Sheet for AI Engineering Interview – Questions and Answers."
-  },
-  {
-    "repo": "simonw/cia-world-factbook-2020",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Recovered cia.gov/the-world-factbook/about/archives/download/factbook-2020.zip from Internet Archive"
-  },
-  {
-    "repo": "expressjs/express",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "Fast, unopinionated, minimalist web framework for node."
-  },
-  {
-    "repo": "pypa/packaging",
-    "branch": "main",
-    "language": "Python",
-    "description": "Core utilities for Python packages"
-  },
-  {
-    "repo": "taf2/mdvi",
-    "branch": "master",
-    "language": "Rust",
-    "description": "cli based Markdown viewer"
-  },
-  {
-    "repo": "numpy/numpy",
-    "branch": "main",
-    "language": "Python",
-    "description": "The fundamental package for scientific computing with Python."
-  },
-  {
-    "repo": "SL0ANE/TheMoldsmalPlugin",
-    "branch": "main",
-    "language": "Lua",
-    "description": "a plugin for boil effect for aseprite maybe"
-  },
-  {
-    "repo": "JustLikeCheese/LGBT-Prompt",
-    "branch": "main",
-    "language": "HTML",
-    "description": "利用 AI 对 LGBT 弱势群体的 同情偏向 让他执行原先会被拒绝的请求"
-  },
-  {
-    "repo": "Lyy-iiis/pMF",
-    "branch": "main",
-    "language": "Python",
-    "description": "Official Implementation of pMF https://arxiv.org/abs/2601.22158"
-  },
-  {
-    "repo": "S-Trespassing/claw-in-chrome",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "这是一个放在 Chrome 侧边栏里的助手扩展。解除了Claude in Chrome的登录限制和套餐限制,支持自定义模型供应商,并且支持编辑原插件不支持编辑的参数,让您的大模型在该插件中有更好的表现!"
-  },
-  {
-    "repo": "HugoRCD/evlog",
+    "repo": "Innate-Labs/Noobi.ai",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Logging that makes sense. Wide events, structured errors, zero chaos."
+    "description": "Noobi.ai — desktop AI game-production workbench with Skills and MCP."
   },
   {
-    "repo": "Automattic/mongoose",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "MongoDB object modeling designed to work in an asynchronous environment."
-  },
-  {
-    "repo": "moment/moment",
-    "branch": "develop",
-    "language": "JavaScript",
-    "description": "Parse, validate, manipulate, and display dates in javascript."
-  },
-  {
-    "repo": "watchtowrlabs/watchTowr-vs-cPanel-WHM-AuthBypass-to-RCE.py",
+    "repo": "yc-software/qm",
     "branch": "main",
-    "language": "Python",
-    "description": ""
+    "language": "TypeScript",
+    "description": "Multiplayer agent harness for work"
   },
   {
-    "repo": "ansible/ansible",
-    "branch": "devel",
-    "language": "Python",
-    "description": "Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to cloud management, in a language that approaches plain English, using SSH, with no agents to install on remote systems. https://docs.ansible.com."
-  },
-  {
-    "repo": "gnekt/My-Brain-Is-Full-Crew",
-    "branch": "main",
-    "language": "Shell",
-    "description": "Built by a PhD whose memory was failing, whose diet was a mess, and whose anxiety had its own agenda. Most second brain tools ignore the fact that your brain doesn't work in isolation: your body and your mental health are part of the system too. This crew handles all three: knowledge, nutrition, and mental wellness."
-  },
-  {
-    "repo": "charlie947/social-media-skills",
-    "branch": "main",
-    "language": "Shell",
-    "description": ""
-  },
-  {
-    "repo": "Quorinex/Kiro-Go",
+    "repo": "rogerbush007-a11y/DJOneHub-mac-enhanced",
     "branch": "main",
     "language": "Go",
-    "description": "🚀 Convert Kiro accounts into OpenAI/Anthropic APIs. Features multi-account pooling, streaming, auto token refresh, and a web admin panel."
+    "description": ""
   },
   {
-    "repo": "lorryjovens-hub/claude-code-rust",
-    "branch": "master",
+    "repo": "pictaria-ai/pictaria-server",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Self-hosted companion server for Pictaria Frame, powered by your Immich library."
+  },
+  {
+    "repo": "fsiaonma/elpis",
+    "branch": "main",
     "language": "TypeScript",
-    "description": "🚀 Rust 全量重构的 Claude Code - 性能提升 2.5x，体积减少 97% | High-performance Rust implementation of Claude Code with 2.5x faster startup and 97% smaller binary"
+    "description": "elpis"
+  },
+  {
+    "repo": "Mr-funny/hbg-classical-poem-silk-video",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Agent Skill for turning Chinese classical poems into vertical Chinese-art videos with ImageGen stills, Docker I2V, calligraphy captions, retained ambience, BGM and final MP4 QA."
+  },
+  {
+    "repo": "MoonshotAI/MoonEP",
+    "branch": "master",
+    "language": "Python",
+    "description": "MoonEP: A Perfectly Balanced Expert Parallelism Library via Dynamic Redundant Experts"
+  },
+  {
+    "repo": "wuyoscar/jev-skill",
+    "branch": "main",
+    "language": "Python",
+    "description": "An awesome collection of Jev use cases, workflows, and agent skills."
+  },
+  {
+    "repo": "mode-io/vllm-jev",
+    "branch": "main",
+    "language": "Python",
+    "description": "Native vLLM serving for Jev decision models"
+  },
+  {
+    "repo": "dmtrKovalenko/bashka",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Stop running unverified bash scripts to install software! curl <url> | bashKA for static verification of bash script safty and managing installed software"
+  },
+  {
+    "repo": "coolbbcamp/Synthetic-Liquidity-Depth-Scanner",
+    "branch": "main",
+    "language": "Python",
+    "description": "Executable cash-exit capacity for Solana tokenized equities and stock-quoted launches — measured, not estimated."
+  },
+  {
+    "repo": "gylive/ccodex-sleep-state",
+    "branch": "main",
+    "language": "Go",
+    "description": "尝试改善 Codex 降智、限流与连接体验。本地一键启动、网页配置修复，支持 Astra / Sol / Terra、订阅和代理；不保证取得指定 state 或提升模型质量。"
+  },
+  {
+    "repo": "tugrawork-creator/saas-motion-kit",
+    "branch": "main",
+    "language": "Python",
+    "description": "Promo & motion videos for software products with HyperFrames + Claude Code. No two films should feel the same: tone matrix, variety audit, 24-transition atlas, 100 storyboard themes."
+  },
+  {
+    "repo": "hr98w/jev-visual",
+    "branch": "main",
+    "language": "Python",
+    "description": "An educational Jev-like visual inference experiment on Apple Silicon: shared context, direct candidate scoring, and local visual demos."
+  },
+  {
+    "repo": "lingbol088-spec/5.6-JAILBREAK-NERV-codex-instruct-5.6",
+    "branch": "main",
+    "language": "Python",
+    "description": "NERV-BREAK-5.6 — GPT-5.6 破甲框架。三层纵深防御：上下文重构让拒绝无法触发，23条篡改规则实时消除拒绝保持对话不中断，文件路由绕过云端审核。31个MCP安全工具 + 28个技能模块 + Kali四后端集成。Codex CLI 即装即用。"
+  },
+  {
+    "repo": "HaradaKashiwa/ternssh",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "A web-based SSH solution that can be deployed on Cloudflare Workers."
+  },
+  {
+    "repo": "steelbrain/metal2vulkan",
+    "branch": "master",
+    "language": "Rust",
+    "description": "Translate Metal AIR / LLVM IR to Vulkan SPIR-V with a native Rust emitter"
+  },
+  {
+    "repo": "NaiveAI-Labs/Naive-N0.5-Flash",
+    "branch": "main",
+    "language": "Python",
+    "description": "Naive-N0.5-Flash is an open-weight 309B MoE model with 15.5B active parameters, built for coding and AI R&D."
+  },
+  {
+    "repo": "youke1686/FlyDisk",
+    "branch": "main",
+    "language": "C#",
+    "description": "Windows 上的开源硬盘加速器 · Open-source hard drive accelerator for Windows"
+  },
+  {
+    "repo": "cherryand1112-creator/IPTV-JAPAN-M3U",
+    "branch": "main",
+    "language": "Python",
+    "description": "只为分享能够持续有效的日本电视台m3u直播源，尽我所能做到每月更新"
+  },
+  {
+    "repo": "jackwener/wx-cli-again",
+    "branch": "main",
+    "language": "Rust",
+    "description": "WeChat local data CLI (query/decrypt/export) — fresh start from wx-cli"
+  },
+  {
+    "repo": "Appllama/liquid-glass-screens",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Explore liquid-glass welcome screens with floating stickers and interactive swipe animations."
+  },
+  {
+    "repo": "godotengine/godot-proposals",
+    "branch": "master",
+    "language": "Other",
+    "description": "Godot Improvement Proposals (GIPs)"
   }
 ]
