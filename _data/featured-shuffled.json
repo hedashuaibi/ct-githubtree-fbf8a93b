@@ -1,146 +1,146 @@
 [
   {
-    "repo": "MBPERFORMANCE/adobe-lightroom-full",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Adobe Lightroom Full Desktop for Windows: Complete Feature Set with Smooth Workflow"
-  },
-  {
-    "repo": "Innate-Labs/Noobi.ai",
+    "repo": "remotion-dev/html-in-canvas",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Noobi.ai — desktop AI game-production workbench with Skills and MCP."
-  },
-  {
-    "repo": "yc-software/qm",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Multiplayer agent harness for work"
-  },
-  {
-    "repo": "rogerbush007-a11y/DJOneHub-mac-enhanced",
-    "branch": "main",
-    "language": "Go",
     "description": ""
   },
   {
-    "repo": "pictaria-ai/pictaria-server",
+    "repo": "openmathmodel/open-math-harness",
+    "branch": "main",
+    "language": "Rust",
+    "description": "The harness of Open Math OS, infrastructure for Math 2.0. Built for everyday math research."
+  },
+  {
+    "repo": "cporter202/video-scraping-apis",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Self-hosted companion server for Pictaria Frame, powered by your Immich library."
+    "description": "A collection of APIs for scraping video metadata, engagement stats, and public video data across multiple platforms."
   },
   {
-    "repo": "fsiaonma/elpis",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "elpis"
-  },
-  {
-    "repo": "Mr-funny/hbg-classical-poem-silk-video",
-    "branch": "main",
-    "language": "Shell",
-    "description": "Agent Skill for turning Chinese classical poems into vertical Chinese-art videos with ImageGen stills, Docker I2V, calligraphy captions, retained ambience, BGM and final MP4 QA."
-  },
-  {
-    "repo": "MoonshotAI/MoonEP",
+    "repo": "wireshark/wireshark",
     "branch": "master",
-    "language": "Python",
-    "description": "MoonEP: A Perfectly Balanced Expert Parallelism Library via Dynamic Redundant Experts"
+    "language": "C",
+    "description": "Read-only mirror of Wireshark's Git repository at https://gitlab.com/wireshark/wireshark. ⚠️ GitHub won't let us disable pull requests. ⚠️ THEY WILL BE IGNORED HERE ⚠️ Upload them at GitLab instead."
   },
   {
-    "repo": "wuyoscar/jev-skill",
-    "branch": "main",
-    "language": "Python",
-    "description": "An awesome collection of Jev use cases, workflows, and agent skills."
-  },
-  {
-    "repo": "mode-io/vllm-jev",
-    "branch": "main",
-    "language": "Python",
-    "description": "Native vLLM serving for Jev decision models"
-  },
-  {
-    "repo": "dmtrKovalenko/bashka",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Stop running unverified bash scripts to install software! curl <url> | bashKA for static verification of bash script safty and managing installed software"
-  },
-  {
-    "repo": "coolbbcamp/Synthetic-Liquidity-Depth-Scanner",
-    "branch": "main",
-    "language": "Python",
-    "description": "Executable cash-exit capacity for Solana tokenized equities and stock-quoted launches — measured, not estimated."
-  },
-  {
-    "repo": "gylive/ccodex-sleep-state",
-    "branch": "main",
-    "language": "Go",
-    "description": "尝试改善 Codex 降智、限流与连接体验。本地一键启动、网页配置修复，支持 Astra / Sol / Terra、订阅和代理；不保证取得指定 state 或提升模型质量。"
-  },
-  {
-    "repo": "tugrawork-creator/saas-motion-kit",
-    "branch": "main",
-    "language": "Python",
-    "description": "Promo & motion videos for software products with HyperFrames + Claude Code. No two films should feel the same: tone matrix, variety audit, 24-transition atlas, 100 storyboard themes."
-  },
-  {
-    "repo": "hr98w/jev-visual",
-    "branch": "main",
-    "language": "Python",
-    "description": "An educational Jev-like visual inference experiment on Apple Silicon: shared context, direct candidate scoring, and local visual demos."
-  },
-  {
-    "repo": "lingbol088-spec/5.6-JAILBREAK-NERV-codex-instruct-5.6",
-    "branch": "main",
-    "language": "Python",
-    "description": "NERV-BREAK-5.6 — GPT-5.6 破甲框架。三层纵深防御：上下文重构让拒绝无法触发，23条篡改规则实时消除拒绝保持对话不中断，文件路由绕过云端审核。31个MCP安全工具 + 28个技能模块 + Kali四后端集成。Codex CLI 即装即用。"
-  },
-  {
-    "repo": "HaradaKashiwa/ternssh",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "A web-based SSH solution that can be deployed on Cloudflare Workers."
-  },
-  {
-    "repo": "steelbrain/metal2vulkan",
-    "branch": "master",
-    "language": "Rust",
-    "description": "Translate Metal AIR / LLVM IR to Vulkan SPIR-V with a native Rust emitter"
-  },
-  {
-    "repo": "NaiveAI-Labs/Naive-N0.5-Flash",
-    "branch": "main",
-    "language": "Python",
-    "description": "Naive-N0.5-Flash is an open-weight 309B MoE model with 15.5B active parameters, built for coding and AI R&D."
-  },
-  {
-    "repo": "youke1686/FlyDisk",
-    "branch": "main",
-    "language": "C#",
-    "description": "Windows 上的开源硬盘加速器 · Open-source hard drive accelerator for Windows"
-  },
-  {
-    "repo": "cherryand1112-creator/IPTV-JAPAN-M3U",
-    "branch": "main",
-    "language": "Python",
-    "description": "只为分享能够持续有效的日本电视台m3u直播源，尽我所能做到每月更新"
-  },
-  {
-    "repo": "jackwener/wx-cli-again",
-    "branch": "main",
-    "language": "Rust",
-    "description": "WeChat local data CLI (query/decrypt/export) — fresh start from wx-cli"
-  },
-  {
-    "repo": "Appllama/liquid-glass-screens",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Explore liquid-glass welcome screens with floating stickers and interactive swipe animations."
-  },
-  {
-    "repo": "godotengine/godot-proposals",
+    "repo": "academic/awesome-datascience",
     "branch": "master",
     "language": "Other",
-    "description": "Godot Improvement Proposals (GIPs)"
+    "description": ":memo: An awesome Data Science repository to learn and apply for real world problems."
+  },
+  {
+    "repo": "aikorea/awesome-rl",
+    "branch": "master",
+    "language": "Other",
+    "description": "Reinforcement learning resources curated"
+  },
+  {
+    "repo": "keras-team/keras",
+    "branch": "master",
+    "language": "Python",
+    "description": "Deep Learning for humans"
+  },
+  {
+    "repo": "wasabeef/awesome-android-ui",
+    "branch": "master",
+    "language": "Other",
+    "description": "A curated list of awesome Android UI/UX libraries"
+  },
+  {
+    "repo": "kdeldycke/awesome-falsehood",
+    "branch": "master",
+    "language": "Other",
+    "description": "😱 Falsehoods Programmers Believe in"
+  },
+  {
+    "repo": "ajeetdsouza/zoxide",
+    "branch": "main",
+    "language": "Rust",
+    "description": "A smarter cd command. Supports all major shells."
+  },
+  {
+    "repo": "ossu/computer-science",
+    "branch": "master",
+    "language": "HTML",
+    "description": "🎓 Path to a free self-taught education in Computer Science!"
+  },
+  {
+    "repo": "signalapp/Signal-Desktop",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "A private messenger for Windows, macOS, and Linux."
+  },
+  {
+    "repo": "nextcloud/server",
+    "branch": "master",
+    "language": "PHP",
+    "description": "☁️ Nextcloud server, a safe home for all your data"
+  },
+  {
+    "repo": "keithnull/TeachYourselfCS-CN",
+    "branch": "master",
+    "language": "Other",
+    "description": "TeachYourselfCS 的中文翻译 |  A Chinese translation of TeachYourselfCS"
+  },
+  {
+    "repo": "dev-protocol/Polymarket-Trading-Bot-with-Synth-AI",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot"
+  },
+  {
+    "repo": "serenity-bdd/serenity-core",
+    "branch": "main",
+    "language": "HTML",
+    "description": "Serenity BDD is a test automation library designed to make writing automated acceptance tests easier, and more fun."
+  },
+  {
+    "repo": "sindresorhus/awesome-electron",
+    "branch": "main",
+    "language": "Other",
+    "description": "Useful resources for creating apps with Electron"
+  },
+  {
+    "repo": "thedaviddias/Front-End-Checklist",
+    "branch": "master",
+    "language": "Other",
+    "description": "🗂 The perfect Front-End Checklist for modern websites and meticulous developers"
+  },
+  {
+    "repo": "data-science-on-aws/data-science-on-aws",
+    "branch": "master",
+    "language": "Jupyter Notebook",
+    "description": "AI and Machine Learning with Kubeflow, Amazon EKS, and SageMaker"
+  },
+  {
+    "repo": "LeoYeAI/openclaw-guardian",
+    "branch": "main",
+    "language": "Shell",
+    "description": "🛡️ Guardian watchdog for OpenClaw Gateway — auto-monitor, self-repair via doctor --fix, git-based rollback, daily snapshots, and Discord alerts. Powered by MyClaw.ai"
+  },
+  {
+    "repo": "ninja-build/ninja",
+    "branch": "master",
+    "language": "C++",
+    "description": "a small build system with a focus on speed"
+  },
+  {
+    "repo": "postrv/forgemax",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Code Mode inspired local sandboxed MCP Gateway — collapses N servers x M tools into 2 tools (~1,000 tokens)"
+  },
+  {
+    "repo": "web3-storage/web3.storage",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "DEPRECATED ⁂ The simple file storage service for IPFS & Filecoin"
+  },
+  {
+    "repo": "sbilly/awesome-security",
+    "branch": "master",
+    "language": "Other",
+    "description": "A collection of awesome software, libraries, documents, books, resources and cools stuffs about security."
   }
 ]
