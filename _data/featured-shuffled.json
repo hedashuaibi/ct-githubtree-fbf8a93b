@@ -1,146 +1,146 @@
 [
   {
-    "repo": "remotion-dev/html-in-canvas",
+    "repo": "pocket-stack/pocketjs",
     "branch": "main",
     "language": "TypeScript",
+    "description": "High-performance JSX UI outside the browser, with hardware rendering, standard Vue Vapor and Solid support, a Tailwind design system, and 60 FPS animation under an 8 MB memory budget."
+  },
+  {
+    "repo": "steelbrain/metal2vulkan",
+    "branch": "master",
+    "language": "Rust",
+    "description": "Translate Metal AIR / LLVM IR to Vulkan SPIR-V with a native Rust emitter"
+  },
+  {
+    "repo": "walkerjoko/lovo-ai-pro-2026",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Lovo AI Pro 2026 for Windows 10/11. Generates voiceovers and narration from scripts, letting creators produce lifelike speech for videos, audiobooks and ads without hiring studio talent."
+  },
+  {
+    "repo": "1370998960-del/https-github.com-Emily2040-seedance-2.0",
+    "branch": "main",
+    "language": "Python",
     "description": ""
   },
   {
-    "repo": "openmathmodel/open-math-harness",
-    "branch": "main",
-    "language": "Rust",
-    "description": "The harness of Open Math OS, infrastructure for Math 2.0. Built for everyday math research."
-  },
-  {
-    "repo": "cporter202/video-scraping-apis",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "A collection of APIs for scraping video metadata, engagement stats, and public video data across multiple platforms."
-  },
-  {
-    "repo": "wireshark/wireshark",
-    "branch": "master",
-    "language": "C",
-    "description": "Read-only mirror of Wireshark's Git repository at https://gitlab.com/wireshark/wireshark. ⚠️ GitHub won't let us disable pull requests. ⚠️ THEY WILL BE IGNORED HERE ⚠️ Upload them at GitLab instead."
-  },
-  {
-    "repo": "academic/awesome-datascience",
-    "branch": "master",
-    "language": "Other",
-    "description": ":memo: An awesome Data Science repository to learn and apply for real world problems."
-  },
-  {
-    "repo": "aikorea/awesome-rl",
-    "branch": "master",
-    "language": "Other",
-    "description": "Reinforcement learning resources curated"
-  },
-  {
-    "repo": "keras-team/keras",
-    "branch": "master",
-    "language": "Python",
-    "description": "Deep Learning for humans"
-  },
-  {
-    "repo": "wasabeef/awesome-android-ui",
-    "branch": "master",
-    "language": "Other",
-    "description": "A curated list of awesome Android UI/UX libraries"
-  },
-  {
-    "repo": "kdeldycke/awesome-falsehood",
-    "branch": "master",
-    "language": "Other",
-    "description": "😱 Falsehoods Programmers Believe in"
-  },
-  {
-    "repo": "ajeetdsouza/zoxide",
-    "branch": "main",
-    "language": "Rust",
-    "description": "A smarter cd command. Supports all major shells."
-  },
-  {
-    "repo": "ossu/computer-science",
-    "branch": "master",
-    "language": "HTML",
-    "description": "🎓 Path to a free self-taught education in Computer Science!"
-  },
-  {
-    "repo": "signalapp/Signal-Desktop",
+    "repo": "mereyabdenbekuly-ctrl/clodex-ide",
     "branch": "main",
     "language": "TypeScript",
-    "description": "A private messenger for Windows, macOS, and Linux."
+    "description": "Local-first, zero-trust agentic IDE for verifiable autonomous software development."
   },
   {
-    "repo": "nextcloud/server",
-    "branch": "master",
-    "language": "PHP",
-    "description": "☁️ Nextcloud server, a safe home for all your data"
-  },
-  {
-    "repo": "keithnull/TeachYourselfCS-CN",
-    "branch": "master",
-    "language": "Other",
-    "description": "TeachYourselfCS 的中文翻译 |  A Chinese translation of TeachYourselfCS"
-  },
-  {
-    "repo": "dev-protocol/Polymarket-Trading-Bot-with-Synth-AI",
+    "repo": "oversecured/Samsung_Vulnerabilities",
     "branch": "main",
-    "language": "Rust",
-    "description": "Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot"
+    "language": "Java",
+    "description": "176 vulnerabilities in Samsung preinstalled Android apps"
   },
   {
-    "repo": "serenity-bdd/serenity-core",
+    "repo": "SilentFleetKK/ai-market-pulse",
     "branch": "main",
-    "language": "HTML",
-    "description": "Serenity BDD is a test automation library designed to make writing automated acceptance tests easier, and more fun."
+    "language": "Python",
+    "description": "Turn any watchlist into a daily AI market research report — a quant research cockpit or a zero-code daily report tool."
   },
   {
-    "repo": "sindresorhus/awesome-electron",
+    "repo": "Kappaemme-git/codex-first-customer-finder-skill",
     "branch": "main",
-    "language": "Other",
-    "description": "Useful resources for creating apps with Electron"
+    "language": "Python",
+    "description": "A Codex skill that finds evidence-backed potential first customers from recent public signals."
   },
   {
-    "repo": "thedaviddias/Front-End-Checklist",
-    "branch": "master",
-    "language": "Other",
-    "description": "🗂 The perfect Front-End Checklist for modern websites and meticulous developers"
-  },
-  {
-    "repo": "data-science-on-aws/data-science-on-aws",
-    "branch": "master",
-    "language": "Jupyter Notebook",
-    "description": "AI and Machine Learning with Kubeflow, Amazon EKS, and SageMaker"
-  },
-  {
-    "repo": "LeoYeAI/openclaw-guardian",
+    "repo": "littledivy/mimic",
     "branch": "main",
-    "language": "Shell",
-    "description": "🛡️ Guardian watchdog for OpenClaw Gateway — auto-monitor, self-repair via doctor --fix, git-based rollback, daily snapshots, and Discord alerts. Powered by MyClaw.ai"
+    "language": "Python",
+    "description": "Intercept any app, then call it from Python like a library"
   },
   {
-    "repo": "ninja-build/ninja",
-    "branch": "master",
-    "language": "C++",
-    "description": "a small build system with a focus on speed"
-  },
-  {
-    "repo": "postrv/forgemax",
+    "repo": "Doriandarko/texts-to-transformer",
     "branch": "main",
-    "language": "Rust",
-    "description": "Code Mode inspired local sandboxed MCP Gateway — collapses N servers x M tools into 2 tools (~1,000 tokens)"
+    "language": "Python",
+    "description": "Train a tiny Transformer from scratch on your iMessage history, entirely on your Mac."
   },
   {
-    "repo": "web3-storage/web3.storage",
+    "repo": "WAYLON/ashare-quant-strategies",
+    "branch": "main",
+    "language": "Python",
+    "description": "A-share quant strategies research corpus: 119 Python strategy articles for learning"
+  },
+  {
+    "repo": "bkingfilm/lapian-notes",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "拉片笔记:把电影变成 AI 辅助的拉片笔记 - 本地抽帧/剧情泳道时间轴/结构树/情绪曲线/段落深拆"
+  },
+  {
+    "repo": "EXXETA/exxperts",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Persistent AI rooms with governed, approval-gated memory: local-first, on your machine."
+  },
+  {
+    "repo": "pro-deploy/aegil",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "xianxie6/stamp-edge-skill",
+    "branch": "main",
+    "language": "Python",
+    "description": "Agent skill: turn any image into a postage-stamp style card with perforated edges and true transparent background"
+  },
+  {
+    "repo": "fuad403273/GradientOracle",
+    "branch": "main",
+    "language": "Python",
+    "description": "GradientOracle is a predictive analytics framework utilizing machine learning processing and online learning, with built-in optimizer and scheduler."
+  },
+  {
+    "repo": "uczltw6/trace-file-lineage",
+    "branch": "main",
+    "language": "Python",
+    "description": "Find which script, notebook, data, command, or AI agent produced a file — locally, with evidence and honest uncertainty."
+  },
+  {
+    "repo": "Mr-funny/hbg-life-simulation",
     "branch": "main",
     "language": "JavaScript",
-    "description": "DEPRECATED ⁂ The simple file storage service for IPFS & Filecoin"
+    "description": "HBG Agent Skill for Chinese life-simulation narrative videos with consistent comic IP, rapid multi-life openings, Edge TTS, synchronized captions, zoom/pan motion and final MP4 QA."
   },
   {
-    "repo": "sbilly/awesome-security",
-    "branch": "master",
-    "language": "Other",
-    "description": "A collection of awesome software, libraries, documents, books, resources and cools stuffs about security."
+    "repo": "Vodiwalker/vodiwalker_panel",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "HRuiCcc/RuiC-card-skill",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "全息闪卡 Codex Skill：一句话生成可拖转、会流光、带层次景深的 3D 闪卡网页，附可编辑 Blender 工程"
+  },
+  {
+    "repo": "Vincentwei1021/anything2explainer",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS voiceover, subtitles and a chapter progress bar. Chinese or English; every frame drawn in code with Remotion."
+  },
+  {
+    "repo": "StevensND/nfsmw-nx",
+    "branch": "main",
+    "language": "C",
+    "description": ""
+  },
+  {
+    "repo": "HaseebKhalid1507/Myx",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Spotify player for the terminal. With reactive themes."
+  },
+  {
+    "repo": "fuad403273/ValidatorVault",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "ValidatorVault is a cloud-based data validation engine that leverages capabilities for real-time data verification on a robust platform."
   }
 ]

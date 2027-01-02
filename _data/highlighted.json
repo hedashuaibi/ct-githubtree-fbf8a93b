@@ -1,8 +1,8 @@
 {
-  "repo": "Xieshenhao-god/shenghao-pojia",
+  "repo": "youywef/workbuddy-unbound",
   "branch": "main",
-  "language": "Python",
-  "description": "A featured project on GitHubTree.",
-  "stars": 285,
-  "forks": 101
+  "language": "JavaScript",
+  "description": "WorkBuddy Unbound（解缚）— Windows 上同时支持国内版 WorkBuddy 与国际版 WorkBuddy AI 的提示词破甲工具：模板 override + MEMORY.md 工作手册 + verify/doctor 体检 + 一键回滚。v1.6.0 实测国际版 Fast 模型可用。",
+  "stars": 323,
+  "forks": 51
 }
